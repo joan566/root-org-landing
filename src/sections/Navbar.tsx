@@ -12,7 +12,7 @@ import { useScrolled } from '@/hooks/useScrolled'
 import { useScrollSpy } from '@/hooks/useScrollSpy'
 import { cn } from '@/lib/cn'
 
-const NAV = ['features', 'modules', 'how', 'pricing', 'faq'] as const
+const NAV = ['features', 'modules', 'how', 'pricing', 'reviews', 'faq'] as const
 
 export function Navbar() {
   const { t } = useTranslation()

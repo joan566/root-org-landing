@@ -14,7 +14,7 @@ import { Platforms } from '@/sections/Platforms'
 import { Pricing } from '@/sections/Pricing'
 import { Problem } from '@/sections/Problem'
 import { Stats } from '@/sections/Stats'
-import { Testimonials } from '@/sections/Testimonials'
+import { Reviews } from '@/sections/Reviews'
 
 export default function App() {
   const { t } = useTranslation()
@@ -39,7 +39,7 @@ export default function App() {
         <Platforms />
         <Stats />
         <Pricing />
-        <Testimonials />
+        <Reviews />
         <Faq />
         <FinalCta />
       </main>

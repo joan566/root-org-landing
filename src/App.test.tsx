@@ -1,6 +1,6 @@
 import { act, render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { beforeEach, describe, expect, it } from 'vitest'
+import { beforeEach, describe, expect, it, vi } from 'vitest'
 import i18n from '@/i18n'
 import { links } from '@/config/env'
 import App from './App'
@@ -10,12 +10,22 @@ describe('App', () => {
     localStorage.clear()
     document.documentElement.dataset.theme = 'light'
     await act(() => i18n.changeLanguage('es'))
+    // The reviews section calls the backend; an empty list keeps these tests offline.
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(
+        async () =>
+          new Response(JSON.stringify({ total: 0, average: null, distribution: {}, items: [] }), {
+            status: 200,
+          }),
+      ),
+    )
   })
 
   it('renders the Spanish copy and every anchored section', () => {
     render(<App />)
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Controla tu inventario')
-    for (const id of ['features', 'modules', 'how', 'pricing', 'faq']) {
+    for (const id of ['features', 'modules', 'how', 'pricing', 'reviews', 'faq']) {
       expect(document.getElementById(id)).toBeInTheDocument()
     }
   })
@@ -42,7 +52,7 @@ describe('App', () => {
       'href',
       links.signIn,
     )
-    expect(within(header).getByRole('link', { name: 'Comenzar gratis' })).toHaveAttribute(
+    expect(within(header).getByRole('link', { name: 'Probar gratis' })).toHaveAttribute(
       'href',
       links.register,
     )
@@ -57,7 +67,7 @@ describe('App', () => {
     expect(tab).toHaveAttribute('aria-selected', 'true')
     expect(
       await screen.findByText(
-        'Punto de venta rápido, pensado para mostrador',
+        'Vende de varias bodegas: el sistema reparte la salida automáticamente',
         {},
         { timeout: 2000 },
       ),

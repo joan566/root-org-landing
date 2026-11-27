@@ -16,6 +16,7 @@ export function Footer() {
         { label: l('features'), href: '#features' },
         { label: l('modules'), href: '#modules' },
         { label: l('pricing'), href: '#pricing' },
+        { label: l('reviews'), href: '#reviews' },
       ],
     },
     {

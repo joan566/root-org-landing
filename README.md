@@ -23,7 +23,8 @@ npm run format         # prettier
 |---|---|---|
 | `VITE_APP_URL` | URL base de la app Flutter web | `http://localhost:5000` |
 | `VITE_APP_HASH_ROUTING` | `true` → enlaces `/#/auth/...` (estrategia por defecto de Flutter web) | `true` |
-| `VITE_CONTACT_EMAIL` | Contacto del plan Empresa | `contacto@rootorg.app` |
+| `VITE_CONTACT_EMAIL` | Contacto del plan Empresarial y planes a medida | `contacto@rootorg.app` |
+| `VITE_API_URL` | URL de root-org-backend (sección de opiniones) | `http://localhost:8080` |
 
 Para probar los CTAs localmente: `flutter run -d web-server --web-port 5000` en `root-org-frontend`.
 
@@ -41,7 +42,7 @@ src/
 
 ## Editar contenido
 - **Textos**: `src/i18n/locales/{es,en}.json` (mantén ambas claves sincronizadas).
-- **Precios/planes**: `src/data/pricing.ts` (valores) + `pricing.plans.*` en los JSON (textos).
-- **Testimonios**: son ilustrativos (la página lo indica). Reemplázalos por reales y quita `testimonials.note`.
+- **Planes**: `src/data/pricing.ts` (límites y, cuando existan, precios; `monthly: null` oculta el precio) + `pricing.plans.*` en los JSON (textos). Espejo de `root-org-backend/docs/03-platform/03-requisitos/planes.md`.
+- **Opiniones**: no se escriben aquí. La sección `Reviews` lee `GET /api/v1/public/reviews` del backend; solo opina quien inicia sesión con una cuenta activa en una organización activa (`core/ProductReview`). Se publican todas, sin selección. El backend debe tener el origen del landing en `LANDING_ORIGINS` (CORS).
 - **Colores**: `src/styles/globals.css`. Son espejo de
   `root-org-frontend/lib/core/design_system/colors/app_palette.dart`; si cambian allí, cámbialos aquí.
