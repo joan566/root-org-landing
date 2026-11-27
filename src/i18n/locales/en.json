@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "RootOrg — Inventory and sales across every location",
-    "description": "RootOrg brings your organization's inventory, sales and teams together: real‑time stock per location, reservations, counts, POS and reports, on web, mobile and desktop."
+    "description": "RootOrg brings your inventory and sales together across every branch and warehouse: real-time stock, a POS with barcode scanning, offline selling, Excel import and reports. Web, mobile and desktop."
   },
   "a11y": {
     "skip": "Skip to content",
@@ -16,19 +16,24 @@
     "features": "Features",
     "modules": "Modules",
     "how": "How it works",
-    "pricing": "Pricing",
+    "pricing": "Plans",
+    "reviews": "Reviews",
     "faq": "FAQ",
     "signIn": "Sign in",
-    "getStarted": "Start for free"
+    "getStarted": "Try it free"
   },
   "hero": {
-    "eyebrow": "Multi‑location inventory · Sales · Teams",
+    "eyebrow": "Inventory · Sales & POS · Multi‑branch",
     "titleA": "Control your inventory and sales",
     "titleB": "across every location, in real time",
-    "subtitle": "RootOrg brings stock, operations, reservations, counts and point of sale into one platform, with roles and permissions for every team. Available on web, mobile and desktop.",
-    "primary": "Start for free",
+    "subtitle": "RootOrg brings stock, operations, counts, point of sale and reports into one platform, with roles and permissions for every team. Sell with a barcode scanner, your phone's camera or without internet.",
+    "primary": "Try it free for 14 days",
     "secondary": "See how it works",
-    "chips": ["Multi‑site and multi‑location", "Roles and permissions", "Web, mobile and desktop"],
+    "chips": [
+      "14 days free, everything included",
+      "Scanner, camera or phone as a reader",
+      "Keep selling without internet"
+    ],
     "floatLowStock": "Low stock",
     "floatLowStockDetail": "Hex bolt 1/4\" · North Warehouse",
     "floatSale": "Sale confirmed",
@@ -83,42 +88,62 @@
         "fix": "Transfers, adjustments and physical counts that leave a trail and fix differences."
       },
       {
-        "pain": "Sales and reservations with no traceability or owner.",
-        "fix": "Every sale, reservation and operation keeps its status, author and date — and can be reversed."
+        "pain": "Sales that stop when the internet drops or the scanner is missing.",
+        "fix": "The POS reads barcodes with a scanner, a camera or a phone, and the installed app keeps selling offline and syncs when it's back."
       }
     ]
   },
   "features": {
     "eyebrow": "Features",
     "title": "Everything your inventory needs, in one place",
-    "subtitle": "Modules that work together so you always know what you have, where it is and who moved it.",
+    "subtitle": "Modules that work together so you always know what you have, where it is, who moved it and how much you sold.",
     "items": {
       "stock": {
-        "title": "Real‑time stock",
-        "desc": "Available, reserved and total quantities per product, store and physical location."
+        "title": "Real-time stock",
+        "desc": "Available, reserved and total stock per product, branch and warehouse, with a per-product minimum that warns you before something runs out."
       },
       "operations": {
         "title": "Traceable operations",
-        "desc": "Purchases, sales, returns, transfers, adjustments and initial loads with a draft → confirmed → reversed flow."
+        "desc": "Purchases, sales, returns, transfers, adjustments and initial load with a draft → confirmed → reverted flow."
       },
       "reservations": {
         "title": "Reservations",
-        "desc": "Hold units for a customer or order without losing sight of available stock."
+        "desc": "Set units aside for a customer or order without losing sight of available stock."
       },
       "counts": {
         "title": "Physical counts",
-        "desc": "Plan and record counts per location; differences become automatic adjustments."
+        "desc": "Plan and record counts per location; differences create adjustments automatically."
       },
-      "catalog": {
-        "title": "Catalog and costing",
-        "desc": "Products and categories with their own identifiers and FIFO or average costing."
+      "importing": {
+        "title": "Load from Excel",
+        "desc": "Upload categories, products, prices and stock in a single workbook. If anything fails, nothing is loaded and you see which row to fix."
+      },
+      "scanning": {
+        "title": "Scan your way",
+        "desc": "A laser scanner, your phone's camera or a phone paired with the computer: the code lands in the sale or opens the product."
       },
       "reports": {
         "title": "Dashboard and reports",
-        "desc": "Stock trends, daily activity, period comparisons and reservations at a glance."
+        "desc": "Stock trends, daily activity and sales and inventory summaries you can download as Excel or PDF."
+      },
+      "offline": {
+        "title": "Sell without internet",
+        "desc": "If the connection drops, the POS in the installed app (Android and desktop) keeps selling. Once back online it syncs by itself; anything that doesn't add up goes to review, never lost and never leaving negative stock."
+      },
+      "alerts": {
+        "title": "Alerts that matter",
+        "desc": "Low stock, received transfers, credits and quotes about to expire. Everyone chooses which alerts they get."
       }
     },
-    "opTypes": ["Purchase", "Sale", "Return", "Transfer", "Adjustment", "Initial load"]
+    "opTypes": [
+      "Purchase",
+      "Sale",
+      "Customer return",
+      "Supplier return",
+      "Transfer",
+      "Adjustment",
+      "Initial load"
+    ]
   },
   "modules": {
     "eyebrow": "Modules",
@@ -129,20 +154,20 @@
         "label": "Inventory",
         "title": "Know exactly what you have and where",
         "points": [
-          "Stock per product, store and physical location",
+          "Stock per product, branch and warehouse",
           "Operations with inbound and outbound movements",
           "Reservations and physical counts with automatic adjustments",
-          "Dashboard with trends and period reports"
+          "Initial load of catalog, prices and stock from Excel"
         ]
       },
       "sales": {
         "label": "Sales & POS",
-        "title": "Sell from any store, with stock that adds up",
+        "title": "Sell from any branch, with or without hardware",
         "points": [
-          "Fast point of sale, built for the counter",
-          "Quotations that turn into sales",
-          "Customers, price lists and credit",
-          "Sales report connected to inventory"
+          "POS with laser scanner, camera or paired phone, plus receipt printing",
+          "Sell from several warehouses: stock is taken from them automatically",
+          "Quotes, customers, price lists and credit",
+          "Keep selling without internet in the installed app"
         ]
       },
       "organization": {
@@ -159,10 +184,10 @@
         "label": "Alerts & requests",
         "title": "Don't miss a thing",
         "points": [
-          "Real‑time notifications for relevant activity",
-          "Requests and invitations to join an organization",
-          "One inbox with a pending counter",
-          "Visibility based on each person's role"
+          "Low stock, received transfers and credit sale payments",
+          "Reminders for credits and quotes about to expire",
+          "Everyone chooses which alerts they get",
+          "Once someone handles a request, it stops being pending for the rest"
         ]
       }
     }
@@ -173,15 +198,15 @@
     "steps": [
       {
         "title": "Create your organization",
-        "desc": "Sign up, verify your email and create your organization in minutes."
+        "desc": "Sign up, verify your email and start your 14-day trial with everything included."
       },
       {
-        "title": "Set up your structure",
-        "desc": "Add stores, locations, roles and your product catalog. Invite your team."
+        "title": "Load your catalog",
+        "desc": "Upload products, prices and stock from Excel, add branches and warehouses and invite your team."
       },
       {
-        "title": "Operate and measure",
-        "desc": "Record purchases, sales and transfers; follow stock and reports in real time."
+        "title": "Sell and measure",
+        "desc": "Sell with or without a scanner, record purchases and transfers, and follow stock and reports in real time."
       }
     ]
   },
@@ -218,7 +243,7 @@
   "platforms": {
     "eyebrow": "Cross‑platform",
     "title": "Wherever your team is",
-    "subtitle": "The same experience in the browser, on your sales rep's phone and on the computer at the counter.",
+    "subtitle": "The same account in the browser, on your salesperson's phone and on the counter computer. The installed app on Android and desktop keeps selling offline.",
     "items": ["Web", "Android", "iOS", "Windows", "macOS", "Linux"],
     "cta": "Open the web app"
   },
@@ -227,7 +252,7 @@
       {
         "value": 6,
         "suffix": "",
-        "label": "supported platforms"
+        "label": "platforms: web, Android, iOS, Windows, macOS and Linux"
       },
       {
         "value": 7,
@@ -235,94 +260,71 @@
         "label": "inventory operation types"
       },
       {
-        "value": 10,
-        "suffix": "+",
-        "label": "integrated modules"
+        "value": 3,
+        "suffix": "",
+        "label": "ways to read barcodes: scanner, camera and phone"
       },
       {
-        "value": 2,
+        "value": 14,
         "suffix": "",
-        "label": "costing methods: FIFO and average"
+        "label": "trial days with everything included"
       }
     ]
   },
   "pricing": {
-    "eyebrow": "Pricing",
+    "eyebrow": "Plans",
     "title": "Plans that grow with you",
-    "subtitle": "Start for free. Switch plans when your operation needs it.",
-    "monthly": "Monthly",
-    "yearly": "Yearly",
-    "save": "Save 20%",
+    "subtitle": "Start with {{days}} free days and pick the plan that fits your operation.",
+    "trialTitle": "{{days}} days free, everything included.",
+    "trialText": "Every new organization starts with the Enterprise features. No card needed. When the trial ends your data stays intact in read-only mode until you choose a plan.",
+    "trialCta": "Start the trial",
+    "popular": "Most chosen",
     "perMonth": "/mo",
-    "billedYearly": "billed yearly",
-    "popular": "Most popular",
-    "custom": "Custom",
+    "unlimited": "Unlimited",
+    "limits": {
+      "users": "Users",
+      "branches": "Branches",
+      "warehouses": "Warehouses"
+    },
+    "custom": "Need a different mix of modules or limits?",
+    "customCta": "Let's build a plan for you",
     "plans": {
-      "free": {
-        "name": "Free",
-        "desc": "To start getting your inventory in order.",
-        "cta": "Start for free",
+      "basic": {
+        "name": "Basic",
+        "desc": "For businesses that only need to control their inventory.",
+        "cta": "Try it free",
         "features": [
-          "1 organization",
-          "Up to 2 stores",
-          "Up to 3 users",
-          "Inventory, reservations and counts",
-          "Basic dashboard"
+          "Full inventory: stock, operations, reservations and counts",
+          "Catalog load from Excel",
+          "Find products by scanning their code",
+          "Inventory reports in Excel and PDF",
+          "Predefined roles"
         ]
       },
-      "pro": {
-        "name": "Pro",
-        "desc": "For multi‑location businesses that sell every day.",
-        "cta": "Try Pro",
+      "professional": {
+        "name": "Professional",
+        "desc": "For businesses that sell every day.",
+        "cta": "Try it free",
         "features": [
-          "Everything in Free",
-          "Unlimited stores and locations",
-          "Up to 25 users",
-          "Sales & POS module",
+          "Everything in Basic",
+          "Sales and POS: customers, prices, orders, payments and returns",
+          "POS with scanner, camera or phone, plus receipt printing",
+          "Quotes",
           "Custom roles and permissions",
-          "Period reports"
+          "Electronic invoicing (coming soon)"
         ]
       },
       "enterprise": {
         "name": "Enterprise",
-        "desc": "For organizations with tailored needs.",
-        "cta": "Talk to sales",
+        "desc": "For several branches, field sales or unreliable connections.",
+        "cta": "Talk to us",
         "features": [
-          "Everything in Pro",
-          "Unlimited users",
-          "Optional modules (billing)",
-          "Priority support",
-          "Onboarding assistance"
+          "Everything in Professional",
+          "Offline sales in the installed app",
+          "Unlimited users, branches and warehouses"
         ]
       }
     }
-  },
-  "testimonials": {
-    "eyebrow": "Testimonials",
-    "title": "Teams whose numbers finally add up",
-    "note": "Illustrative testimonials",
-    "items": [
-      {
-        "quote": "We went from three spreadsheets to a single source of truth. Transfers between stores finally add up.",
-        "name": "María G.",
-        "role": "Operations manager · Hardware"
-      },
-      {
-        "quote": "The POS is fast and stock updates on its own. My sales team learned it in one afternoon.",
-        "name": "Andrés R.",
-        "role": "Owner · Distributor"
-      },
-      {
-        "quote": "Physical counts take half the time and differences are adjusted with full traceability.",
-        "name": "Laura M.",
-        "role": "Warehouse lead · Retail"
-      },
-      {
-        "quote": "Being able to grant permissions per role and per store gave us peace of mind to grow.",
-        "name": "Camilo P.",
-        "role": "Administrator · Pharmacies"
-      }
-    ]
   },
   "faq": {
     "eyebrow": "FAQ",
@@ -330,42 +332,50 @@
     "items": [
       {
         "q": "Do I need to install anything?",
-        "a": "No. You can use RootOrg from your browser. If you prefer, there are also apps for Android, iOS, Windows, macOS and Linux with the same account."
+        "a": "No. You can use RootOrg from the browser. There are also apps for Android, iOS, Windows, macOS and Linux with the same account."
       },
       {
-        "q": "Can I manage several stores and warehouses?",
-        "a": "Yes. You model your organization as a tree of units (stores, departments) and each can have its own physical locations with independent stock."
+        "q": "How does the free trial work?",
+        "a": "Every new organization gets 14 days with all features, no card needed. If you don't pick a plan when it ends, your data stays intact in read-only mode: nothing is deleted."
+      },
+      {
+        "q": "Can I keep selling if the internet goes down?",
+        "a": "Yes, on the Enterprise plan. The POS in the installed app on Android or desktop keeps selling and syncs when the connection is back. If a sale doesn't match the stock, it goes to review; it's never lost."
+      },
+      {
+        "q": "Do I need a barcode scanner?",
+        "a": "No. It works with a USB laser scanner, with your phone's camera, or by pairing your phone with the counter computer so whatever you scan shows up in the sale."
+      },
+      {
+        "q": "Can I load my catalog from Excel?",
+        "a": "Yes. Download the template, fill in categories, products, prices and stock, and upload it. Everything is validated before saving: if there are errors, nothing is loaded and you see what to fix."
+      },
+      {
+        "q": "Can I manage several branches and warehouses?",
+        "a": "Yes. You model your organization as a tree of branches and areas, each with its own warehouses. At the POS you can sell from all of them and stock is taken from each automatically."
       },
       {
         "q": "How do I control what each person sees?",
-        "a": "With custom roles. Each role groups per‑action permissions and is assigned to members of your organization."
+        "a": "With roles. The Professional and Enterprise plans let you create your own roles with per-action permissions."
       },
       {
         "q": "What if I make a mistake in an operation?",
-        "a": "Operations start as drafts and only affect stock once confirmed. A confirmed operation can be reversed, keeping the full record."
+        "a": "Operations start as drafts and only affect stock once confirmed. A confirmed operation can be reverted, keeping the full record."
       },
       {
-        "q": "Which costing method does it use?",
-        "a": "You can choose FIFO or average cost per product."
-      },
-      {
-        "q": "Can I belong to several organizations?",
-        "a": "Yes. One user can be a member of several organizations and switch between them without signing out."
-      },
-      {
-        "q": "Can I start for free?",
-        "a": "Yes. The Free plan needs no card and you can change plans whenever you need."
+        "q": "Are the reviews on this page real?",
+        "a": "Yes. Only people who sign in with an active account in an organization that uses RootOrg can review, and we publish all of them unedited."
       }
     ]
   },
   "finalCta": {
-    "title": "Get your inventory in order today",
-    "subtitle": "Create your organization for free and start operating in minutes.",
-    "primary": "Create a free account",
+    "title": "Bring order to your inventory today",
+    "subtitle": "Try RootOrg for 14 days with everything included. No card needed.",
+    "primary": "Start free trial",
     "secondary": "I already have an account"
   },
   "footer": {
-    "tagline": "Inventory, sales and teams for organizations with several locations.",
+    "tagline": "Inventory and sales for businesses with several branches and warehouses.",
     "product": "Product",
     "resources": "Resources",
     "legal": "Legal",
@@ -377,8 +387,74 @@
       "app": "Open the app",
       "contact": "Contact",
       "privacy": "Privacy",
-      "terms": "Terms"
+      "terms": "Terms",
+      "reviews": "Reviews"
     },
     "rights": "All rights reserved."
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "What RootOrg users say",
+    "subtitle": "Real reviews from verified customers. We don't write them or pick them.",
+    "write": "Write a review",
+    "count_one": "{{count}} review",
+    "count_other": "{{count}} reviews",
+    "distribution": "Reviews by stars",
+    "summaryEmpty": "No reviews have been published yet.",
+    "starsLabel": "{{value}} out of 5 stars",
+    "starsOption_one": "{{count}} star",
+    "starsOption_other": "{{count}} stars",
+    "verifiedBadge": "Verified customer",
+    "trust": {
+      "verified": "Only people who use RootOrg in an active organization can review.",
+      "unfiltered": "We publish all of them, good and bad, unedited.",
+      "own": "Everyone can edit or delete their review at any time."
+    },
+    "loading": "Loading reviews",
+    "error": "We couldn't load the reviews right now.",
+    "retry": "Try again",
+    "emptyTitle": "No reviews yet",
+    "emptyText": "If you already use RootOrg, tell us how it's going. Yours will be the first review other businesses see.",
+    "showing": "Showing the {{shown}} most recent of {{total}}.",
+    "errors": {
+      "credentials": "Wrong email or password.",
+      "forbidden": "Your account isn't active or you don't belong to an active organization.",
+      "invalid": "Check your input: the rating goes from 1 to 5 and the comment must be 10 to 600 characters long.",
+      "network": "We couldn't reach RootOrg. Please try again in a moment.",
+      "tooShort": "The comment needs at least {{min}} characters.",
+      "noRating": "Pick 1 to 5 stars."
+    },
+    "form": {
+      "title": {
+        "signIn": "Sign in to write a review",
+        "form": "Your review",
+        "notVerified": "You can't review yet",
+        "done": "Done!"
+      },
+      "signInIntro": "Use your RootOrg account. That's how we know the review comes from a real customer.",
+      "email": "Email",
+      "password": "Password",
+      "signIn": "Continue",
+      "privacy": "We only use your session to save your review and close it when you leave.",
+      "notVerified": "Reviews are for customers only: you need to be an active member of an organization that uses RootOrg. You can create yours and try RootOrg free for 14 days.",
+      "startTrial": "Try it free for 14 days",
+      "as": "Reviewing as {{name}}",
+      "rating": "Rating",
+      "comment": "Comment",
+      "commentPlaceholder": "What has worked for you and what would you improve?",
+      "jobTitle": "Job title",
+      "optional": "(optional)",
+      "jobTitlePlaceholder": "e.g. Warehouse lead",
+      "organization": "Organization shown",
+      "noOrganization": "Don't show my organization",
+      "publicNote": "It will be published as “{{name}}”, with your job title and organization if you add them.",
+      "publish": "Publish review",
+      "update": "Save changes",
+      "delete": "Delete my review",
+      "confirmDelete": "Delete your review? It will no longer appear on the page.",
+      "thanks": "Thank you. Your review is now published.",
+      "deleted": "Your review was deleted.",
+      "close": "Close"
+    }
   }
 }

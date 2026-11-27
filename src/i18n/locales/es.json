@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "RootOrg — Inventario y ventas para todas tus sedes",
-    "description": "RootOrg centraliza el inventario, las ventas y los equipos de tu organización: stock en tiempo real por ubicación, reservas, conteos, POS y reportes, en web, móvil y escritorio."
+    "description": "RootOrg centraliza el inventario y las ventas de tu negocio en todas tus sedes y bodegas: stock en tiempo real, POS con lector de códigos, ventas sin internet, importación desde Excel y reportes. Web, móvil y escritorio."
   },
   "a11y": {
     "skip": "Saltar al contenido",
@@ -16,19 +16,24 @@
     "features": "Funciones",
     "modules": "Módulos",
     "how": "Cómo funciona",
-    "pricing": "Precios",
+    "pricing": "Planes",
+    "reviews": "Opiniones",
     "faq": "FAQ",
     "signIn": "Iniciar sesión",
-    "getStarted": "Comenzar gratis"
+    "getStarted": "Probar gratis"
   },
   "hero": {
-    "eyebrow": "Inventario multi‑sede · Ventas · Equipos",
+    "eyebrow": "Inventario · Ventas y POS · Multi‑sede",
     "titleA": "Controla tu inventario y tus ventas",
     "titleB": "en todas tus sedes, en tiempo real",
-    "subtitle": "RootOrg reúne stock, operaciones, reservas, conteos y punto de venta en una sola plataforma, con roles y permisos para cada equipo. Disponible en web, móvil y escritorio.",
-    "primary": "Comenzar gratis",
+    "subtitle": "RootOrg reúne stock, operaciones, conteos, punto de venta y reportes en una sola plataforma, con roles y permisos para cada equipo. Vende con lector de códigos, con la cámara del celular o sin internet.",
+    "primary": "Probar 14 días gratis",
     "secondary": "Ver cómo funciona",
-    "chips": ["Multi‑sede y multi‑ubicación", "Roles y permisos", "Web, móvil y escritorio"],
+    "chips": [
+      "14 días gratis con todo incluido",
+      "Lector, cámara o celular como escáner",
+      "Sigue vendiendo sin internet"
+    ],
     "floatLowStock": "Stock bajo",
     "floatLowStockDetail": "Tornillo hex 1/4\" · Bodega Norte",
     "floatSale": "Venta confirmada",
@@ -76,19 +81,19 @@
         "fix": "Traslados, ajustes y conteos físicos que dejan rastro y corrigen diferencias."
       },
       {
-        "pain": "Ventas y reservas sin trazabilidad ni responsables.",
-        "fix": "Cada venta, reserva y operación queda con estado, autor y fecha — y se puede revertir."
+        "pain": "Ventas que se detienen cuando se cae el internet o falta el lector.",
+        "fix": "El POS lee códigos con lector, cámara o celular, y la app instalada sigue vendiendo sin conexión y sincroniza al volver."
       }
     ]
   },
   "features": {
     "eyebrow": "Funciones",
     "title": "Todo lo que tu inventario necesita, en un solo lugar",
-    "subtitle": "Módulos que trabajan juntos para que siempre sepas qué tienes, dónde está y quién lo movió.",
+    "subtitle": "Módulos que trabajan juntos para que siempre sepas qué tienes, dónde está, quién lo movió y cuánto vendiste.",
     "items": {
       "stock": {
         "title": "Stock en tiempo real",
-        "desc": "Existencias disponibles, reservadas y totales por producto, sede y ubicación física."
+        "desc": "Existencias disponibles, reservadas y totales por producto, sede y bodega, con un stock mínimo por producto que avisa cuando algo se está acabando."
       },
       "operations": {
         "title": "Operaciones trazables",
@@ -102,16 +107,36 @@
         "title": "Conteos físicos",
         "desc": "Planifica y registra conteos por ubicación; las diferencias generan ajustes automáticos."
       },
-      "catalog": {
-        "title": "Catálogo y costeo",
-        "desc": "Productos y categorías con identificadores propios y costeo FIFO o promedio."
+      "importing": {
+        "title": "Carga desde Excel",
+        "desc": "Sube categorías, productos, precios y stock en un solo libro. Si algo falla, no se carga nada y te decimos qué fila corregir."
+      },
+      "scanning": {
+        "title": "Escanea como prefieras",
+        "desc": "Lector láser, la cámara del celular o un celular vinculado al computador: el código llega a la venta o abre la ficha del producto."
       },
       "reports": {
         "title": "Dashboard y reportes",
-        "desc": "Tendencias de stock, actividad diaria, comparativos por periodo y reservas en un vistazo."
+        "desc": "Tendencias de stock, actividad diaria y resúmenes de ventas e inventario que puedes descargar en Excel o PDF."
+      },
+      "offline": {
+        "title": "Vende sin internet",
+        "desc": "Si se cae la conexión, el POS de la app instalada (Android y escritorio) sigue vendiendo. Al volver, sincroniza solo; lo que no cuadre queda en revisión, nunca se pierde ni deja stock negativo."
+      },
+      "alerts": {
+        "title": "Avisos que importan",
+        "desc": "Stock bajo, traslados recibidos, créditos y cotizaciones por vencer. Cada persona elige qué avisos recibir."
       }
     },
-    "opTypes": ["Compra", "Venta", "Devolución", "Traslado", "Ajuste", "Carga inicial"]
+    "opTypes": [
+      "Compra",
+      "Venta",
+      "Devolución de cliente",
+      "Devolución a proveedor",
+      "Traslado",
+      "Ajuste",
+      "Carga inicial"
+    ]
   },
   "modules": {
     "eyebrow": "Módulos",
@@ -122,20 +147,20 @@
         "label": "Inventario",
         "title": "Sabe exactamente qué tienes y dónde",
         "points": [
-          "Stock por producto, sede y ubicación física",
+          "Stock por producto, sede y bodega",
           "Operaciones con movimientos de entrada y salida",
           "Reservas y conteos físicos con ajustes automáticos",
-          "Dashboard con tendencias y reportes por periodo"
+          "Carga inicial del catálogo, precios y stock desde Excel"
         ]
       },
       "sales": {
         "label": "Ventas y POS",
-        "title": "Vende desde cualquier sede, sin descuadres",
+        "title": "Vende desde cualquier sede, con o sin equipo",
         "points": [
-          "Punto de venta rápido, pensado para mostrador",
-          "Cotizaciones que se convierten en ventas",
-          "Clientes, listas de precios y créditos",
-          "Reporte de ventas conectado al inventario"
+          "POS con lector láser, cámara o celular vinculado, e impresión del comprobante",
+          "Vende de varias bodegas: el sistema reparte la salida automáticamente",
+          "Cotizaciones, clientes, listas de precios y créditos",
+          "Sigue vendiendo sin internet en la app instalada"
         ]
       },
       "organization": {
@@ -152,10 +177,10 @@
         "label": "Alertas y solicitudes",
         "title": "Que nada se te pase",
         "points": [
-          "Notificaciones de actividad relevante en tiempo real",
-          "Solicitudes e invitaciones para unirse a una organización",
-          "Bandeja centralizada con contador de pendientes",
-          "Visibilidad según el rol de cada persona"
+          "Stock bajo, traslados recibidos y pagos de ventas a crédito",
+          "Recordatorios de créditos y cotizaciones por vencer",
+          "Cada persona elige qué avisos recibir",
+          "Si alguien ya atendió una solicitud, deja de estar pendiente para los demás"
         ]
       }
     }
@@ -166,15 +191,15 @@
     "steps": [
       {
         "title": "Crea tu organización",
-        "desc": "Regístrate, verifica tu correo y crea tu organización en minutos."
+        "desc": "Regístrate, verifica tu correo y empieza tu prueba de 14 días con todo incluido."
       },
       {
-        "title": "Configura tu estructura",
-        "desc": "Agrega sedes, ubicaciones, roles y tu catálogo de productos. Invita a tu equipo."
+        "title": "Carga tu catálogo",
+        "desc": "Sube productos, precios y stock desde Excel, agrega sedes y bodegas e invita a tu equipo."
       },
       {
-        "title": "Opera y mide",
-        "desc": "Registra compras, ventas y traslados; sigue el stock y los reportes en tiempo real."
+        "title": "Vende y mide",
+        "desc": "Vende con o sin lector, registra compras y traslados, y sigue el stock y los reportes en tiempo real."
       }
     ]
   },
@@ -211,7 +236,7 @@
   "platforms": {
     "eyebrow": "Multiplataforma",
     "title": "Donde esté tu equipo",
-    "subtitle": "La misma experiencia en el navegador, en el celular de tu vendedor y en el computador del mostrador.",
+    "subtitle": "La misma cuenta en el navegador, en el celular de tu vendedor y en el computador del mostrador. La app instalada en Android y escritorio sigue vendiendo sin internet.",
     "items": ["Web", "Android", "iOS", "Windows", "macOS", "Linux"],
     "cta": "Abrir la app web"
   },
@@ -220,7 +245,7 @@
       {
         "value": 6,
         "suffix": "",
-        "label": "plataformas soportadas"
+        "label": "plataformas: web, Android, iOS, Windows, macOS y Linux"
       },
       {
         "value": 7,
@@ -228,94 +253,71 @@
         "label": "tipos de operación de inventario"
       },
       {
-        "value": 10,
-        "suffix": "+",
-        "label": "módulos integrados"
+        "value": 3,
+        "suffix": "",
+        "label": "formas de leer códigos: lector, cámara y celular"
       },
       {
-        "value": 2,
+        "value": 14,
         "suffix": "",
-        "label": "métodos de costeo: FIFO y promedio"
+        "label": "días de prueba con todo incluido"
       }
     ]
   },
   "pricing": {
-    "eyebrow": "Precios",
+    "eyebrow": "Planes",
     "title": "Planes que crecen contigo",
-    "subtitle": "Empieza gratis. Cambia de plan cuando tu operación lo necesite.",
-    "monthly": "Mensual",
-    "yearly": "Anual",
-    "save": "Ahorra 20%",
+    "subtitle": "Empieza con {{days}} días gratis y elige el plan que se ajusta a tu operación.",
+    "trialTitle": "{{days}} días gratis con todo incluido.",
+    "trialText": "Toda organización nueva empieza con las funciones del plan Empresarial. Sin tarjeta. Si la prueba termina, tus datos quedan intactos en solo lectura hasta que elijas un plan.",
+    "trialCta": "Empezar la prueba",
+    "popular": "Más elegido",
     "perMonth": "/mes",
-    "billedYearly": "facturado anualmente",
-    "popular": "Más popular",
-    "custom": "A medida",
+    "unlimited": "Ilimitado",
+    "limits": {
+      "users": "Usuarios",
+      "branches": "Sucursales",
+      "warehouses": "Bodegas"
+    },
+    "custom": "¿Necesitas otra combinación de módulos o límites?",
+    "customCta": "Armemos un plan a tu medida",
     "plans": {
-      "free": {
-        "name": "Gratis",
-        "desc": "Para empezar a ordenar tu inventario.",
-        "cta": "Comenzar gratis",
+      "basic": {
+        "name": "Básico",
+        "desc": "Para negocios que solo necesitan controlar su inventario.",
+        "cta": "Probar gratis",
         "features": [
-          "1 organización",
-          "Hasta 2 sedes",
-          "Hasta 3 usuarios",
-          "Inventario, reservas y conteos",
-          "Dashboard básico"
+          "Inventario completo: stock, operaciones, reservas y conteos",
+          "Carga del catálogo desde Excel",
+          "Busca productos escaneando su código",
+          "Reportes de inventario en Excel y PDF",
+          "Roles predefinidos"
         ]
       },
-      "pro": {
-        "name": "Pro",
-        "desc": "Para negocios con varias sedes que venden todos los días.",
-        "cta": "Probar Pro",
+      "professional": {
+        "name": "Profesional",
+        "desc": "Para negocios que venden todos los días.",
+        "cta": "Probar gratis",
         "features": [
-          "Todo lo de Gratis",
-          "Sedes y ubicaciones ilimitadas",
-          "Hasta 25 usuarios",
-          "Módulo de Ventas y POS",
+          "Todo lo de Básico",
+          "Ventas y POS: clientes, precios, pedidos, pagos y devoluciones",
+          "POS con lector, cámara o celular, e impresión del comprobante",
+          "Cotizaciones",
           "Roles y permisos personalizados",
-          "Reportes por periodo"
+          "Facturación electrónica (próximamente)"
         ]
       },
       "enterprise": {
-        "name": "Empresa",
-        "desc": "Para organizaciones con necesidades a medida.",
-        "cta": "Hablar con ventas",
+        "name": "Empresarial",
+        "desc": "Para varias sucursales, ventas en campo o conexión inestable.",
+        "cta": "Hablar con nosotros",
         "features": [
-          "Todo lo de Pro",
-          "Usuarios ilimitados",
-          "Módulos opcionales (facturación)",
-          "Soporte prioritario",
-          "Acompañamiento en la implementación"
+          "Todo lo de Profesional",
+          "Ventas sin conexión en la app instalada",
+          "Usuarios, sucursales y bodegas ilimitados"
         ]
       }
     }
-  },
-  "testimonials": {
-    "eyebrow": "Testimonios",
-    "title": "Equipos que ya cuadran sus números",
-    "note": "Testimonios ilustrativos",
-    "items": [
-      {
-        "quote": "Pasamos de tres hojas de cálculo a una sola fuente de verdad. Los traslados entre sedes por fin cuadran.",
-        "name": "María G.",
-        "role": "Gerente de operaciones · Ferretería"
-      },
-      {
-        "quote": "El POS es rápido y el inventario se descuenta solo. Mis vendedores lo aprendieron en una tarde.",
-        "name": "Andrés R.",
-        "role": "Dueño · Distribuidora"
-      },
-      {
-        "quote": "Los conteos físicos ahora toman la mitad del tiempo y las diferencias se ajustan con trazabilidad.",
-        "name": "Laura M.",
-        "role": "Jefe de bodega · Retail"
-      },
-      {
-        "quote": "Poder dar permisos por rol y por sede nos dio tranquilidad para crecer.",
-        "name": "Camilo P.",
-        "role": "Administrador · Farmacias"
-      }
-    ]
   },
   "faq": {
     "eyebrow": "FAQ",
@@ -323,42 +325,50 @@
     "items": [
       {
         "q": "¿Necesito instalar algo?",
-        "a": "No. Puedes usar RootOrg desde el navegador. Si lo prefieres, también hay apps para Android, iOS, Windows, macOS y Linux con la misma cuenta."
+        "a": "No. Puedes usar RootOrg desde el navegador. También hay apps para Android, iOS, Windows, macOS y Linux con la misma cuenta."
+      },
+      {
+        "q": "¿Cómo funciona la prueba gratis?",
+        "a": "Toda organización nueva tiene 14 días con todas las funciones, sin tarjeta. Si al terminar no eliges un plan, tu información queda intacta en solo lectura: no se borra nada."
+      },
+      {
+        "q": "¿Puedo seguir vendiendo si se cae el internet?",
+        "a": "Sí, en el plan Empresarial. El POS de la app instalada en Android o escritorio sigue vendiendo y sincroniza al volver la conexión. Si una venta no cuadra con el stock, queda en revisión; nunca se pierde."
+      },
+      {
+        "q": "¿Necesito un lector de códigos de barras?",
+        "a": "No. Funciona con un lector láser USB, con la cámara del celular o vinculando tu celular al computador del mostrador para que lo que escanees aparezca en la venta."
+      },
+      {
+        "q": "¿Puedo cargar mi catálogo desde Excel?",
+        "a": "Sí. Descargas la plantilla, la llenas con categorías, productos, precios y stock, y la subes. Se valida todo antes de guardar: si hay errores, no se carga nada y ves qué corregir."
       },
       {
         "q": "¿Puedo manejar varias sedes y bodegas?",
-        "a": "Sí. Modelas tu organización como un árbol de unidades (sedes, áreas) y cada una puede tener sus propias ubicaciones físicas con stock independiente."
+        "a": "Sí. Modelas tu organización como un árbol de sedes y áreas, cada una con sus bodegas. En el POS puedes vender de todas y el sistema reparte la salida entre bodegas."
       },
       {
         "q": "¿Cómo controlo lo que ve cada persona?",
-        "a": "Con roles personalizados. Cada rol agrupa permisos por acción y se asigna a los miembros de tu organización."
+        "a": "Con roles. Los planes Profesional y Empresarial permiten crear roles propios con permisos por acción."
       },
       {
         "q": "¿Qué pasa si me equivoco en una operación?",
         "a": "Las operaciones empiezan como borrador y solo afectan el stock al confirmarse. Una operación confirmada se puede revertir dejando el registro completo."
       },
       {
-        "q": "¿Qué método de costeo usa?",
-        "a": "Puedes elegir FIFO o costo promedio por producto."
-      },
-      {
-        "q": "¿Puedo pertenecer a varias organizaciones?",
-        "a": "Sí. Un mismo usuario puede ser miembro de varias organizaciones y cambiar entre ellas sin cerrar sesión."
-      },
-      {
-        "q": "¿Puedo empezar gratis?",
-        "a": "Sí. El plan Gratis no requiere tarjeta y puedes cambiar de plan cuando lo necesites."
+        "q": "¿Las opiniones de esta página son reales?",
+        "a": "Sí. Solo puede opinar quien inicia sesión con una cuenta activa en una organización que usa RootOrg, y publicamos todas sin editarlas."
       }
     ]
   },
   "finalCta": {
     "title": "Pon orden en tu inventario hoy",
-    "subtitle": "Crea tu organización gratis y empieza a operar en minutos.",
-    "primary": "Crear cuenta gratis",
+    "subtitle": "Prueba RootOrg 14 días con todo incluido. Sin tarjeta.",
+    "primary": "Empezar prueba gratis",
     "secondary": "Ya tengo cuenta"
   },
   "footer": {
-    "tagline": "Inventario, ventas y equipos para organizaciones con varias sedes.",
+    "tagline": "Inventario y ventas para negocios con varias sedes y bodegas.",
     "product": "Producto",
     "resources": "Recursos",
     "legal": "Legal",
@@ -370,8 +380,74 @@
       "app": "Abrir la app",
       "contact": "Contacto",
       "privacy": "Privacidad",
-      "terms": "Términos"
+      "terms": "Términos",
+      "reviews": "Opiniones"
     },
     "rights": "Todos los derechos reservados."
+  },
+  "reviews": {
+    "eyebrow": "Opiniones",
+    "title": "Lo que dicen quienes usan RootOrg",
+    "subtitle": "Opiniones reales de clientes verificados. No las escribimos ni las elegimos nosotros.",
+    "write": "Dar mi opinión",
+    "count_one": "{{count}} opinión",
+    "count_other": "{{count}} opiniones",
+    "distribution": "Opiniones por estrellas",
+    "summaryEmpty": "Todavía no hay opiniones publicadas.",
+    "starsLabel": "{{value}} de 5 estrellas",
+    "starsOption_one": "{{count}} estrella",
+    "starsOption_other": "{{count}} estrellas",
+    "verifiedBadge": "Cliente verificado",
+    "trust": {
+      "verified": "Solo opinan personas que usan RootOrg en una organización activa.",
+      "unfiltered": "Publicamos todas, positivas y negativas, sin editarlas.",
+      "own": "Cada quien puede editar o borrar su opinión cuando quiera."
+    },
+    "loading": "Cargando opiniones",
+    "error": "No pudimos cargar las opiniones en este momento.",
+    "retry": "Intentar de nuevo",
+    "emptyTitle": "Aún no hay opiniones",
+    "emptyText": "Si ya usas RootOrg, cuéntanos cómo te ha ido. Tu opinión será la primera que vean otros negocios.",
+    "showing": "Mostrando las {{shown}} más recientes de {{total}}.",
+    "errors": {
+      "credentials": "Correo o contraseña incorrectos.",
+      "forbidden": "Tu cuenta no está activa o no perteneces a una organización activa.",
+      "invalid": "Revisa los datos: la calificación va de 1 a 5 y el comentario debe tener entre 10 y 600 caracteres.",
+      "network": "No pudimos conectar con RootOrg. Inténtalo de nuevo en un momento.",
+      "tooShort": "El comentario debe tener al menos {{min}} caracteres.",
+      "noRating": "Elige de 1 a 5 estrellas."
+    },
+    "form": {
+      "title": {
+        "signIn": "Inicia sesión para opinar",
+        "form": "Tu opinión",
+        "notVerified": "Aún no puedes opinar",
+        "done": "¡Listo!"
+      },
+      "signInIntro": "Usa tu cuenta de RootOrg. Así sabemos que la opinión viene de un cliente real.",
+      "email": "Correo",
+      "password": "Contraseña",
+      "signIn": "Continuar",
+      "privacy": "Solo usamos tu sesión para guardar tu opinión y la cerramos al salir.",
+      "notVerified": "Las opiniones son solo de clientes: necesitas ser miembro activo de una organización que use RootOrg. Puedes crear la tuya y probar RootOrg 14 días gratis.",
+      "startTrial": "Probar 14 días gratis",
+      "as": "Opinas como {{name}}",
+      "rating": "Calificación",
+      "comment": "Comentario",
+      "commentPlaceholder": "¿Qué te ha funcionado y qué mejorarías?",
+      "jobTitle": "Cargo",
+      "optional": "(opcional)",
+      "jobTitlePlaceholder": "Ej.: Jefe de bodega",
+      "organization": "Organización que se muestra",
+      "noOrganization": "No mostrar mi organización",
+      "publicNote": "Se publicará como «{{name}}», con tu cargo y la organización si los indicas.",
+      "publish": "Publicar opinión",
+      "update": "Guardar cambios",
+      "delete": "Borrar mi opinión",
+      "confirmDelete": "¿Borrar tu opinión? Dejará de verse en la página.",
+      "thanks": "Gracias. Tu opinión ya está publicada.",
+      "deleted": "Tu opinión fue borrada.",
+      "close": "Cerrar"
+    }
   }
 }
