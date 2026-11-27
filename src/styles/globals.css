@@ -1,0 +1,196 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/plus-jakarta-sans';
+
+/* Dark mode is driven by data-theme on <html> (set before paint in index.html). */
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+/*
+ * Brand tokens mirrored from root-org-frontend:
+ *   lib/core/design_system/colors/app_palette.dart
+ *   lib/core/design_system/colors/app_colors.dart
+ * Orange is an accent only: never put white text on it (3.2:1); use --on-accent.
+ */
+:root {
+  --primary: #245b73; /* petrol */
+  --on-primary: #ffffff;
+  --primary-container: #dcebf0; /* lightBlue */
+  --on-primary-container: #183b50;
+  --emphasis: #183b50; /* deepBlue */
+  --accent: #d97736; /* orange */
+  --on-accent: #1a1f24;
+  --accent-container: #fbe9dc;
+  --on-accent-container: #6b3412;
+  --bg: #f7f8fa; /* cream */
+  --surface: #ffffff;
+  --surface-2: #f0f3f6;
+  --surface-3: #e3eaef;
+  --fg: #252d34; /* graphite */
+  --fg-muted: #66727c; /* grayText */
+  --outline: #b9c4cc;
+  --outline-variant: #e1e7ec;
+  --success: #1b7a4b;
+  --warning: #b4561c;
+  --error: #ba1a1a;
+  --chart-green: #1baf7a;
+  --chart-amber: #eda100;
+  --chart-blue: #2a78d6;
+  --chart-magenta: #e87ba4;
+  --chart-violet: #4a3aa7;
+  --shadow-color: 24 59 80; /* deepBlue rgb */
+  --band-from: #183b50;
+  --band-to: #245b73;
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --primary: #8cc3d9; /* petrolLight */
+  --on-primary: #0b2f40;
+  --primary-container: #1f4a5e;
+  --on-primary-container: #dcebf0;
+  --emphasis: #b7d3e3;
+  --accent: #f0a070; /* orangeLight */
+  --on-accent: #3e1d06;
+  --accent-container: #5a2f12;
+  --on-accent-container: #ffdcc6;
+  --bg: #0f1a21;
+  --surface: #16242d;
+  --surface-2: #1d2f3a;
+  --surface-3: #263b48;
+  --fg: #e6ecf0;
+  --fg-muted: #a3b0ba;
+  --outline: #52646f;
+  --outline-variant: #2a3d49;
+  --success: #6fd3a0;
+  --warning: #f0a070;
+  --error: #ffb4ab;
+  --chart-green: #199e70;
+  --chart-amber: #c98500;
+  --chart-blue: #3987e5;
+  --chart-magenta: #d55181;
+  --chart-violet: #9085e9;
+  --shadow-color: 0 0 0;
+  --band-from: #16242d;
+  --band-to: #1f4a5e;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-primary-container: var(--primary-container);
+  --color-on-primary-container: var(--on-primary-container);
+  --color-emphasis: var(--emphasis);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-accent-container: var(--accent-container);
+  --color-on-accent-container: var(--on-accent-container);
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-error: var(--error);
+  --color-chart-green: var(--chart-green);
+  --color-chart-amber: var(--chart-amber);
+  --color-chart-blue: var(--chart-blue);
+  --color-chart-magenta: var(--chart-magenta);
+  --color-chart-violet: var(--chart-violet);
+  /* Fixed brand colors that don't flip with the theme. */
+  --color-petrol: #245b73;
+  --color-deep-blue: #183b50;
+  --color-light-blue: #dcebf0;
+  --color-orange: #d97736;
+  --color-graphite: #252d34;
+
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Plus Jakarta Sans Variable', 'Inter Variable', ui-sans-serif, sans-serif;
+
+  /* AppRadius: sm 8, md 12, lg 16, xl 24 */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --shadow-card:
+    0 1px 2px rgb(var(--shadow-color) / 0.06), 0 4px 16px rgb(var(--shadow-color) / 0.06);
+  --shadow-lift:
+    0 2px 4px rgb(var(--shadow-color) / 0.08), 0 16px 40px rgb(var(--shadow-color) / 0.14);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  ::selection {
+    background: var(--primary-container);
+    color: var(--on-primary-container);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@utility dot-grid {
+  background-image: radial-gradient(circle at 1px 1px, var(--outline-variant) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+@utility text-gradient {
+  background: linear-gradient(100deg, var(--primary) 10%, var(--accent) 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@utility animate-marquee {
+  animation: marquee 40s linear infinite;
+}

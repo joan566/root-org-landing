@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RootOrg — Inventario y ventas para todas tus sedes</title>
+    <meta
+      name="description"
+      content="RootOrg centraliza el inventario, las ventas y los equipos de tu organización: stock en tiempo real por ubicación, reservas, conteos, POS y reportes, en web, móvil y escritorio."
+    />
+    <meta name="theme-color" content="#245B73" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0F1A21" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="RootOrg" />
+    <meta property="og:title" content="RootOrg — Inventario y ventas para todas tus sedes" />
+    <meta
+      property="og:description"
+      content="Stock en tiempo real por sede y ubicación, operaciones trazables, POS, roles y permisos. Web, móvil y escritorio."
+    />
+    <meta property="og:image" content="/og-image.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Apply the stored/system theme before paint to avoid a flash. -->
+    <script>
+      (function () {
+        var t = null
+        try {
+          t = localStorage.getItem('rootorg.theme')
+        } catch (e) {}
+        if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        document.documentElement.dataset.theme = t
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

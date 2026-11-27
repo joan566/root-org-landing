@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#183B50"/>
+      <stop offset="1" stop-color="#245B73"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <circle cx="1080" cy="560" r="260" fill="#D97736" opacity="0.25"/>
+  <g transform="translate(96 150) scale(1.6)" fill="#FFFFFF">
+    <path d="M41.20 17.00 65.58 31.08 80.30 22.58 41.20 0.00 2.10 22.58 16.82 31.08ZM26.10 52.28 26.10 52.28 19.55 48.50 13.00 44.72ZM82.40 26.21 43.30 48.79 43.30 93.94 82.40 71.36ZM56.30 52.28 69.40 44.72 69.40 66.87 56.30 74.43ZM26.10 86.43 26.10 74.43 13.00 66.87 13.00 44.72 0.00 37.21 0.00 71.36Z"/>
+    <path d="M13.00 44.72 19.55 48.50 39.10 59.79 39.10 48.79 0.00 26.21 0.00 37.21Z" opacity="0.7"/>
+  </g>
+  <text x="96" y="380" font-family="Arial, sans-serif" font-size="84" font-weight="800" fill="#FFFFFF">RootOrg</text>
+  <text x="96" y="450" font-family="Arial, sans-serif" font-size="36" fill="#DCEBF0">Inventario y ventas para todas tus sedes</text>
+</svg>

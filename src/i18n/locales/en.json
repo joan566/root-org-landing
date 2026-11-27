@@ -1,0 +1,384 @@
+{
+  "meta": {
+    "title": "RootOrg — Inventory and sales across every location",
+    "description": "RootOrg brings your organization's inventory, sales and teams together: real‑time stock per location, reservations, counts, POS and reports, on web, mobile and desktop."
+  },
+  "a11y": {
+    "skip": "Skip to content",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "themeLight": "Switch to light theme",
+    "themeDark": "Switch to dark theme",
+    "language": "Language",
+    "home": "RootOrg, home"
+  },
+  "nav": {
+    "features": "Features",
+    "modules": "Modules",
+    "how": "How it works",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "signIn": "Sign in",
+    "getStarted": "Start for free"
+  },
+  "hero": {
+    "eyebrow": "Multi‑location inventory · Sales · Teams",
+    "titleA": "Control your inventory and sales",
+    "titleB": "across every location, in real time",
+    "subtitle": "RootOrg brings stock, operations, reservations, counts and point of sale into one platform, with roles and permissions for every team. Available on web, mobile and desktop.",
+    "primary": "Start for free",
+    "secondary": "See how it works",
+    "chips": ["Multi‑site and multi‑location", "Roles and permissions", "Web, mobile and desktop"],
+    "floatLowStock": "Low stock",
+    "floatLowStockDetail": "Hex bolt 1/4\" · North Warehouse",
+    "floatSale": "Sale confirmed",
+    "floatSaleDetail": "Downtown store · 2 min ago"
+  },
+  "mockup": {
+    "dashboard": "Inventory dashboard",
+    "period": "Last 30 days",
+    "kpiStock": "Units in stock",
+    "kpiReserved": "Reserved",
+    "kpiOps": "Operations",
+    "kpiLow": "Below minimum",
+    "chartTitle": "Stock by location",
+    "activity": "Recent activity",
+    "act1": "Transfer · North Warehouse → Downtown",
+    "act2": "Purchase confirmed · 240 units",
+    "act3": "Physical count closed · South store",
+    "locations": ["North Warehouse", "Downtown", "South store", "South Warehouse"],
+    "pos": "Point of sale",
+    "posSearch": "Search product or code…",
+    "posTotal": "Total",
+    "posCharge": "Charge",
+    "posCustomer": "Customer: Walk‑in",
+    "products": ["Drill 650W", "Drill bit 8 mm", "Tape measure 5 m", "Nitrile gloves"],
+    "org": "Organization",
+    "roles": "Roles"
+  },
+  "logos": {
+    "title": "Built for businesses that operate in more than one place",
+    "items": [
+      "Hardware stores",
+      "Distributors",
+      "Retail",
+      "Restaurants",
+      "Pharmacies",
+      "Warehouses"
+    ]
+  },
+  "problem": {
+    "eyebrow": "The problem",
+    "title": "Spreadsheets don't scale with your operation",
+    "subtitle": "Once the business grows to several locations, the numbers stop adding up. RootOrg turns every movement into a traceable record.",
+    "before": "Before",
+    "after": "With RootOrg",
+    "items": [
+      {
+        "pain": "Inventory in spreadsheets nobody updates on time.",
+        "fix": "Real‑time stock per product and location, updated with every confirmed operation."
+      },
+      {
+        "pain": "Stock that doesn't match between warehouses and stores.",
+        "fix": "Transfers, adjustments and physical counts that leave a trail and fix differences."
+      },
+      {
+        "pain": "Sales and reservations with no traceability or owner.",
+        "fix": "Every sale, reservation and operation keeps its status, author and date — and can be reversed."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "Features",
+    "title": "Everything your inventory needs, in one place",
+    "subtitle": "Modules that work together so you always know what you have, where it is and who moved it.",
+    "items": {
+      "stock": {
+        "title": "Real‑time stock",
+        "desc": "Available, reserved and total quantities per product, store and physical location."
+      },
+      "operations": {
+        "title": "Traceable operations",
+        "desc": "Purchases, sales, returns, transfers, adjustments and initial loads with a draft → confirmed → reversed flow."
+      },
+      "reservations": {
+        "title": "Reservations",
+        "desc": "Hold units for a customer or order without losing sight of available stock."
+      },
+      "counts": {
+        "title": "Physical counts",
+        "desc": "Plan and record counts per location; differences become automatic adjustments."
+      },
+      "catalog": {
+        "title": "Catalog and costing",
+        "desc": "Products and categories with their own identifiers and FIFO or average costing."
+      },
+      "reports": {
+        "title": "Dashboard and reports",
+        "desc": "Stock trends, daily activity, period comparisons and reservations at a glance."
+      }
+    },
+    "opTypes": ["Purchase", "Sale", "Return", "Transfer", "Adjustment", "Initial load"]
+  },
+  "modules": {
+    "eyebrow": "Modules",
+    "title": "One platform, your whole operation",
+    "subtitle": "Start with inventory and turn on the modules your organization needs.",
+    "tabs": {
+      "inventory": {
+        "label": "Inventory",
+        "title": "Know exactly what you have and where",
+        "points": [
+          "Stock per product, store and physical location",
+          "Operations with inbound and outbound movements",
+          "Reservations and physical counts with automatic adjustments",
+          "Dashboard with trends and period reports"
+        ]
+      },
+      "sales": {
+        "label": "Sales & POS",
+        "title": "Sell from any store, with stock that adds up",
+        "points": [
+          "Fast point of sale, built for the counter",
+          "Quotations that turn into sales",
+          "Customers, price lists and credit",
+          "Sales report connected to inventory"
+        ]
+      },
+      "organization": {
+        "label": "Organization",
+        "title": "Your structure, just as it is",
+        "points": [
+          "Hierarchical organization units: company, stores, departments",
+          "Physical locations per unit (warehouses, shelves, displays)",
+          "Custom roles with fine‑grained permissions",
+          "Member invitations and multiple organizations per user"
+        ]
+      },
+      "notifications": {
+        "label": "Alerts & requests",
+        "title": "Don't miss a thing",
+        "points": [
+          "Real‑time notifications for relevant activity",
+          "Requests and invitations to join an organization",
+          "One inbox with a pending counter",
+          "Visibility based on each person's role"
+        ]
+      }
+    }
+  },
+  "how": {
+    "eyebrow": "How it works",
+    "title": "Up and running in three steps",
+    "steps": [
+      {
+        "title": "Create your organization",
+        "desc": "Sign up, verify your email and create your organization in minutes."
+      },
+      {
+        "title": "Set up your structure",
+        "desc": "Add stores, locations, roles and your product catalog. Invite your team."
+      },
+      {
+        "title": "Operate and measure",
+        "desc": "Record purchases, sales and transfers; follow stock and reports in real time."
+      }
+    ]
+  },
+  "multiorg": {
+    "eyebrow": "Multi‑location",
+    "title": "Built for organizations with structure",
+    "subtitle": "Model your company as a tree of units. Everyone sees and operates only what their role allows, in the locations they belong to.",
+    "points": [
+      {
+        "title": "Flexible hierarchy",
+        "desc": "Company → stores → departments, with physical locations in each."
+      },
+      {
+        "title": "Fine‑grained permissions",
+        "desc": "Custom roles per organization, with per‑action permissions."
+      },
+      {
+        "title": "Multiple organizations",
+        "desc": "One user can belong to several and switch between them."
+      }
+    ],
+    "tree": {
+      "root": "Andes Hardware",
+      "unitA": "Downtown store",
+      "unitB": "North store",
+      "locA1": "Counter",
+      "locA2": "Stockroom",
+      "locB1": "Main warehouse",
+      "roleAdmin": "Administrator",
+      "roleSeller": "Sales",
+      "roleWarehouse": "Warehouse"
+    }
+  },
+  "platforms": {
+    "eyebrow": "Cross‑platform",
+    "title": "Wherever your team is",
+    "subtitle": "The same experience in the browser, on your sales rep's phone and on the computer at the counter.",
+    "items": ["Web", "Android", "iOS", "Windows", "macOS", "Linux"],
+    "cta": "Open the web app"
+  },
+  "stats": {
+    "items": [
+      {
+        "value": 6,
+        "suffix": "",
+        "label": "supported platforms"
+      },
+      {
+        "value": 7,
+        "suffix": "",
+        "label": "inventory operation types"
+      },
+      {
+        "value": 10,
+        "suffix": "+",
+        "label": "integrated modules"
+      },
+      {
+        "value": 2,
+        "suffix": "",
+        "label": "costing methods: FIFO and average"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Plans that grow with you",
+    "subtitle": "Start for free. Switch plans when your operation needs it.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "save": "Save 20%",
+    "perMonth": "/mo",
+    "billedYearly": "billed yearly",
+    "popular": "Most popular",
+    "custom": "Custom",
+    "plans": {
+      "free": {
+        "name": "Free",
+        "desc": "To start getting your inventory in order.",
+        "cta": "Start for free",
+        "features": [
+          "1 organization",
+          "Up to 2 stores",
+          "Up to 3 users",
+          "Inventory, reservations and counts",
+          "Basic dashboard"
+        ]
+      },
+      "pro": {
+        "name": "Pro",
+        "desc": "For multi‑location businesses that sell every day.",
+        "cta": "Try Pro",
+        "features": [
+          "Everything in Free",
+          "Unlimited stores and locations",
+          "Up to 25 users",
+          "Sales & POS module",
+          "Custom roles and permissions",
+          "Period reports"
+        ]
+      },
+      "enterprise": {
+        "name": "Enterprise",
+        "desc": "For organizations with tailored needs.",
+        "cta": "Talk to sales",
+        "features": [
+          "Everything in Pro",
+          "Unlimited users",
+          "Optional modules (billing)",
+          "Priority support",
+          "Onboarding assistance"
+        ]
+      }
+    }
+  },
+  "testimonials": {
+    "eyebrow": "Testimonials",
+    "title": "Teams whose numbers finally add up",
+    "note": "Illustrative testimonials",
+    "items": [
+      {
+        "quote": "We went from three spreadsheets to a single source of truth. Transfers between stores finally add up.",
+        "name": "María G.",
+        "role": "Operations manager · Hardware"
+      },
+      {
+        "quote": "The POS is fast and stock updates on its own. My sales team learned it in one afternoon.",
+        "name": "Andrés R.",
+        "role": "Owner · Distributor"
+      },
+      {
+        "quote": "Physical counts take half the time and differences are adjusted with full traceability.",
+        "name": "Laura M.",
+        "role": "Warehouse lead · Retail"
+      },
+      {
+        "quote": "Being able to grant permissions per role and per store gave us peace of mind to grow.",
+        "name": "Camilo P.",
+        "role": "Administrator · Pharmacies"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "q": "Do I need to install anything?",
+        "a": "No. You can use RootOrg from your browser. If you prefer, there are also apps for Android, iOS, Windows, macOS and Linux with the same account."
+      },
+      {
+        "q": "Can I manage several stores and warehouses?",
+        "a": "Yes. You model your organization as a tree of units (stores, departments) and each can have its own physical locations with independent stock."
+      },
+      {
+        "q": "How do I control what each person sees?",
+        "a": "With custom roles. Each role groups per‑action permissions and is assigned to members of your organization."
+      },
+      {
+        "q": "What if I make a mistake in an operation?",
+        "a": "Operations start as drafts and only affect stock once confirmed. A confirmed operation can be reversed, keeping the full record."
+      },
+      {
+        "q": "Which costing method does it use?",
+        "a": "You can choose FIFO or average cost per product."
+      },
+      {
+        "q": "Can I belong to several organizations?",
+        "a": "Yes. One user can be a member of several organizations and switch between them without signing out."
+      },
+      {
+        "q": "Can I start for free?",
+        "a": "Yes. The Free plan needs no card and you can change plans whenever you need."
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "Get your inventory in order today",
+    "subtitle": "Create your organization for free and start operating in minutes.",
+    "primary": "Create a free account",
+    "secondary": "I already have an account"
+  },
+  "footer": {
+    "tagline": "Inventory, sales and teams for organizations with several locations.",
+    "product": "Product",
+    "resources": "Resources",
+    "legal": "Legal",
+    "links": {
+      "features": "Features",
+      "modules": "Modules",
+      "pricing": "Pricing",
+      "faq": "FAQ",
+      "app": "Open the app",
+      "contact": "Contact",
+      "privacy": "Privacy",
+      "terms": "Terms"
+    },
+    "rights": "All rights reserved."
+  }
+}

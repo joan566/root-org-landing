@@ -1,0 +1,377 @@
+{
+  "meta": {
+    "title": "RootOrg — Inventario y ventas para todas tus sedes",
+    "description": "RootOrg centraliza el inventario, las ventas y los equipos de tu organización: stock en tiempo real por ubicación, reservas, conteos, POS y reportes, en web, móvil y escritorio."
+  },
+  "a11y": {
+    "skip": "Saltar al contenido",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "themeLight": "Cambiar a tema claro",
+    "themeDark": "Cambiar a tema oscuro",
+    "language": "Idioma",
+    "home": "RootOrg, inicio"
+  },
+  "nav": {
+    "features": "Funciones",
+    "modules": "Módulos",
+    "how": "Cómo funciona",
+    "pricing": "Precios",
+    "faq": "FAQ",
+    "signIn": "Iniciar sesión",
+    "getStarted": "Comenzar gratis"
+  },
+  "hero": {
+    "eyebrow": "Inventario multi‑sede · Ventas · Equipos",
+    "titleA": "Controla tu inventario y tus ventas",
+    "titleB": "en todas tus sedes, en tiempo real",
+    "subtitle": "RootOrg reúne stock, operaciones, reservas, conteos y punto de venta en una sola plataforma, con roles y permisos para cada equipo. Disponible en web, móvil y escritorio.",
+    "primary": "Comenzar gratis",
+    "secondary": "Ver cómo funciona",
+    "chips": ["Multi‑sede y multi‑ubicación", "Roles y permisos", "Web, móvil y escritorio"],
+    "floatLowStock": "Stock bajo",
+    "floatLowStockDetail": "Tornillo hex 1/4\" · Bodega Norte",
+    "floatSale": "Venta confirmada",
+    "floatSaleDetail": "Sede Centro · hace 2 min"
+  },
+  "mockup": {
+    "dashboard": "Panel de inventario",
+    "period": "Últimos 30 días",
+    "kpiStock": "Unidades en stock",
+    "kpiReserved": "Reservadas",
+    "kpiOps": "Operaciones",
+    "kpiLow": "Bajo mínimo",
+    "chartTitle": "Stock por ubicación",
+    "activity": "Actividad reciente",
+    "act1": "Traslado · Bodega Norte → Sede Centro",
+    "act2": "Compra confirmada · 240 und.",
+    "act3": "Conteo físico cerrado · Sede Sur",
+    "locations": ["Bodega Norte", "Sede Centro", "Sede Sur", "Bodega Sur"],
+    "pos": "Punto de venta",
+    "posSearch": "Buscar producto o código…",
+    "posTotal": "Total",
+    "posCharge": "Cobrar",
+    "posCustomer": "Cliente: Mostrador",
+    "products": ["Taladro 650W", "Broca 8 mm", "Cinta métrica 5 m", "Guantes nitrilo"],
+    "org": "Organización",
+    "roles": "Roles"
+  },
+  "logos": {
+    "title": "Pensado para negocios que operan en más de un lugar",
+    "items": ["Ferreterías", "Distribuidoras", "Retail", "Restaurantes", "Farmacias", "Bodegas"]
+  },
+  "problem": {
+    "eyebrow": "El problema",
+    "title": "Las hojas de cálculo no escalan con tu operación",
+    "subtitle": "Cuando el negocio crece a varias sedes, los números dejan de cuadrar. RootOrg convierte cada movimiento en un registro trazable.",
+    "before": "Antes",
+    "after": "Con RootOrg",
+    "items": [
+      {
+        "pain": "Inventario en hojas de cálculo que nadie actualiza a tiempo.",
+        "fix": "Stock en tiempo real por producto y ubicación, actualizado con cada operación confirmada."
+      },
+      {
+        "pain": "Existencias descuadradas entre bodegas y sedes.",
+        "fix": "Traslados, ajustes y conteos físicos que dejan rastro y corrigen diferencias."
+      },
+      {
+        "pain": "Ventas y reservas sin trazabilidad ni responsables.",
+        "fix": "Cada venta, reserva y operación queda con estado, autor y fecha — y se puede revertir."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "Funciones",
+    "title": "Todo lo que tu inventario necesita, en un solo lugar",
+    "subtitle": "Módulos que trabajan juntos para que siempre sepas qué tienes, dónde está y quién lo movió.",
+    "items": {
+      "stock": {
+        "title": "Stock en tiempo real",
+        "desc": "Existencias disponibles, reservadas y totales por producto, sede y ubicación física."
+      },
+      "operations": {
+        "title": "Operaciones trazables",
+        "desc": "Compras, ventas, devoluciones, traslados, ajustes y carga inicial con flujo borrador → confirmado → revertido."
+      },
+      "reservations": {
+        "title": "Reservas",
+        "desc": "Aparta unidades para un cliente o pedido sin perder de vista el stock disponible."
+      },
+      "counts": {
+        "title": "Conteos físicos",
+        "desc": "Planifica y registra conteos por ubicación; las diferencias generan ajustes automáticos."
+      },
+      "catalog": {
+        "title": "Catálogo y costeo",
+        "desc": "Productos y categorías con identificadores propios y costeo FIFO o promedio."
+      },
+      "reports": {
+        "title": "Dashboard y reportes",
+        "desc": "Tendencias de stock, actividad diaria, comparativos por periodo y reservas en un vistazo."
+      }
+    },
+    "opTypes": ["Compra", "Venta", "Devolución", "Traslado", "Ajuste", "Carga inicial"]
+  },
+  "modules": {
+    "eyebrow": "Módulos",
+    "title": "Una plataforma, toda tu operación",
+    "subtitle": "Empieza con inventario y activa los módulos que tu organización necesite.",
+    "tabs": {
+      "inventory": {
+        "label": "Inventario",
+        "title": "Sabe exactamente qué tienes y dónde",
+        "points": [
+          "Stock por producto, sede y ubicación física",
+          "Operaciones con movimientos de entrada y salida",
+          "Reservas y conteos físicos con ajustes automáticos",
+          "Dashboard con tendencias y reportes por periodo"
+        ]
+      },
+      "sales": {
+        "label": "Ventas y POS",
+        "title": "Vende desde cualquier sede, sin descuadres",
+        "points": [
+          "Punto de venta rápido, pensado para mostrador",
+          "Cotizaciones que se convierten en ventas",
+          "Clientes, listas de precios y créditos",
+          "Reporte de ventas conectado al inventario"
+        ]
+      },
+      "organization": {
+        "label": "Organización",
+        "title": "Tu estructura, tal como es",
+        "points": [
+          "Unidades organizativas jerárquicas: empresa, sedes, áreas",
+          "Ubicaciones físicas por unidad (bodegas, estantes, vitrinas)",
+          "Roles personalizados con permisos granulares",
+          "Invitaciones a miembros y varias organizaciones por usuario"
+        ]
+      },
+      "notifications": {
+        "label": "Alertas y solicitudes",
+        "title": "Que nada se te pase",
+        "points": [
+          "Notificaciones de actividad relevante en tiempo real",
+          "Solicitudes e invitaciones para unirse a una organización",
+          "Bandeja centralizada con contador de pendientes",
+          "Visibilidad según el rol de cada persona"
+        ]
+      }
+    }
+  },
+  "how": {
+    "eyebrow": "Cómo funciona",
+    "title": "En marcha en tres pasos",
+    "steps": [
+      {
+        "title": "Crea tu organización",
+        "desc": "Regístrate, verifica tu correo y crea tu organización en minutos."
+      },
+      {
+        "title": "Configura tu estructura",
+        "desc": "Agrega sedes, ubicaciones, roles y tu catálogo de productos. Invita a tu equipo."
+      },
+      {
+        "title": "Opera y mide",
+        "desc": "Registra compras, ventas y traslados; sigue el stock y los reportes en tiempo real."
+      }
+    ]
+  },
+  "multiorg": {
+    "eyebrow": "Multi‑sede",
+    "title": "Diseñado para organizaciones con estructura",
+    "subtitle": "Modela tu empresa como un árbol de unidades. Cada persona ve y opera solo lo que su rol le permite, en las sedes que le corresponden.",
+    "points": [
+      {
+        "title": "Jerarquía flexible",
+        "desc": "Empresa → sedes → áreas, con ubicaciones físicas en cada una."
+      },
+      {
+        "title": "Permisos granulares",
+        "desc": "Roles personalizados por organización, con permisos por acción."
+      },
+      {
+        "title": "Varias organizaciones",
+        "desc": "Un mismo usuario puede pertenecer a varias y cambiar entre ellas."
+      }
+    ],
+    "tree": {
+      "root": "Ferretería Andina",
+      "unitA": "Sede Centro",
+      "unitB": "Sede Norte",
+      "locA1": "Mostrador",
+      "locA2": "Bodega",
+      "locB1": "Bodega principal",
+      "roleAdmin": "Administrador",
+      "roleSeller": "Vendedor",
+      "roleWarehouse": "Bodeguero"
+    }
+  },
+  "platforms": {
+    "eyebrow": "Multiplataforma",
+    "title": "Donde esté tu equipo",
+    "subtitle": "La misma experiencia en el navegador, en el celular de tu vendedor y en el computador del mostrador.",
+    "items": ["Web", "Android", "iOS", "Windows", "macOS", "Linux"],
+    "cta": "Abrir la app web"
+  },
+  "stats": {
+    "items": [
+      {
+        "value": 6,
+        "suffix": "",
+        "label": "plataformas soportadas"
+      },
+      {
+        "value": 7,
+        "suffix": "",
+        "label": "tipos de operación de inventario"
+      },
+      {
+        "value": 10,
+        "suffix": "+",
+        "label": "módulos integrados"
+      },
+      {
+        "value": 2,
+        "suffix": "",
+        "label": "métodos de costeo: FIFO y promedio"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Precios",
+    "title": "Planes que crecen contigo",
+    "subtitle": "Empieza gratis. Cambia de plan cuando tu operación lo necesite.",
+    "monthly": "Mensual",
+    "yearly": "Anual",
+    "save": "Ahorra 20%",
+    "perMonth": "/mes",
+    "billedYearly": "facturado anualmente",
+    "popular": "Más popular",
+    "custom": "A medida",
+    "plans": {
+      "free": {
+        "name": "Gratis",
+        "desc": "Para empezar a ordenar tu inventario.",
+        "cta": "Comenzar gratis",
+        "features": [
+          "1 organización",
+          "Hasta 2 sedes",
+          "Hasta 3 usuarios",
+          "Inventario, reservas y conteos",
+          "Dashboard básico"
+        ]
+      },
+      "pro": {
+        "name": "Pro",
+        "desc": "Para negocios con varias sedes que venden todos los días.",
+        "cta": "Probar Pro",
+        "features": [
+          "Todo lo de Gratis",
+          "Sedes y ubicaciones ilimitadas",
+          "Hasta 25 usuarios",
+          "Módulo de Ventas y POS",
+          "Roles y permisos personalizados",
+          "Reportes por periodo"
+        ]
+      },
+      "enterprise": {
+        "name": "Empresa",
+        "desc": "Para organizaciones con necesidades a medida.",
+        "cta": "Hablar con ventas",
+        "features": [
+          "Todo lo de Pro",
+          "Usuarios ilimitados",
+          "Módulos opcionales (facturación)",
+          "Soporte prioritario",
+          "Acompañamiento en la implementación"
+        ]
+      }
+    }
+  },
+  "testimonials": {
+    "eyebrow": "Testimonios",
+    "title": "Equipos que ya cuadran sus números",
+    "note": "Testimonios ilustrativos",
+    "items": [
+      {
+        "quote": "Pasamos de tres hojas de cálculo a una sola fuente de verdad. Los traslados entre sedes por fin cuadran.",
+        "name": "María G.",
+        "role": "Gerente de operaciones · Ferretería"
+      },
+      {
+        "quote": "El POS es rápido y el inventario se descuenta solo. Mis vendedores lo aprendieron en una tarde.",
+        "name": "Andrés R.",
+        "role": "Dueño · Distribuidora"
+      },
+      {
+        "quote": "Los conteos físicos ahora toman la mitad del tiempo y las diferencias se ajustan con trazabilidad.",
+        "name": "Laura M.",
+        "role": "Jefe de bodega · Retail"
+      },
+      {
+        "quote": "Poder dar permisos por rol y por sede nos dio tranquilidad para crecer.",
+        "name": "Camilo P.",
+        "role": "Administrador · Farmacias"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "q": "¿Necesito instalar algo?",
+        "a": "No. Puedes usar RootOrg desde el navegador. Si lo prefieres, también hay apps para Android, iOS, Windows, macOS y Linux con la misma cuenta."
+      },
+      {
+        "q": "¿Puedo manejar varias sedes y bodegas?",
+        "a": "Sí. Modelas tu organización como un árbol de unidades (sedes, áreas) y cada una puede tener sus propias ubicaciones físicas con stock independiente."
+      },
+      {
+        "q": "¿Cómo controlo lo que ve cada persona?",
+        "a": "Con roles personalizados. Cada rol agrupa permisos por acción y se asigna a los miembros de tu organización."
+      },
+      {
+        "q": "¿Qué pasa si me equivoco en una operación?",
+        "a": "Las operaciones empiezan como borrador y solo afectan el stock al confirmarse. Una operación confirmada se puede revertir dejando el registro completo."
+      },
+      {
+        "q": "¿Qué método de costeo usa?",
+        "a": "Puedes elegir FIFO o costo promedio por producto."
+      },
+      {
+        "q": "¿Puedo pertenecer a varias organizaciones?",
+        "a": "Sí. Un mismo usuario puede ser miembro de varias organizaciones y cambiar entre ellas sin cerrar sesión."
+      },
+      {
+        "q": "¿Puedo empezar gratis?",
+        "a": "Sí. El plan Gratis no requiere tarjeta y puedes cambiar de plan cuando lo necesites."
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "Pon orden en tu inventario hoy",
+    "subtitle": "Crea tu organización gratis y empieza a operar en minutos.",
+    "primary": "Crear cuenta gratis",
+    "secondary": "Ya tengo cuenta"
+  },
+  "footer": {
+    "tagline": "Inventario, ventas y equipos para organizaciones con varias sedes.",
+    "product": "Producto",
+    "resources": "Recursos",
+    "legal": "Legal",
+    "links": {
+      "features": "Funciones",
+      "modules": "Módulos",
+      "pricing": "Precios",
+      "faq": "Preguntas frecuentes",
+      "app": "Abrir la app",
+      "contact": "Contacto",
+      "privacy": "Privacidad",
+      "terms": "Términos"
+    },
+    "rights": "Todos los derechos reservados."
+  }
+}
