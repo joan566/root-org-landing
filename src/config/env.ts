@@ -1,6 +1,9 @@
 const trimSlash = (s: string) => s.replace(/\/+$/, '')
 
 const appBase = trimSlash(import.meta.env.VITE_APP_URL ?? 'http://localhost:5000')
+/** Base URL of root-org-backend (public reviews, sign-in to write one). */
+export const apiBase = trimSlash(import.meta.env.VITE_API_URL ?? 'http://localhost:8080')
+
 const hashRouting = (import.meta.env.VITE_APP_HASH_ROUTING ?? 'true') !== 'false'
 
 /** A route of the Flutter web app (root-org-frontend), e.g. `/auth/sign-in`. */
