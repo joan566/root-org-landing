@@ -26,6 +26,8 @@ npm run format         # prettier
 | `VITE_CONTACT_EMAIL` | Contacto del plan Empresarial y planes a medida | `contacto@rootorg.app` |
 | `VITE_API_URL` | URL de root-org-backend (sección de opiniones) | `http://localhost:8080` |
 
+`npm run build` usa `.env.production`: la app en `https://rootorg-app.netlify.app` y el backend en `https://root-org-backend.onrender.com`. El backend debe tener el dominio de la landing en `LANDING_ORIGINS` (CORS).
+
 Para probar los CTAs localmente: `flutter run -d web-server --web-port 5000` en `root-org-frontend`.
 
 ## Estructura

@@ -17,7 +17,7 @@ export function PosMockup() {
   const total = cart.reduce((s, i) => s + i.qty * i.price, 0)
 
   return (
-    <BrowserFrame url="app.rootorg.app/sales/pos">
+    <BrowserFrame url="rootorg-app.netlify.app/#/sales/pos">
       <div className="grid gap-3 bg-bg p-3 text-left sm:grid-cols-5 sm:p-4" aria-hidden="true">
         <div className="sm:col-span-3">
           <div className="mb-3 flex items-center gap-2 rounded-md border border-outline-variant bg-surface px-3 py-2 text-[11px] text-fg-muted">

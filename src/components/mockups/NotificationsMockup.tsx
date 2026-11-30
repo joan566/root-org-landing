@@ -28,7 +28,7 @@ export function NotificationsMockup() {
     },
   ]
   return (
-    <BrowserFrame url="app.rootorg.app/notifications">
+    <BrowserFrame url="rootorg-app.netlify.app/#/notifications">
       <div className="bg-bg p-4 text-left" aria-hidden="true">
         <div className="mb-3 flex items-center gap-2 text-sm font-bold text-fg">
           <span className="relative">
