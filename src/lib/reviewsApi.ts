@@ -44,7 +44,8 @@ export type ReviewDraft = {
 export type Session = { token: string; refreshToken: string }
 
 /** Why a call failed, so the UI can pick its own (translated) message. */
-export type ApiErrorKind = 'credentials' | 'forbidden' | 'invalid' | 'network'
+export type ApiErrorKind =
+  'credentials' | 'unverified' | 'tooMany' | 'forbidden' | 'invalid' | 'network'
 
 export class ApiError extends Error {
   readonly kind: ApiErrorKind
@@ -54,14 +55,18 @@ export class ApiError extends Error {
   }
 }
 
-const kindOf = (status: number): ApiErrorKind =>
-  status === 401
-    ? 'credentials'
-    : status === 403
-      ? 'forbidden'
-      : status === 400
-        ? 'invalid'
-        : 'network'
+const kindOf = (status: number, code?: unknown): ApiErrorKind =>
+  status === 429
+    ? 'tooMany'
+    : status === 401 && code === 'EMAIL_NOT_VERIFIED'
+      ? 'unverified'
+      : status === 401
+        ? 'credentials'
+        : status === 403
+          ? 'forbidden'
+          : status === 400
+            ? 'invalid'
+            : 'network'
 
 async function call<T>(path: string, init: RequestInit = {}, token?: string): Promise<T> {
   let res: Response
@@ -77,7 +82,10 @@ async function call<T>(path: string, init: RequestInit = {}, token?: string): Pr
   } catch {
     throw new ApiError('network')
   }
-  if (!res.ok) throw new ApiError(kindOf(res.status))
+  if (!res.ok) {
+    const body = (await res.json().catch(() => null)) as { error?: unknown } | null
+    throw new ApiError(kindOf(res.status, body?.error))
+  }
   return (res.status === 204 ? undefined : await res.json()) as T
 }
 

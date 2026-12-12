@@ -175,4 +175,22 @@ describe('Reviews', () => {
       'Correo o contraseña incorrectos.',
     )
   })
+
+  it.each([
+    [401, 'EMAIL_NOT_VERIFIED', 'Confirma tu correo en la app de RootOrg'],
+    [429, 'TOO_MANY_ATTEMPTS', 'Demasiados intentos de inicio de sesión'],
+  ])('explains a %i %s at sign-in', async (status, error, text) => {
+    routes.push(
+      on('GET', '/public/reviews', () => json(published)),
+      on('POST', '/auth/login', () => json({ error, message: 'x' }, status)),
+    )
+    const user = userEvent.setup()
+    render(<Reviews />)
+    await user.click(await screen.findByRole('button', { name: /Dar mi opinión/ }))
+    const dialog = screen.getByRole('dialog')
+    await user.type(within(dialog).getByLabelText('Correo'), 'x@y.co')
+    await user.type(within(dialog).getByLabelText('Contraseña'), 'secreta123')
+    await user.click(within(dialog).getByRole('button', { name: /Continuar/ }))
+    expect(await within(dialog).findByRole('alert')).toHaveTextContent(text)
+  })
 })

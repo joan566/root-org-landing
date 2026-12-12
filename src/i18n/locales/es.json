@@ -411,6 +411,8 @@
     "showing": "Mostrando las {{shown}} más recientes de {{total}}.",
     "errors": {
       "credentials": "Correo o contraseña incorrectos.",
+      "unverified": "Confirma tu correo en la app de RootOrg antes de iniciar sesión aquí.",
+      "tooMany": "Demasiados intentos de inicio de sesión. Espera unos minutos e inténtalo de nuevo.",
       "forbidden": "Tu cuenta no está activa o no perteneces a una organización activa.",
       "invalid": "Revisa los datos: la calificación va de 1 a 5 y el comentario debe tener entre 10 y 600 caracteres.",
       "network": "No pudimos conectar con RootOrg. Inténtalo de nuevo en un momento.",

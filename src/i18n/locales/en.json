@@ -418,6 +418,8 @@
     "showing": "Showing the {{shown}} most recent of {{total}}.",
     "errors": {
       "credentials": "Wrong email or password.",
+      "unverified": "Confirm your email in the RootOrg app before signing in here.",
+      "tooMany": "Too many sign-in attempts. Wait a few minutes and try again.",
       "forbidden": "Your account isn't active or you don't belong to an active organization.",
       "invalid": "Check your input: the rating goes from 1 to 5 and the comment must be 10 to 600 characters long.",
       "network": "We couldn't reach RootOrg. Please try again in a moment.",
