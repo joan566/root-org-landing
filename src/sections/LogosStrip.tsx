@@ -1,17 +1,9 @@
-import {
-  Building,
-  Factory,
-  Pill,
-  ShoppingBag,
-  UtensilsCrossed,
-  Warehouse,
-  Wrench,
-} from 'lucide-react'
+import { BookOpen, Cog, ShoppingBag, Truck, Warehouse, Wrench } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { Container } from '@/components/ui/Container'
 import { tList } from '@/lib/i18n'
 
-const icons = [Wrench, Factory, ShoppingBag, UtensilsCrossed, Pill, Warehouse, Building]
+const icons = [Wrench, Truck, ShoppingBag, Cog, BookOpen, Warehouse]
 
 /** Industries the product fits (not customer logos). */
 export function LogosStrip() {

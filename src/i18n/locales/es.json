@@ -63,7 +63,7 @@
   },
   "logos": {
     "title": "Pensado para negocios que operan en más de un lugar",
-    "items": ["Ferreterías", "Distribuidoras", "Retail", "Restaurantes", "Farmacias", "Bodegas"]
+    "items": ["Ferreterías", "Distribuidoras", "Tiendas y almacenes", "Repuestos", "Papelerías", "Bodegas"]
   },
   "problem": {
     "eyebrow": "El problema",
@@ -159,7 +159,7 @@
         "points": [
           "POS que escanea con la cámara del celular o con un celular vinculado al computador",
           "Vende de varias bodegas: el sistema reparte la salida automáticamente",
-          "Cotizaciones, clientes, listas de precios y créditos",
+          "Cotizaciones, clientes, precios por producto y ventas a crédito",
           "Registro de cobros, ventas a crédito y devoluciones"
         ]
       },

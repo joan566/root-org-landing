@@ -66,9 +66,9 @@
     "items": [
       "Hardware stores",
       "Distributors",
-      "Retail",
-      "Restaurants",
-      "Pharmacies",
+      "Shops and stores",
+      "Spare parts",
+      "Stationery stores",
       "Warehouses"
     ]
   },
@@ -166,7 +166,7 @@
         "points": [
           "POS that scans with your phone's camera or a phone linked to the computer",
           "Sell from several warehouses: stock is taken from them automatically",
-          "Quotes, customers, price lists and credit",
+          "Quotes, customers, product prices and credit sales",
           "Payment records, credit sales and returns"
         ]
       },
