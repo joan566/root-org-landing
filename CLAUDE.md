@@ -10,4 +10,5 @@ Landing page pública de RootOrg (Vite + React 19 + TS + Tailwind v4 + Framer Mo
 - Opiniones: nunca hardcodear testimonios. Solo las reales del backend (`src/lib/reviewsApi.ts`, `VITE_API_URL`); la sesión para opinar vive en memoria y se cierra al cerrar el diálogo.
 - No mencionar la consola de administración de la plataforma (root-org-console) ni nada interno del dueño.
 - Animaciones: `Reveal`/`Stagger` + variantes de `src/lib/motion.ts`; `MotionConfig reducedMotion="user"` en App.
+- Páginas legales: `/terminos` y `/privacidad` (`src/pages/LegalPage.tsx`, rutas en `src/config/routes.ts`, `public/_redirects` para Netlify). El texto vive en `legal` de los locales; si cambia, subir la versión en `LegalDocuments` del backend (registro guarda la versión aceptada) y la fecha `updated`.
 - Antes de terminar: `npm run lint && npm test && npm run build`.

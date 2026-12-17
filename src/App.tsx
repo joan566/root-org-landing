@@ -15,9 +15,19 @@ import { Pricing } from '@/sections/Pricing'
 import { Problem } from '@/sections/Problem'
 import { Stats } from '@/sections/Stats'
 import { Reviews } from '@/sections/Reviews'
+import { legalDocFor } from '@/config/routes'
+import { LegalPage } from '@/pages/LegalPage'
 
 export default function App() {
   const { t } = useTranslation()
+  const legalDoc = legalDocFor(window.location.pathname)
+  if (legalDoc) {
+    return (
+      <MotionConfig reducedMotion="user">
+        <LegalPage doc={legalDoc} />
+      </MotionConfig>
+    )
+  }
   return (
     // reducedMotion="user": framer skips transform animations when the OS asks for less motion.
     <MotionConfig reducedMotion="user">
