@@ -1,6 +1,6 @@
 import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowRight, Menu, X } from 'lucide-react'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Button } from '@/components/ui/Button'
 import { BrandLogo } from '@/components/ui/BrandLogo'
@@ -11,59 +11,87 @@ import { links } from '@/config/env'
 import { useScrolled } from '@/hooks/useScrolled'
 import { useScrollSpy } from '@/hooks/useScrollSpy'
 import { cn } from '@/lib/cn'
+import { ease } from '@/lib/motion'
 
 const NAV = ['features', 'modules', 'how', 'pricing', 'reviews', 'faq'] as const
+/** The hero ('top') is observed too, so nothing is marked while it is on screen. */
+const SPY_IDS = ['top', ...NAV]
 
+/**
+ * Fixed top bar. Transparent at the top of the page; once scrolled it turns solid with a soft shadow.
+ * On small screens the menu opens as a panel under the bar that closes with Escape (focus goes back
+ * to the toggle), when a section is chosen, when tapping outside or when the screen becomes desktop.
+ */
 export function Navbar() {
   const { t } = useTranslation()
-  const scrolled = useScrolled()
-  const active = useScrollSpy([...NAV])
+  const scrolled = useScrolled(24)
+  const active = useScrollSpy(SPY_IDS)
   const [open, setOpen] = useState(false)
+  const toggleRef = useRef<HTMLButtonElement>(null)
+  const solid = scrolled || open
 
   useEffect(() => {
-    document.body.style.overflow = open ? 'hidden' : ''
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false)
+    if (!open) return
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setOpen(false)
+        toggleRef.current?.focus()
+      }
+    }
+    const mq = window.matchMedia('(min-width: 1024px)')
+    const onResize = () => mq.matches && setOpen(false)
     window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
+    mq.addEventListener('change', onResize)
+    return () => {
+      window.removeEventListener('keydown', onKey)
+      mq.removeEventListener('change', onResize)
+    }
   }, [open])
 
   return (
     <header
       className={cn(
-        'fixed inset-x-0 top-0 z-50 transition-all duration-300',
-        scrolled || open
-          ? 'border-b border-outline-variant bg-bg/80 backdrop-blur-xl'
-          : 'border-b border-transparent',
+        'fixed inset-x-0 top-0 z-50 transition-[background-color,box-shadow,border-color] duration-300',
+        // With the menu open the bar is opaque and without blur: backdrop-filter would make the header
+        // the containing block of the fixed backdrop, which then would not cover the page.
+        open
+          ? 'border-b border-outline-variant bg-bg'
+          : solid
+            ? 'border-b border-outline-variant/80 bg-bg/85 shadow-card backdrop-blur-xl'
+            : 'border-b border-transparent',
       )}
     >
-      <Container className="flex h-16 items-center justify-between gap-4">
-        <a href="#top" aria-label={t('a11y.home')} className="shrink-0">
+      <Container className="flex h-[4.5rem] items-center justify-between gap-6">
+        <a href="#top" aria-label={t('a11y.home')} className="shrink-0 rounded-md">
           <BrandLogo />
         </a>
 
         <nav className="hidden lg:block" aria-label="Main">
           <ul className="flex items-center gap-1">
-            {NAV.map((id) => (
-              <li key={id}>
-                <a
-                  href={`#${id}`}
-                  aria-current={active === id ? 'true' : undefined}
-                  className={cn(
-                    'relative rounded-md px-3 py-2 text-sm font-medium transition-colors',
-                    active === id ? 'text-fg' : 'text-fg-muted hover:text-fg',
-                  )}
-                >
-                  {active === id && (
+            {NAV.map((id) => {
+              const isActive = active === id
+              return (
+                <li key={id}>
+                  <a
+                    href={`#${id}`}
+                    aria-current={isActive ? 'true' : undefined}
+                    className={cn(
+                      'relative rounded-md px-3 py-2 text-[15px] font-medium transition-colors',
+                      isActive ? 'text-fg' : 'text-fg-muted hover:text-fg',
+                    )}
+                  >
+                    {t(`nav.${id}`)}
                     <motion.span
-                      layoutId="nav-active"
-                      className="absolute inset-0 -z-10 rounded-md bg-surface-2"
-                      transition={{ type: 'spring', stiffness: 400, damping: 35 }}
+                      aria-hidden="true"
+                      initial={false}
+                      animate={{ scaleX: isActive ? 1 : 0, opacity: isActive ? 1 : 0 }}
+                      transition={{ duration: 0.3, ease }}
+                      className="absolute inset-x-3 -bottom-0.5 h-0.5 origin-left rounded-full bg-primary"
                     />
-                  )}
-                  {t(`nav.${id}`)}
-                </a>
-              </li>
-            ))}
+                  </a>
+                </li>
+              )
+            })}
           </ul>
         </nav>
 
@@ -77,53 +105,84 @@ export function Navbar() {
             {t('nav.getStarted')}
           </Button>
           <button
+            ref={toggleRef}
             type="button"
-            className="grid size-9 place-items-center rounded-md text-fg hover:bg-surface-2 lg:hidden"
+            className="grid size-11 place-items-center rounded-md text-fg hover:bg-surface-2 lg:hidden"
             aria-label={open ? t('a11y.closeMenu') : t('a11y.openMenu')}
             aria-expanded={open}
             aria-controls="mobile-menu"
             onClick={() => setOpen((o) => !o)}
           >
-            {open ? <X size={20} /> : <Menu size={20} />}
+            {open ? <X size={24} aria-hidden="true" /> : <Menu size={24} aria-hidden="true" />}
           </button>
         </div>
       </Container>
 
       <AnimatePresence>
         {open && (
-          <motion.div
-            id="mobile-menu"
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: 'calc(100dvh - 4rem)' }}
-            exit={{ opacity: 0, height: 0 }}
-            transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-            className="overflow-hidden lg:hidden"
-          >
-            <Container className="flex h-full flex-col gap-1 py-6">
-              {NAV.map((id, i) => (
-                <motion.a
-                  key={id}
-                  href={`#${id}`}
-                  onClick={() => setOpen(false)}
-                  initial={{ opacity: 0, x: -12 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  transition={{ delay: 0.05 + i * 0.05 }}
-                  className="rounded-md px-3 py-3 font-display text-2xl font-bold text-fg hover:bg-surface-2"
-                >
-                  {t(`nav.${id}`)}
-                </motion.a>
-              ))}
-              <div className="mt-auto flex flex-col gap-3">
-                <LanguageSwitcher className="self-start sm:hidden" />
-                <Button href={links.signIn} variant="secondary" size="lg">
-                  {t('nav.signIn')}
-                </Button>
-                <Button href={links.register} size="lg" icon={<ArrowRight size={18} />}>
-                  {t('nav.getStarted')}
-                </Button>
-              </div>
-            </Container>
-          </motion.div>
+          <>
+            <motion.div
+              key="backdrop"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              onClick={() => setOpen(false)}
+              className="fixed inset-0 top-[4.5rem] -z-10 bg-deep-blue/40 backdrop-blur-sm lg:hidden"
+              aria-hidden="true"
+            />
+            <motion.nav
+              key="panel"
+              id="mobile-menu"
+              aria-label="Main"
+              initial={{ opacity: 0, y: -8 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -8 }}
+              transition={{ duration: 0.25, ease }}
+              className="max-h-[calc(100dvh-4.5rem)] overflow-y-auto border-t border-outline-variant bg-bg lg:hidden"
+            >
+              <Container className="pt-3 pb-6">
+                <ul className="divide-y divide-outline-variant">
+                  {NAV.map((id) => (
+                    <li key={id}>
+                      <a
+                        href={`#${id}`}
+                        onClick={() => setOpen(false)}
+                        aria-current={active === id ? 'true' : undefined}
+                        className={cn(
+                          'flex items-center justify-between py-4 text-lg font-medium',
+                          active === id ? 'text-primary' : 'text-fg',
+                        )}
+                      >
+                        {t(`nav.${id}`)}
+                        <span aria-hidden="true" className="text-fg-muted">
+                          →
+                        </span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+                <LanguageSwitcher className="mt-4 w-fit sm:hidden" />
+                <div className="mt-4 flex flex-col gap-3">
+                  <Button
+                    href={links.signIn}
+                    variant="secondary"
+                    size="lg"
+                    onClick={() => setOpen(false)}
+                  >
+                    {t('nav.signIn')}
+                  </Button>
+                  <Button
+                    href={links.register}
+                    size="lg"
+                    icon={<ArrowRight size={18} />}
+                    onClick={() => setOpen(false)}
+                  >
+                    {t('nav.getStarted')}
+                  </Button>
+                </div>
+              </Container>
+            </motion.nav>
+          </>
         )}
       </AnimatePresence>
     </header>
