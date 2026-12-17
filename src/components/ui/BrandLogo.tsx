@@ -1,34 +1,28 @@
-import markDark from '@/assets/brand/mark-dark.svg'
-import markLight from '@/assets/brand/mark-light.svg'
-import markWhite from '@/assets/brand/mark-white.svg'
+import logoColor from '@/assets/brand/rootorg-horizontal-color.svg'
+import logoOnDark from '@/assets/brand/rootorg-horizontal-fondo-oscuro.svg'
 import { cn } from '@/lib/cn'
 
-/** Brand mark (from root-org-frontend/assets/brand) + wordmark set in the display font, so it follows the theme. */
+/**
+ * The horizontal logo (RO monogram + "RootOrg Inventory") from the brand pack: the color version on light
+ * backgrounds and the one with white letters on dark ones. 200 px wide, the brand's minimum on screen.
+ */
 export function BrandLogo({ onDark = false, className }: { onDark?: boolean; className?: string }) {
+  const size = { width: 200, height: 54 }
   return (
-    <span className={cn('inline-flex items-center gap-2.5', className)}>
+    <span className={cn('inline-flex items-center', className)}>
       {onDark ? (
-        <img src={markWhite} alt="" className="h-8 w-auto" width={28} height={32} />
+        <img src={logoOnDark} alt="RootOrg Inventory" className="h-auto w-[200px]" {...size} />
       ) : (
         <>
-          <img src={markLight} alt="" className="h-8 w-auto dark:hidden" width={28} height={32} />
+          <img src={logoColor} alt="RootOrg Inventory" className="h-auto w-[200px] dark:hidden" {...size} />
           <img
-            src={markDark}
-            alt=""
-            className="hidden h-8 w-auto dark:block"
-            width={28}
-            height={32}
+            src={logoOnDark}
+            alt="RootOrg Inventory"
+            className="hidden h-auto w-[200px] dark:block"
+            {...size}
           />
         </>
       )}
-      <span
-        className={cn(
-          'font-display text-xl font-extrabold tracking-tight',
-          onDark ? 'text-white' : 'text-fg',
-        )}
-      >
-        Root<span className={onDark ? 'text-light-blue' : 'text-primary'}>Org</span>
-      </span>
     </span>
   )
 }
