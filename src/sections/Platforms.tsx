@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { AppWindow, ArrowRight, Globe, Laptop, Monitor, Smartphone, Terminal } from 'lucide-react'
+import { AppWindow, ArrowRight, Monitor, Smartphone, Tablet } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { Reveal, Stagger } from '@/components/motion/Reveal'
 import { DashboardMockup } from '@/components/mockups/DashboardMockup'
@@ -11,7 +11,7 @@ import { links } from '@/config/env'
 import { tList } from '@/lib/i18n'
 import { fadeUp } from '@/lib/motion'
 
-const icons = [Globe, Smartphone, Smartphone, Monitor, Laptop, Terminal]
+const icons = [Monitor, Smartphone, Tablet]
 
 export function Platforms() {
   const { t } = useTranslation()

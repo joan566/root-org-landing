@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "RootOrg — Inventario y ventas para todas tus sedes",
-    "description": "RootOrg centraliza el inventario y las ventas de tu negocio en todas tus sedes y bodegas: stock en tiempo real, POS con lector de códigos, ventas sin internet, importación desde Excel y reportes. Web, móvil y escritorio."
+    "description": "RootOrg centraliza el inventario y las ventas de tu negocio en todas tus sedes y bodegas: stock en tiempo real, POS que escanea con la cámara del celular, importación desde Excel y reportes. Desde el navegador, sin instalar nada."
   },
   "a11y": {
     "skip": "Saltar al contenido",
@@ -26,13 +26,13 @@
     "eyebrow": "Inventario · Ventas y POS · Multi‑sede",
     "titleA": "Controla tu inventario y tus ventas",
     "titleB": "en todas tus sedes, en tiempo real",
-    "subtitle": "RootOrg reúne stock, operaciones, conteos, punto de venta y reportes en una sola plataforma, con roles y permisos para cada equipo. Vende con lector de códigos, con la cámara del celular o sin internet.",
+    "subtitle": "RootOrg reúne stock, operaciones, conteos, punto de venta y reportes en una sola plataforma, con roles y permisos para cada equipo. Escanea los códigos con la cámara del celular, sin comprar equipos.",
     "primary": "Probar 14 días gratis",
     "secondary": "Ver cómo funciona",
     "chips": [
       "14 días gratis con todo incluido",
-      "Lector, cámara o celular como escáner",
-      "Sigue vendiendo sin internet"
+      "La cámara del celular como escáner",
+      "Desde el navegador, sin instalar nada"
     ],
     "floatLowStock": "Stock bajo",
     "floatLowStockDetail": "Tornillo hex 1/4\" · Bodega Norte",
@@ -81,8 +81,8 @@
         "fix": "Traslados, ajustes y conteos físicos que dejan rastro y corrigen diferencias."
       },
       {
-        "pain": "Ventas que se detienen cuando se cae el internet o falta el lector.",
-        "fix": "El POS lee códigos con lector, cámara o celular, y la app instalada sigue vendiendo sin conexión y sincroniza al volver."
+        "pain": "Tener que comprar lectores y equipos antes de poder vender con códigos.",
+        "fix": "El POS lee los códigos con la cámara del celular, o con un celular vinculado al computador del mostrador."
       }
     ]
   },
@@ -112,16 +112,16 @@
         "desc": "Sube categorías, productos, precios y stock en un solo libro. Si algo falla, no se carga nada y te decimos qué fila corregir."
       },
       "scanning": {
-        "title": "Escanea como prefieras",
-        "desc": "Lector láser, la cámara del celular o un celular vinculado al computador: el código llega a la venta o abre la ficha del producto."
+        "title": "Escanea con tu celular",
+        "desc": "Con la cámara del celular, o con un celular vinculado al computador: el código llega a la venta o abre la ficha del producto."
       },
       "reports": {
         "title": "Dashboard y reportes",
         "desc": "Tendencias de stock, actividad diaria y resúmenes de ventas e inventario que puedes descargar en Excel o PDF."
       },
-      "offline": {
-        "title": "Vende sin internet",
-        "desc": "Si se cae la conexión, el POS de la app instalada (Android y escritorio) sigue vendiendo. Al volver, sincroniza solo; lo que no cuadre queda en revisión, nunca se pierde ni deja stock negativo."
+      "quotes": {
+        "title": "Cotizaciones en PDF",
+        "desc": "Crea la cotización, envíala por correo o compártela desde el celular, y cuando el cliente acepte conviértela en venta sin volver a digitar nada."
       },
       "alerts": {
         "title": "Avisos que importan",
@@ -155,12 +155,12 @@
       },
       "sales": {
         "label": "Ventas y POS",
-        "title": "Vende desde cualquier sede, con o sin equipo",
+        "title": "Vende desde cualquier sede, sin comprar equipos",
         "points": [
-          "POS con lector láser, cámara o celular vinculado, e impresión del comprobante",
+          "POS que escanea con la cámara del celular o con un celular vinculado al computador",
           "Vende de varias bodegas: el sistema reparte la salida automáticamente",
           "Cotizaciones, clientes, listas de precios y créditos",
-          "Sigue vendiendo sin internet en la app instalada"
+          "Registro de cobros, ventas a crédito y devoluciones"
         ]
       },
       "organization": {
@@ -199,7 +199,7 @@
       },
       {
         "title": "Vende y mide",
-        "desc": "Vende con o sin lector, registra compras y traslados, y sigue el stock y los reportes en tiempo real."
+        "desc": "Vende escaneando con el celular, registra compras y traslados, y sigue el stock y los reportes en tiempo real."
       }
     ]
   },
@@ -234,18 +234,18 @@
     }
   },
   "platforms": {
-    "eyebrow": "Multiplataforma",
+    "eyebrow": "En el navegador",
     "title": "Donde esté tu equipo",
-    "subtitle": "La misma cuenta en el navegador, en el celular de tu vendedor y en el computador del mostrador. La app instalada en Android y escritorio sigue vendiendo sin internet.",
-    "items": ["Web", "Android", "iOS", "Windows", "macOS", "Linux"],
+    "subtitle": "RootOrg funciona en el navegador: la misma cuenta en el computador del mostrador, en el celular de tu vendedor y en la tablet. No hay que instalar nada.",
+    "items": ["Computador", "Celular", "Tablet"],
     "cta": "Abrir la app web"
   },
   "stats": {
     "items": [
       {
-        "value": 6,
-        "suffix": "",
-        "label": "plataformas: web, Android, iOS, Windows, macOS y Linux"
+        "value": 100,
+        "suffix": " %",
+        "label": "en el navegador: no hay que instalar nada"
       },
       {
         "value": 7,
@@ -253,9 +253,9 @@
         "label": "tipos de operación de inventario"
       },
       {
-        "value": 3,
+        "value": 2,
         "suffix": "",
-        "label": "formas de leer códigos: lector, cámara y celular"
+        "label": "formas de escanear: cámara del celular o celular vinculado"
       },
       {
         "value": 14,
@@ -271,7 +271,7 @@
     "trialTitle": "{{days}} días gratis con todo incluido.",
     "trialText": "Toda organización nueva empieza con las funciones del plan Empresarial. Sin tarjeta. Si la prueba termina, tus datos quedan intactos en solo lectura hasta que elijas un plan.",
     "trialCta": "Empezar la prueba",
-    "popular": "Más elegido",
+    "popular": "Recomendado",
     "perMonth": "/mes",
     "unlimited": "Ilimitado",
     "limits": {
@@ -300,23 +300,22 @@
         "cta": "Probar gratis",
         "features": [
           "Todo lo de Básico",
-          "Ventas y POS: clientes, precios, pedidos, pagos y devoluciones",
-          "POS con lector, cámara o celular, e impresión del comprobante",
+          "Ventas y POS: clientes, precios, pedidos, registro de cobros y devoluciones",
+          "Escanea con la cámara del celular o vincula tu celular al computador del mostrador",
           "Cotizaciones",
-          "Roles y permisos personalizados",
-          "Facturación electrónica (próximamente)"
+          "Roles y permisos personalizados"
         ]
       },
       "enterprise": {
         "name": "Empresarial",
-        "desc": "Para varias sucursales, ventas en campo o conexión inestable.",
+        "desc": "Para operaciones con muchas sucursales, bodegas o usuarios.",
         "cta": "Hablar con nosotros",
-        "features": [
-          "Todo lo de Profesional",
-          "Ventas sin conexión en la app instalada",
-          "Usuarios, sucursales y bodegas ilimitados"
-        ]
+        "features": ["Todo lo de Profesional", "Usuarios, sucursales y bodegas ilimitados"]
       }
+    },
+    "addon": {
+      "title": "Adicional: tienda web.",
+      "text": "Publica tu catálogo con fotos y precios en tu propia página y recibe los pedidos como ventas en RootOrg. Se contrata aparte y requiere un plan con ventas."
     }
   },
   "faq": {
@@ -325,19 +324,15 @@
     "items": [
       {
         "q": "¿Necesito instalar algo?",
-        "a": "No. Puedes usar RootOrg desde el navegador. También hay apps para Android, iOS, Windows, macOS y Linux con la misma cuenta."
+        "a": "No. RootOrg funciona en el navegador del computador, del celular o de la tablet, con la misma cuenta."
       },
       {
         "q": "¿Cómo funciona la prueba gratis?",
         "a": "Toda organización nueva tiene 14 días con todas las funciones, sin tarjeta. Si al terminar no eliges un plan, tu información queda intacta en solo lectura: no se borra nada."
       },
       {
-        "q": "¿Puedo seguir vendiendo si se cae el internet?",
-        "a": "Sí, en el plan Empresarial. El POS de la app instalada en Android o escritorio sigue vendiendo y sincroniza al volver la conexión. Si una venta no cuadra con el stock, queda en revisión; nunca se pierde."
-      },
-      {
         "q": "¿Necesito un lector de códigos de barras?",
-        "a": "No. Funciona con un lector láser USB, con la cámara del celular o vinculando tu celular al computador del mostrador para que lo que escanees aparezca en la venta."
+        "a": "No. Escaneas con la cámara del celular, o vinculas tu celular al computador del mostrador para que lo que escanees aparezca en la venta."
       },
       {
         "q": "¿Puedo cargar mi catálogo desde Excel?",
@@ -462,7 +457,7 @@
       "title": "Términos y condiciones de uso",
       "updated": "17 de diciembre de 2026",
       "intro": [
-        "Estos términos regulan el uso de RootOrg Inventory: la aplicación web, las aplicaciones para Android y escritorio, la tienda web y los demás servicios asociados (en conjunto, \"el servicio\"). Al crear una cuenta o usar el servicio, aceptas estos términos y la Política de tratamiento de datos personales. Si no estás de acuerdo, no uses el servicio."
+        "Estos términos regulan el uso de RootOrg Inventory: la aplicación web, la tienda web y los demás servicios asociados (en conjunto, \"el servicio\"). Al crear una cuenta o usar el servicio, aceptas estos términos y la Política de tratamiento de datos personales. Si no estás de acuerdo, no uses el servicio."
       ],
       "sections": [
         {

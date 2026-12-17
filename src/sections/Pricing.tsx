@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { ArrowRight, Check, Gift, Sparkles } from 'lucide-react'
+import { ArrowRight, Check, Gift, Sparkles, Store } from 'lucide-react'
 import { useTranslation } from 'react-i18next'
 import { Stagger } from '@/components/motion/Reveal'
 import { Button } from '@/components/ui/Button'
@@ -106,7 +106,14 @@ export function Pricing() {
         })}
       </Stagger>
 
-      <p className="mt-12 text-center text-sm text-fg-muted">
+      <div className="mx-auto mt-12 flex max-w-3xl items-start gap-3 rounded-2xl border border-outline-variant bg-surface p-5 text-left">
+        <Store size={24} className="mt-0.5 shrink-0 text-primary" aria-hidden="true" />
+        <p className="text-sm text-fg">
+          <strong>{t('pricing.addon.title')}</strong> {t('pricing.addon.text')}
+        </p>
+      </div>
+
+      <p className="mt-8 text-center text-sm text-fg-muted">
         {t('pricing.custom')}{' '}
         <a href={links.contact} className="font-semibold text-primary hover:underline">
           {t('pricing.customCta')}
