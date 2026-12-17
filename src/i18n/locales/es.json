@@ -451,5 +451,277 @@
       "deleted": "Tu opinión fue borrada.",
       "close": "Cerrar"
     }
+  },
+  "legal": {
+    "back": "Volver al inicio",
+    "updatedLabel": "Última actualización",
+    "translationNote": "",
+    "contentsLabel": "Contenido",
+    "terms": {
+      "metaTitle": "Términos y condiciones — RootOrg Inventory",
+      "title": "Términos y condiciones de uso",
+      "updated": "17 de diciembre de 2026",
+      "intro": [
+        "Estos términos regulan el uso de RootOrg Inventory: la aplicación web, las aplicaciones para Android y escritorio, la tienda web y los demás servicios asociados (en conjunto, \"el servicio\"). Al crear una cuenta o usar el servicio, aceptas estos términos y la Política de tratamiento de datos personales. Si no estás de acuerdo, no uses el servicio."
+      ],
+      "sections": [
+        {
+          "title": "1. Quién presta el servicio",
+          "body": [
+            "El servicio lo presta Joan Sebastian Vergara Valencia, persona natural comerciante, identificado con NIT 1043298698-7, con domicilio en Urbanización La Sevillana, manzana 27, lote 17, Cartagena de Indias, Bolívar, Colombia (en adelante, \"RootOrg\").",
+            "Correo de contacto: joanvergara.dev@gmail.com. Teléfono: 301 517 4759."
+          ]
+        },
+        {
+          "title": "2. Definiciones",
+          "items": [
+            "Cliente: la persona natural o jurídica que crea una organización en RootOrg y contrata el servicio.",
+            "Usuario: cada persona que entra al servicio con su propia cuenta, sea el cliente o alguien que el cliente invite.",
+            "Datos del cliente: la información que el cliente o sus usuarios cargan o generan en el servicio: productos, inventario, ventas, clientes, proveedores, imágenes y demás.",
+            "Tienda web: el catálogo público con el que el cliente muestra sus productos y recibe pedidos por internet."
+          ]
+        },
+        {
+          "title": "3. El servicio",
+          "body": [
+            "RootOrg Inventory es un software en línea para controlar inventario en varias sedes y bodegas, registrar ventas y publicar una tienda web. Las funciones disponibles dependen del plan contratado.",
+            "Las funciones que el servicio muestra como \"Próximamente\", entre ellas la facturación electrónica y el pago en línea, no están incluidas mientras se muestren así. Los comprobantes, cotizaciones y reportes que genera el servicio no son facturas electrónicas ni reemplazan las obligaciones tributarias del cliente.",
+            "RootOrg puede mejorar, cambiar o retirar funciones. Si retira una función principal de un plan pagado, avisará con al menos 30 días de anticipación."
+          ]
+        },
+        {
+          "title": "4. Cuentas y usuarios",
+          "items": [
+            "Para crear una cuenta debes ser mayor de edad y dar información veraz y actualizada.",
+            "Cada usuario es responsable de guardar su contraseña en secreto y de lo que se haga con su cuenta. Si sospechas que alguien más la usa, cambia la contraseña y avísanos.",
+            "El cliente decide a quién invita, qué permisos le da y cuándo se los quita, y responde por lo que sus usuarios hagan en el servicio.",
+            "Cada organización debe tener siempre al menos un administrador."
+          ]
+        },
+        {
+          "title": "5. Prueba gratis",
+          "body": [
+            "Las organizaciones nuevas tienen una prueba gratis de 14 días, sin tarjeta. Al terminar la prueba sin un plan pagado, la organización queda en modo de solo lectura: se puede consultar y exportar la información, pero no registrar operaciones nuevas."
+          ]
+        },
+        {
+          "title": "6. Planes, precios y pagos",
+          "items": [
+            "Los precios son los publicados por RootOrg o los acordados por escrito con el cliente. Se cobran por mes o por año, por adelantado.",
+            "Mientras no exista pago en línea, el pago se hace por transferencia a la cuenta que indique RootOrg, y RootOrg lo registra en el servicio.",
+            "Si un período no se paga en la fecha acordada, la organización pasa a solo lectura hasta que se pague. La información no se borra por esa razón.",
+            "Los cambios de precio se avisan con al menos 30 días de anticipación y se aplican desde el período siguiente.",
+            "Los impuestos se cobran según la ley vigente.",
+            "Los pagos de períodos ya iniciados no se reembolsan, salvo cuando la ley lo exija o cuando RootOrg no haya podido prestar el servicio por causas que le sean imputables."
+          ]
+        },
+        {
+          "title": "7. Uso permitido",
+          "body": ["Al usar el servicio te comprometes a no:"],
+          "items": [
+            "Usarlo para actividades ilegales, fraudulentas o que vulneren derechos de terceros.",
+            "Cargar información de terceros sin tener una base legal para hacerlo.",
+            "Intentar acceder a información de otras organizaciones, a partes del sistema para las que no tienes permiso, o saltarte los límites del plan.",
+            "Afectar el funcionamiento del servicio, por ejemplo con cargas automatizadas excesivas, código malicioso o pruebas de seguridad no autorizadas.",
+            "Copiar, vender, revender o explotar el software o su contenido sin autorización escrita."
+          ]
+        },
+        {
+          "title": "8. Datos del cliente",
+          "items": [
+            "Los datos del cliente le pertenecen al cliente. RootOrg los usa solo para prestar, mantener y mejorar el servicio, y para cumplir obligaciones legales.",
+            "Frente a los datos personales que el cliente carga (sus clientes, compradores, proveedores y usuarios), el cliente es el responsable del tratamiento y RootOrg actúa como encargado, según la Ley 1581 de 2012. El cliente garantiza que tiene la autorización de esas personas o una base legal para tratarlos.",
+            "El cliente puede exportar su información desde el servicio en cualquier momento.",
+            "Al terminar el servicio, el cliente tiene 30 días para exportar su información. Después, RootOrg la elimina. Las copias de seguridad se eliminan cuando vencen, y se conserva lo que la ley obligue a conservar."
+          ]
+        },
+        {
+          "title": "9. Tienda web",
+          "items": [
+            "El cliente es el vendedor en su tienda web. Responde por sus productos, precios, existencias, entregas, garantías, devoluciones y por cumplir las normas de protección al consumidor y de comercio electrónico.",
+            "RootOrg no es parte de las ventas que el cliente haga por su tienda web, no recibe dinero de sus compradores y no responde por esas ventas.",
+            "El cliente es el responsable de los datos personales de sus compradores. Debe informarles cómo los trata y contar con su autorización cuando la ley lo exija."
+          ]
+        },
+        {
+          "title": "10. Disponibilidad y copias de seguridad",
+          "body": [
+            "RootOrg hace lo razonable para que el servicio esté disponible y funcione bien, pero no garantiza que funcione sin interrupciones ni errores. Puede haber pausas por mantenimiento, fallas de los proveedores de infraestructura o causas ajenas a RootOrg.",
+            "La base de datos tiene copias de seguridad automáticas con una ventana de recuperación limitada. Se recomienda al cliente exportar periódicamente su información."
+          ]
+        },
+        {
+          "title": "11. Propiedad intelectual",
+          "body": [
+            "El software, el diseño, las marcas y los contenidos de RootOrg Inventory pertenecen a RootOrg o a sus licenciantes. Este contrato le da al cliente un derecho de uso limitado, no exclusivo e intransferible mientras esté vigente. No le transfiere la propiedad del software.",
+            "Las sugerencias que el cliente haga sobre el servicio pueden usarse para mejorarlo, sin que eso genere pagos a su favor."
+          ]
+        },
+        {
+          "title": "12. Responsabilidad",
+          "items": [
+            "RootOrg no responde por pérdidas de ganancias, de negocios o de oportunidades, ni por daños indirectos.",
+            "RootOrg no responde por decisiones que el cliente tome con base en la información del servicio, ni por errores en los datos que el cliente o sus usuarios carguen.",
+            "La responsabilidad total de RootOrg frente al cliente se limita a lo que el cliente haya pagado por el servicio en los 3 meses anteriores al hecho que la origine.",
+            "Estas limitaciones no aplican en casos de dolo o culpa grave de RootOrg, ni cuando la ley no permita limitar la responsabilidad."
+          ]
+        },
+        {
+          "title": "13. Suspensión y terminación",
+          "items": [
+            "El cliente puede dejar de usar el servicio en cualquier momento. El período ya pagado no se reembolsa, salvo lo dicho en la sección 6.",
+            "RootOrg puede suspender o terminar una cuenta que incumpla estos términos, que ponga en riesgo el servicio o a otros clientes, o cuando la ley o una autoridad lo exija. Salvo urgencia, avisará antes por correo."
+          ]
+        },
+        {
+          "title": "14. Cambios a estos términos",
+          "body": [
+            "RootOrg puede actualizar estos términos. Los cambios importantes se avisan por correo o dentro del servicio con al menos 15 días de anticipación. Si sigues usando el servicio después de esa fecha, aceptas la nueva versión. Si no estás de acuerdo, puedes terminar el servicio antes de que entre en vigor."
+          ]
+        },
+        {
+          "title": "15. Ley aplicable y controversias",
+          "body": [
+            "Estos términos se rigen por las leyes de la República de Colombia. Las diferencias se intentarán resolver primero de forma directa, durante 30 días desde que una parte se las comunique a la otra por escrito. Si no se resuelven, se acudirá a los jueces de Cartagena de Indias, sin perjuicio de los derechos que la ley le dé al consumidor."
+          ]
+        },
+        {
+          "title": "16. Contacto",
+          "body": [
+            "Para cualquier pregunta sobre estos términos, escribe a joanvergara.dev@gmail.com."
+          ]
+        }
+      ]
+    },
+    "privacy": {
+      "metaTitle": "Política de tratamiento de datos personales — RootOrg Inventory",
+      "title": "Política de tratamiento de datos personales",
+      "updated": "17 de diciembre de 2026",
+      "intro": [
+        "Esta política explica cómo RootOrg Inventory recolecta, usa, guarda y protege los datos personales, y cómo puedes ejercer tus derechos sobre ellos. Se expide en cumplimiento de la Ley 1581 de 2012 y del Decreto 1377 de 2013 (compilado en el Decreto 1074 de 2015)."
+      ],
+      "sections": [
+        {
+          "title": "1. Responsable del tratamiento",
+          "items": [
+            "Nombre: Joan Sebastian Vergara Valencia, persona natural comerciante.",
+            "NIT: 1043298698-7.",
+            "Domicilio y dirección: Urbanización La Sevillana, manzana 27, lote 17, Cartagena de Indias, Bolívar, Colombia.",
+            "Correo para consultas y reclamos: joanvergara.dev@gmail.com.",
+            "Teléfono: 301 517 4759."
+          ]
+        },
+        {
+          "title": "2. Datos que tratamos",
+          "body": ["Según cómo uses el servicio, tratamos estos datos:"],
+          "items": [
+            "De los usuarios: nombre, correo, teléfono (opcional), contraseña (guardada cifrada, nunca en texto plano) y la organización y los permisos que tiene.",
+            "Del negocio del cliente: nombre o razón social, NIT o documento, dirección, teléfono, correo y logo.",
+            "De uso y seguridad: fecha y hora de los ingresos y de las operaciones, dirección IP y tipo de navegador o dispositivo, para seguridad y auditoría.",
+            "De las personas que el cliente registra (sus clientes, compradores de la tienda web y proveedores): nombre, tipo y número de documento, correo, teléfono, dirección y ciudad. Estos datos los carga el cliente, que es su responsable; RootOrg los trata como encargado (ver sección 7).",
+            "De quienes escriben una opinión en la página: nombre, calificación y comentario.",
+            "De quienes nos contactan: los datos que incluyan en su mensaje."
+          ]
+        },
+        {
+          "title": "3. Finalidades",
+          "body": ["Usamos los datos para:"],
+          "items": [
+            "Crear y administrar cuentas, verificar el correo y recuperar contraseñas.",
+            "Prestar las funciones del servicio: inventario, ventas, cotizaciones, reportes, tienda web y notificaciones.",
+            "Enviar correos necesarios para el servicio, como códigos de verificación, avisos de la cuenta, cotizaciones y avisos de pagos o vencimientos.",
+            "Gestionar los planes, los cobros y la relación comercial con el cliente.",
+            "Proteger el servicio: detectar accesos indebidos, prevenir fraudes y llevar registros de auditoría.",
+            "Atender preguntas, solicitudes y reclamos.",
+            "Mejorar el servicio con estadísticas de uso agregadas.",
+            "Publicar en la página las opiniones de clientes verificados que hayan aceptado publicarlas.",
+            "Cumplir obligaciones legales y atender requerimientos de autoridades."
+          ],
+          "after": "No vendemos ni alquilamos datos personales, y no los usamos para publicidad de terceros."
+        },
+        {
+          "title": "4. Autorización",
+          "body": [
+            "Al crear una cuenta, marcas una casilla con la que autorizas el tratamiento de tus datos según esta política. Guardamos la fecha, la hora y la versión de la política que aceptaste, como prueba de la autorización.",
+            "No solicitamos datos sensibles ni datos de menores de edad. Si el cliente los carga en el servicio, lo hace bajo su responsabilidad y con la autorización que exige la ley."
+          ]
+        },
+        {
+          "title": "5. Derechos de los titulares",
+          "body": ["Como titular de los datos, tienes derecho a:"],
+          "items": [
+            "Conocer, actualizar y rectificar tus datos.",
+            "Pedir prueba de la autorización que diste, salvo cuando la ley no la exija.",
+            "Saber, si lo pides, cómo se han usado tus datos.",
+            "Revocar la autorización o pedir que se borren tus datos, cuando no exista un deber legal o contractual de conservarlos.",
+            "Acceder gratis a tus datos.",
+            "Presentar quejas ante la Superintendencia de Industria y Comercio, después de haber agotado el trámite de consulta o reclamo ante RootOrg."
+          ]
+        },
+        {
+          "title": "6. Cómo ejercer tus derechos",
+          "body": [
+            "Escribe a joanvergara.dev@gmail.com con tu nombre, tu documento, lo que pides y un medio para responderte. Atiende estas solicitudes Joan Sebastian Vergara Valencia.",
+            "Consultas: se responden en máximo 10 días hábiles desde que se reciben. Si no es posible en ese plazo, te avisaremos el motivo y responderemos en máximo 5 días hábiles más.",
+            "Reclamos (corregir, actualizar, borrar o revocar): se responden en máximo 15 días hábiles desde el día siguiente a su recibo. Si no es posible en ese plazo, te avisaremos el motivo y responderemos en máximo 8 días hábiles más. Si el reclamo está incompleto, te pediremos completarlo dentro de los 5 días siguientes; si pasan 2 meses sin que lo completes, se entenderá que desististe.",
+            "Si los datos los cargó un cliente de RootOrg (por ejemplo, un comercio donde compraste), lo mejor es dirigirte a ese comercio, que es el responsable. Si nos escribes a nosotros, le trasladaremos tu solicitud."
+          ]
+        },
+        {
+          "title": "7. Datos que tratamos por cuenta de nuestros clientes",
+          "body": [
+            "Cuando un cliente registra en el servicio datos de sus propios clientes, compradores, proveedores o empleados, ese cliente es el responsable del tratamiento y RootOrg es el encargado. RootOrg trata esos datos solo para prestarle el servicio al cliente, según sus instrucciones, los protege con las medidas de esta política y no los usa para fines propios."
+          ]
+        },
+        {
+          "title": "8. Proveedores y transferencia internacional",
+          "body": [
+            "Para prestar el servicio usamos proveedores que guardan o procesan datos por cuenta nuestra (encargados). Algunos están fuera de Colombia, principalmente en Estados Unidos:"
+          ],
+          "items": [
+            "Render: servidores y base de datos.",
+            "Netlify: publicación de la página, la aplicación web y las tiendas web.",
+            "Cloudflare: almacenamiento de las imágenes de los productos.",
+            "Resend: envío de correos."
+          ],
+          "after": "Estos proveedores solo acceden a los datos para prestarnos su servicio y tienen sus propias medidas de seguridad. Al aceptar esta política, autorizas la transmisión de tus datos a ellos para las finalidades descritas."
+        },
+        {
+          "title": "9. Seguridad",
+          "items": [
+            "Las conexiones viajan cifradas (HTTPS).",
+            "Las contraseñas se guardan cifradas con un algoritmo que no permite recuperarlas.",
+            "La información de cada organización está separada de las demás, y cada usuario solo ve lo que sus permisos le permiten.",
+            "Los ingresos y las operaciones importantes quedan registrados para auditoría.",
+            "Hay copias de seguridad automáticas de la base de datos."
+          ],
+          "after": "Ningún sistema es completamente seguro. Si ocurre un incidente que afecte tus datos, te avisaremos y lo reportaremos a la Superintendencia de Industria y Comercio como exige la ley."
+        },
+        {
+          "title": "10. Conservación",
+          "body": [
+            "Guardamos los datos mientras la cuenta esté activa y durante el tiempo necesario para las finalidades de esta política. Al terminar el servicio, el cliente tiene 30 días para exportar su información y después se elimina. Los registros de auditoría y lo que la ley obligue a conservar se guardan durante los plazos legales."
+          ]
+        },
+        {
+          "title": "11. Almacenamiento en tu navegador",
+          "body": [
+            "La página y la aplicación guardan en tu navegador o dispositivo tus preferencias de idioma y tema y los datos de tu sesión, para que no tengas que iniciar sesión cada vez. No usamos cookies de publicidad ni de rastreo de terceros."
+          ]
+        },
+        {
+          "title": "12. Cambios a esta política",
+          "body": [
+            "Si cambiamos esta política de forma importante, te avisaremos por correo o dentro del servicio antes de aplicar el cambio. Si el cambio afecta las finalidades para las que diste la autorización, te pediremos una nueva."
+          ]
+        },
+        {
+          "title": "13. Vigencia",
+          "body": [
+            "Esta política rige desde el 17 de diciembre de 2026. Los datos se tratarán mientras sean necesarios para las finalidades aquí descritas."
+          ]
+        }
+      ]
+    }
   }
 }

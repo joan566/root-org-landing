@@ -3,6 +3,7 @@ import { BrandLogo } from '@/components/ui/BrandLogo'
 import { Container } from '@/components/ui/Container'
 import { LanguageSwitcher } from '@/components/ui/LanguageSwitcher'
 import { links } from '@/config/env'
+import { legalPaths } from '@/config/routes'
 
 const YEAR = new Date().getFullYear()
 
@@ -13,16 +14,16 @@ export function Footer() {
     {
       title: t('footer.product'),
       items: [
-        { label: l('features'), href: '#features' },
-        { label: l('modules'), href: '#modules' },
-        { label: l('pricing'), href: '#pricing' },
-        { label: l('reviews'), href: '#reviews' },
+        { label: l('features'), href: '/#features' },
+        { label: l('modules'), href: '/#modules' },
+        { label: l('pricing'), href: '/#pricing' },
+        { label: l('reviews'), href: '/#reviews' },
       ],
     },
     {
       title: t('footer.resources'),
       items: [
-        { label: l('faq'), href: '#faq' },
+        { label: l('faq'), href: '/#faq' },
         { label: l('app'), href: links.app },
         { label: l('contact'), href: links.contact },
       ],
@@ -30,9 +31,8 @@ export function Footer() {
     {
       title: t('footer.legal'),
       items: [
-        // TODO: point to the real legal pages once they exist.
-        { label: l('privacy'), href: '#' },
-        { label: l('terms'), href: '#' },
+        { label: l('privacy'), href: legalPaths.privacy },
+        { label: l('terms'), href: legalPaths.terms },
       ],
     },
   ]

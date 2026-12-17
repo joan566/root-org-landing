@@ -458,5 +458,275 @@
       "deleted": "Your review was deleted.",
       "close": "Close"
     }
+  },
+  "legal": {
+    "back": "Back to home",
+    "updatedLabel": "Last updated",
+    "translationNote": "This English translation is provided for reference only. If it differs from the Spanish version, the Spanish version prevails.",
+    "contentsLabel": "Contents",
+    "terms": {
+      "metaTitle": "Terms and conditions — RootOrg Inventory",
+      "title": "Terms and conditions of use",
+      "updated": "December 17, 2026",
+      "intro": [
+        "These terms govern the use of RootOrg Inventory: the web app, the Android and desktop apps, the web store and the other related services (together, \"the service\"). By creating an account or using the service, you accept these terms and the Personal Data Processing Policy. If you do not agree, do not use the service."
+      ],
+      "sections": [
+        {
+          "title": "1. Who provides the service",
+          "body": [
+            "The service is provided by Joan Sebastian Vergara Valencia, a sole trader registered in Colombia, tax ID (NIT) 1043298698-7, domiciled at Urbanización La Sevillana, manzana 27, lote 17, Cartagena de Indias, Bolívar, Colombia (hereinafter, \"RootOrg\").",
+            "Contact email: joanvergara.dev@gmail.com. Phone: +57 301 517 4759."
+          ]
+        },
+        {
+          "title": "2. Definitions",
+          "items": [
+            "Customer: the individual or company that creates an organization in RootOrg and contracts the service.",
+            "User: each person who signs in to the service with their own account, whether the customer or someone the customer invites.",
+            "Customer data: the information that the customer or its users upload or generate in the service: products, inventory, sales, customers, suppliers, images and the like.",
+            "Web store: the public catalog the customer uses to show its products and receive orders online."
+          ]
+        },
+        {
+          "title": "3. The service",
+          "body": [
+            "RootOrg Inventory is online software to control inventory across several branches and warehouses, record sales and publish a web store. The available features depend on the contracted plan.",
+            "Features that the service shows as \"Coming soon\", including electronic invoicing and online payment, are not included while they are shown that way. The receipts, quotes and reports the service generates are not electronic invoices and do not replace the customer's tax obligations.",
+            "RootOrg may improve, change or remove features. If it removes a core feature of a paid plan, it will give at least 30 days' notice."
+          ]
+        },
+        {
+          "title": "4. Accounts and users",
+          "items": [
+            "To create an account you must be of legal age and provide truthful, up-to-date information.",
+            "Each user must keep their password secret and is responsible for what is done with their account. If you suspect someone else is using it, change the password and let us know.",
+            "The customer decides whom to invite, which permissions to grant and when to revoke them, and is responsible for what its users do in the service.",
+            "Each organization must always have at least one administrator."
+          ]
+        },
+        {
+          "title": "5. Free trial",
+          "body": [
+            "New organizations get a 14-day free trial, with no card required. If the trial ends without a paid plan, the organization switches to read-only mode: information can be viewed and exported, but new operations cannot be recorded."
+          ]
+        },
+        {
+          "title": "6. Plans, prices and payments",
+          "items": [
+            "Prices are those published by RootOrg or agreed in writing with the customer. They are charged monthly or yearly, in advance.",
+            "Until online payment is available, payment is made by bank transfer to the account RootOrg indicates, and RootOrg records it in the service.",
+            "If a period is not paid on the agreed date, the organization switches to read-only mode until it is paid. Information is not deleted for that reason.",
+            "Price changes are announced at least 30 days in advance and apply from the following period.",
+            "Taxes are charged according to the law in force.",
+            "Payments for periods already started are not refunded, except where the law requires it or where RootOrg could not provide the service for reasons attributable to it."
+          ]
+        },
+        {
+          "title": "7. Acceptable use",
+          "body": ["By using the service you agree not to:"],
+          "items": [
+            "Use it for illegal or fraudulent activities or ones that infringe third-party rights.",
+            "Upload third-party information without a legal basis to do so.",
+            "Try to access other organizations' information or parts of the system you have no permission for, or bypass the plan limits.",
+            "Disrupt the service, for example with excessive automated loads, malicious code or unauthorized security testing.",
+            "Copy, sell, resell or exploit the software or its content without written authorization."
+          ]
+        },
+        {
+          "title": "8. Customer data",
+          "items": [
+            "Customer data belongs to the customer. RootOrg uses it only to provide, maintain and improve the service and to comply with legal obligations.",
+            "For the personal data the customer uploads (its customers, buyers, suppliers and users), the customer is the data controller and RootOrg acts as data processor, under Colombian Law 1581 of 2012. The customer guarantees it has those people's authorization or a legal basis to process their data.",
+            "The customer can export its information from the service at any time.",
+            "When the service ends, the customer has 30 days to export its information. After that, RootOrg deletes it. Backups are deleted when they expire, and anything the law requires to be kept is retained."
+          ]
+        },
+        {
+          "title": "9. Web store",
+          "items": [
+            "The customer is the seller in its web store. It is responsible for its products, prices, stock, deliveries, warranties and returns, and for complying with consumer protection and e-commerce rules.",
+            "RootOrg is not a party to the sales the customer makes through its web store, does not receive money from its buyers and is not liable for those sales.",
+            "The customer is the controller of its buyers' personal data. It must inform them how it processes that data and obtain their authorization when the law requires it."
+          ]
+        },
+        {
+          "title": "10. Availability and backups",
+          "body": [
+            "RootOrg makes reasonable efforts to keep the service available and working well, but does not guarantee it will run without interruptions or errors. There may be pauses for maintenance, failures of infrastructure providers or causes beyond RootOrg's control.",
+            "The database has automatic backups with a limited recovery window. Customers are advised to export their information regularly."
+          ]
+        },
+        {
+          "title": "11. Intellectual property",
+          "body": [
+            "The software, design, trademarks and content of RootOrg Inventory belong to RootOrg or its licensors. This agreement grants the customer a limited, non-exclusive, non-transferable right of use while it is in force. It does not transfer ownership of the software.",
+            "Suggestions the customer makes about the service may be used to improve it, without giving rise to any payment."
+          ]
+        },
+        {
+          "title": "12. Liability",
+          "items": [
+            "RootOrg is not liable for loss of profits, business or opportunities, or for indirect damages.",
+            "RootOrg is not liable for decisions the customer makes based on information in the service, or for errors in the data the customer or its users upload.",
+            "RootOrg's total liability to the customer is limited to what the customer paid for the service in the 3 months before the event giving rise to it.",
+            "These limitations do not apply in cases of willful misconduct or gross negligence by RootOrg, or where the law does not allow liability to be limited."
+          ]
+        },
+        {
+          "title": "13. Suspension and termination",
+          "items": [
+            "The customer may stop using the service at any time. The period already paid is not refunded, except as stated in section 6.",
+            "RootOrg may suspend or terminate an account that breaches these terms, endangers the service or other customers, or when the law or an authority requires it. Except in urgent cases, it will notify by email first."
+          ]
+        },
+        {
+          "title": "14. Changes to these terms",
+          "body": [
+            "RootOrg may update these terms. Material changes are announced by email or within the service at least 15 days in advance. If you keep using the service after that date, you accept the new version. If you do not agree, you may end the service before it takes effect."
+          ]
+        },
+        {
+          "title": "15. Governing law and disputes",
+          "body": [
+            "These terms are governed by the laws of the Republic of Colombia. Disputes will first be settled directly, for 30 days from when one party notifies the other in writing. If they are not settled, they will go to the courts of Cartagena de Indias, without prejudice to the rights the law grants consumers."
+          ]
+        },
+        {
+          "title": "16. Contact",
+          "body": ["For any question about these terms, write to joanvergara.dev@gmail.com."]
+        }
+      ]
+    },
+    "privacy": {
+      "metaTitle": "Personal data processing policy — RootOrg Inventory",
+      "title": "Personal data processing policy",
+      "updated": "December 17, 2026",
+      "intro": [
+        "This policy explains how RootOrg Inventory collects, uses, stores and protects personal data, and how you can exercise your rights over it. It is issued in compliance with Colombian Law 1581 of 2012 and Decree 1377 of 2013 (compiled in Decree 1074 of 2015)."
+      ],
+      "sections": [
+        {
+          "title": "1. Data controller",
+          "items": [
+            "Name: Joan Sebastian Vergara Valencia, sole trader.",
+            "Tax ID (NIT): 1043298698-7.",
+            "Address: Urbanización La Sevillana, manzana 27, lote 17, Cartagena de Indias, Bolívar, Colombia.",
+            "Email for inquiries and claims: joanvergara.dev@gmail.com.",
+            "Phone: +57 301 517 4759."
+          ]
+        },
+        {
+          "title": "2. Data we process",
+          "body": ["Depending on how you use the service, we process this data:"],
+          "items": [
+            "About users: name, email, phone (optional), password (stored hashed, never in plain text) and the organization and permissions they have.",
+            "About the customer's business: name or company name, tax ID or document, address, phone, email and logo.",
+            "Usage and security: date and time of sign-ins and operations, IP address and browser or device type, for security and auditing.",
+            "About the people the customer records (its customers, web store buyers and suppliers): name, document type and number, email, phone, address and city. The customer uploads this data and is its controller; RootOrg processes it as processor (see section 7).",
+            "About people who write a review on the website: name, rating and comment.",
+            "About people who contact us: the data they include in their message."
+          ]
+        },
+        {
+          "title": "3. Purposes",
+          "body": ["We use the data to:"],
+          "items": [
+            "Create and manage accounts, verify email addresses and recover passwords.",
+            "Provide the service's features: inventory, sales, quotes, reports, web store and notifications.",
+            "Send emails needed for the service, such as verification codes, account notices, quotes and payment or expiry notices.",
+            "Manage plans, charges and the business relationship with the customer.",
+            "Protect the service: detect unauthorized access, prevent fraud and keep audit logs.",
+            "Answer questions, requests and claims.",
+            "Improve the service with aggregated usage statistics.",
+            "Publish on the website reviews from verified customers who agreed to publish them.",
+            "Comply with legal obligations and respond to requests from authorities."
+          ],
+          "after": "We do not sell or rent personal data, and we do not use it for third-party advertising."
+        },
+        {
+          "title": "4. Authorization",
+          "body": [
+            "When you create an account, you tick a box authorizing the processing of your data under this policy. We keep the date, time and version of the policy you accepted as proof of the authorization.",
+            "We do not request sensitive data or data about minors. If the customer uploads such data to the service, it does so under its own responsibility and with the authorization the law requires."
+          ]
+        },
+        {
+          "title": "5. Data subjects' rights",
+          "body": ["As a data subject, you have the right to:"],
+          "items": [
+            "Know, update and correct your data.",
+            "Request proof of the authorization you gave, except where the law does not require it.",
+            "Be told, on request, how your data has been used.",
+            "Revoke the authorization or request deletion of your data, when there is no legal or contractual duty to keep it.",
+            "Access your data free of charge.",
+            "File complaints with the Superintendence of Industry and Commerce (SIC), after completing the inquiry or claim process with RootOrg."
+          ]
+        },
+        {
+          "title": "6. How to exercise your rights",
+          "body": [
+            "Write to joanvergara.dev@gmail.com with your name, your ID document, what you are requesting and a way to reply to you. Requests are handled by Joan Sebastian Vergara Valencia.",
+            "Inquiries: answered within at most 10 business days of receipt. If that is not possible, we will tell you why and answer within at most 5 more business days.",
+            "Claims (correct, update, delete or revoke): answered within at most 15 business days from the day after receipt. If that is not possible, we will tell you why and answer within at most 8 more business days. If the claim is incomplete, we will ask you to complete it within 5 days; if 2 months pass without you completing it, it will be considered withdrawn.",
+            "If the data was uploaded by a RootOrg customer (for example, a store where you bought), it is best to contact that store, which is the controller. If you write to us, we will forward your request to it."
+          ]
+        },
+        {
+          "title": "7. Data we process on behalf of our customers",
+          "body": [
+            "When a customer records in the service data about its own customers, buyers, suppliers or employees, that customer is the controller and RootOrg is the processor. RootOrg processes that data only to provide the service to the customer, following its instructions, protects it with the measures in this policy and does not use it for its own purposes."
+          ]
+        },
+        {
+          "title": "8. Providers and international transfer",
+          "body": [
+            "To provide the service we use providers that store or process data on our behalf (processors). Some are outside Colombia, mainly in the United States:"
+          ],
+          "items": [
+            "Render: servers and database.",
+            "Netlify: hosting of the website, the web app and the web stores.",
+            "Cloudflare: storage of product images.",
+            "Resend: email delivery."
+          ],
+          "after": "These providers access the data only to provide their service to us and have their own security measures. By accepting this policy, you authorize the transmission of your data to them for the purposes described."
+        },
+        {
+          "title": "9. Security",
+          "items": [
+            "Connections are encrypted (HTTPS).",
+            "Passwords are stored hashed with an algorithm that does not allow recovering them.",
+            "Each organization's information is kept separate from the others, and each user only sees what their permissions allow.",
+            "Sign-ins and important operations are logged for auditing.",
+            "The database has automatic backups."
+          ],
+          "after": "No system is completely secure. If an incident affects your data, we will notify you and report it to the Superintendence of Industry and Commerce as the law requires."
+        },
+        {
+          "title": "10. Retention",
+          "body": [
+            "We keep data while the account is active and for as long as needed for the purposes of this policy. When the service ends, the customer has 30 days to export its information, after which it is deleted. Audit logs and anything the law requires to be kept are retained for the legal periods."
+          ]
+        },
+        {
+          "title": "11. Storage in your browser",
+          "body": [
+            "The website and the app store your language and theme preferences and your session data in your browser or device, so you do not have to sign in every time. We do not use third-party advertising or tracking cookies."
+          ]
+        },
+        {
+          "title": "12. Changes to this policy",
+          "body": [
+            "If we change this policy materially, we will notify you by email or within the service before applying the change. If the change affects the purposes for which you gave your authorization, we will ask for a new one."
+          ]
+        },
+        {
+          "title": "13. Effective date",
+          "body": [
+            "This policy is effective from December 17, 2026. Data will be processed for as long as needed for the purposes described here."
+          ]
+        }
+      ]
+    }
   }
 }
