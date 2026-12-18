@@ -280,6 +280,7 @@
     "trialCta": "Start the trial",
     "popular": "Recommended",
     "perMonth": "/mo",
+    "taxNote": "Prices in Colombian pesos, plus applicable taxes.",
     "unlimited": "Unlimited",
     "limits": {
       "users": "Users",
@@ -310,19 +311,24 @@
           "Sales and POS: customers, prices, orders, payment records and returns",
           "Scan with your phone's camera or link your phone to the counter computer",
           "Quotes",
-          "Custom roles and permissions"
+          "Custom roles and permissions",
+          "Web store API: publish your products with photos on your own site and receive orders as sales"
         ]
       },
       "enterprise": {
         "name": "Enterprise",
         "desc": "For operations with many branches, warehouses or users.",
         "cta": "Talk to us",
-        "features": ["Everything in Professional", "Unlimited users, branches and warehouses"]
+        "features": [
+          "Everything in Professional",
+          "Unlimited users, branches and warehouses",
+          "Web store API with up to 3 stores"
+        ]
       }
     },
     "addon": {
-      "title": "Add-on: web store.",
-      "text": "Publish your catalog with photos and prices on your own page and receive orders as sales in RootOrg. Purchased separately; requires a plan with sales."
+      "title": "Don't have a site for your store?",
+      "text": "The Professional and Enterprise plans include the web store API, but not the site itself. If you need one, we design and build it for you for a one-time fee, quoted separately."
     }
   },
   "faq": {

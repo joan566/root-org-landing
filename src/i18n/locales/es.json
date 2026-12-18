@@ -273,6 +273,7 @@
     "trialCta": "Empezar la prueba",
     "popular": "Recomendado",
     "perMonth": "/mes",
+    "taxNote": "Precios en pesos colombianos, más los impuestos que apliquen.",
     "unlimited": "Ilimitado",
     "limits": {
       "users": "Usuarios",
@@ -303,19 +304,24 @@
           "Ventas y POS: clientes, precios, pedidos, registro de cobros y devoluciones",
           "Escanea con la cámara del celular o vincula tu celular al computador del mostrador",
           "Cotizaciones",
-          "Roles y permisos personalizados"
+          "Roles y permisos personalizados",
+          "API de tienda web: publica tus productos con fotos en tu propia página y recibe los pedidos como ventas"
         ]
       },
       "enterprise": {
         "name": "Empresarial",
         "desc": "Para operaciones con muchas sucursales, bodegas o usuarios.",
         "cta": "Hablar con nosotros",
-        "features": ["Todo lo de Profesional", "Usuarios, sucursales y bodegas ilimitados"]
+        "features": [
+          "Todo lo de Profesional",
+          "Usuarios, sucursales y bodegas ilimitados",
+          "API de tienda web con hasta 3 tiendas"
+        ]
       }
     },
     "addon": {
-      "title": "Adicional: tienda web.",
-      "text": "Publica tu catálogo con fotos y precios en tu propia página y recibe los pedidos como ventas en RootOrg. Se contrata aparte y requiere un plan con ventas."
+      "title": "¿No tienes un sitio para tu tienda?",
+      "text": "Los planes Profesional y Empresarial incluyen la API de tienda web, pero no el sitio. Si lo necesitas, lo diseñamos y desarrollamos para ti por un pago único que se cotiza aparte."
     }
   },
   "faq": {

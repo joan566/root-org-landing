@@ -1,7 +1,7 @@
 /**
  * Standard plans, mirroring root-org-backend/docs/03-platform/03-requisitos/planes.md.
  * Copy lives in i18n (pricing.plans.*). Limits: `null` = unlimited.
- * `monthly` is the price per month; leave it `null` until prices are set (the card then hides the price).
+ * `monthly` is the list price per month in COP, before taxes (v1 prices, 2026-12-18); `null` hides the price.
  */
 export type PlanKey = 'basic' | 'professional' | 'enterprise'
 
@@ -16,12 +16,12 @@ export const CURRENCY = 'COP'
 export const TRIAL_DAYS = 14
 
 export const plans: Plan[] = [
-  { key: 'basic', monthly: null, limits: { users: 3, branches: 1, warehouses: 1 } },
+  { key: 'basic', monthly: 49000, limits: { users: 3, branches: 1, warehouses: 1 } },
   {
     key: 'professional',
-    monthly: null,
+    monthly: 99000,
     limits: { users: 10, branches: 3, warehouses: 3 },
     highlighted: true,
   },
-  { key: 'enterprise', monthly: null, limits: { users: null, branches: null, warehouses: null } },
+  { key: 'enterprise', monthly: 199000, limits: { users: null, branches: null, warehouses: null } },
 ]

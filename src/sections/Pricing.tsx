@@ -106,7 +106,9 @@ export function Pricing() {
         })}
       </Stagger>
 
-      <div className="mx-auto mt-12 flex max-w-3xl items-start gap-3 rounded-2xl border border-outline-variant bg-surface p-5 text-left">
+      <p className="mt-8 text-center text-xs text-fg-muted">{t('pricing.taxNote')}</p>
+
+      <div className="mx-auto mt-8 flex max-w-3xl items-start gap-3 rounded-2xl border border-outline-variant bg-surface p-5 text-left">
         <Store size={24} className="mt-0.5 shrink-0 text-primary" aria-hidden="true" />
         <p className="text-sm text-fg">
           <strong>{t('pricing.addon.title')}</strong> {t('pricing.addon.text')}

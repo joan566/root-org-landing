@@ -30,6 +30,16 @@ describe('App', () => {
     }
   })
 
+  it('shows the monthly price of each plan, before taxes', () => {
+    render(<App />)
+    const pricing = within(document.getElementById('pricing')!)
+    // es-CO formats COP as "$ 49.000" with a non-breaking space.
+    for (const price of ['49.000', '99.000', '199.000']) {
+      expect(pricing.getByText((text) => text.replace(/\s/g, '') === `$${price}`)).toBeInTheDocument()
+    }
+    expect(pricing.getByText(/más los impuestos que apliquen/)).toBeInTheDocument()
+  })
+
   it('switches to English and syncs <html lang> and the title', async () => {
     render(<App />)
     await userEvent.click(screen.getAllByRole('button', { name: 'en' })[0])
