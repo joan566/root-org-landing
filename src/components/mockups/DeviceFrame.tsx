@@ -5,7 +5,7 @@ import { cn } from '@/lib/cn'
 export function BrowserFrame({
   children,
   className,
-  url = 'rootorg-app.netlify.app',
+  url = 'root-inventory-app.onrender.com',
 }: {
   children: ReactNode
   className?: string
