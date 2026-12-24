@@ -44,7 +44,7 @@ src/
 ```
 
 ## Editar contenido
-- **Video de la portada**: deja el clip y su imagen en `public/clips/` y ponlos en `heroClip` (`src/data/clips.ts`); con `null` se ve la maqueta de la venta y el aviso.
+- **Video de la portada**: deja en `public/clips/` los dos clips con su imagen (`wide` para computador, `tall` vertical para celular), cada uno en tema claro y oscuro con los mismos tiempos, y ponlos en `heroClip` (`src/data/clips.ts`) con el segundo en que empieza cada paso (`hero.steps`); con `null` se ve la maqueta de la venta y el aviso.
 - **Textos**: `src/i18n/locales/{es,en}.json` (mantén ambas claves sincronizadas).
 - **Planes**: `src/data/pricing.ts` (límites y, cuando existan, precios; `monthly: null` oculta el precio) + `pricing.plans.*` en los JSON (textos). Espejo de `root-org-backend/docs/03-platform/03-requisitos/planes.md`.
 - **Opiniones**: no se escriben aquí. La sección `Reviews` lee `GET /api/v1/public/reviews` del backend; solo opina quien inicia sesión con una cuenta activa en una organización activa (`core/ProductReview`). Se publican todas, sin selección. El backend debe tener el origen del landing en `LANDING_ORIGINS` (CORS).

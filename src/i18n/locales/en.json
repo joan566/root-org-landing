@@ -40,6 +40,7 @@
       "Nothing to install, no scanners to buy"
     ],
     "alertText": "Drill bit 8 mm is down to 4 available units at Downtown store (minimum 5).",
+    "steps": ["Scan the product", "Charge the sale", "Get the low stock alert"],
     "clipLabel": "A sale in RootOrg and the low stock alert",
     "floatLowStock": "Low stock",
     "floatLowStockDetail": "Hex bolt 1/4\" · North Warehouse",

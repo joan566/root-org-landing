@@ -40,6 +40,7 @@
       "Sin instalar nada ni comprar lectores"
     ],
     "alertText": "Broca 8 mm quedó con 4 unidades disponibles en Sede Centro (mínimo 5).",
+    "steps": ["Escaneas el producto", "Cobras la venta", "Te avisa si queda poco"],
     "clipLabel": "Una venta en RootOrg y el aviso de stock bajo",
     "floatLowStock": "Stock bajo",
     "floatLowStockDetail": "Tornillo hex 1/4\" · Bodega Norte",

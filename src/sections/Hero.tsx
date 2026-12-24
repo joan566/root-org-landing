@@ -1,6 +1,6 @@
-import { motion, useMotionValue, useReducedMotion, useSpring, useTransform } from 'framer-motion'
+import { motion, useReducedMotion } from 'framer-motion'
 import { ArrowDown, ArrowRight, Check, CheckCircle2, PackageX } from 'lucide-react'
-import type { MouseEvent } from 'react'
+import { useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { BrowserFrame } from '@/components/mockups/DeviceFrame'
 import { PosMockup } from '@/components/mockups/PosMockup'
@@ -9,6 +9,9 @@ import { Button } from '@/components/ui/Button'
 import { Container } from '@/components/ui/Container'
 import { links } from '@/config/env'
 import { heroClip } from '@/data/clips'
+import { useIsDark } from '@/hooks/useIsDark'
+import { useMediaQuery } from '@/hooks/useMediaQuery'
+import { cn } from '@/lib/cn'
 import { tList } from '@/lib/i18n'
 import { ease, fadeUp, stagger } from '@/lib/motion'
 
@@ -52,37 +55,101 @@ function SaleAndAlert() {
   )
 }
 
+/**
+ * Only the clip for this screen and theme is downloaded. The steps under it say what is happening, fill as it plays
+ * and jump to their moment. With reduced motion (`still`) it waits for the visitor to play it.
+ */
+function HeroVideo({ clip, still }: { clip: NonNullable<typeof heroClip>; still: boolean }) {
+  const { t } = useTranslation()
+  const phone = useMediaQuery('(max-width: 639px)')
+  const { light, dark, steps, length } = phone ? clip.tall : clip.wide
+  const { src, poster } = useIsDark() ? dark : light
+  const ref = useRef<HTMLVideoElement>(null)
+  const [time, setTime] = useState(0)
+
+  const video = (
+    <video
+      key={src}
+      ref={ref}
+      className={cn('block w-full object-cover', phone ? 'aspect-[390/600]' : 'aspect-video')}
+      src={src}
+      poster={poster}
+      aria-label={t('hero.clipLabel')}
+      autoPlay={!still}
+      controls={still}
+      muted
+      loop
+      playsInline
+      preload="metadata"
+      // Changing the theme swaps the file: carry on from the same moment.
+      onLoadedMetadata={(e) => {
+        if (!time) return
+        e.currentTarget.currentTime = time
+        if (!still) e.currentTarget.play().catch(() => {})
+      }}
+      onTimeUpdate={(e) => setTime(e.currentTarget.currentTime)}
+    />
+  )
+  const jump = (to: number) => {
+    if (ref.current) ref.current.currentTime = to
+    setTime(to)
+  }
+
+  return (
+    <div className="mx-auto max-w-sm sm:max-w-none">
+      {phone ? (
+        <div className="overflow-hidden rounded-xl border border-outline-variant shadow-lift">
+          {video}
+        </div>
+      ) : (
+        <BrowserFrame>{video}</BrowserFrame>
+      )}
+      <ol className="mt-6 grid grid-cols-3 gap-3 sm:gap-5">
+        {tList(t, 'hero.steps').map((label, i) => {
+          const start = steps[i]
+          const end = steps[i + 1] ?? length
+          const filled = Math.min(1, Math.max(0, (time - start) / (end - start)))
+          const active = time >= start && time < end
+          return (
+            <li key={label}>
+              <button
+                type="button"
+                onClick={() => jump(start)}
+                className={cn(
+                  'w-full text-left text-xs font-semibold transition-colors sm:text-sm',
+                  active ? 'text-fg' : 'text-fg-muted hover:text-fg',
+                )}
+              >
+                <span className="mb-2.5 block h-1 overflow-hidden rounded-full bg-outline/40">
+                  <span
+                    className="block h-full origin-left rounded-full bg-primary transition-transform duration-300 ease-linear"
+                    style={{ transform: `scaleX(${filled})` }}
+                  />
+                </span>
+                {label}
+              </button>
+            </li>
+          )
+        })}
+      </ol>
+    </div>
+  )
+}
+
 export function Hero() {
   const { t } = useTranslation()
   const reduce = useReducedMotion()
   const chips = tList(t, 'hero.chips')
 
-  // Subtle 3D tilt of the mockup following the pointer.
-  const mx = useMotionValue(0)
-  const my = useMotionValue(0)
-  const rotateY = useSpring(useTransform(mx, [-0.5, 0.5], [-6, 6]), { stiffness: 120, damping: 20 })
-  const rotateX = useSpring(useTransform(my, [-0.5, 0.5], [5, -5]), { stiffness: 120, damping: 20 })
-  const onMove = (e: MouseEvent<HTMLDivElement>) => {
-    if (reduce) return
-    const r = e.currentTarget.getBoundingClientRect()
-    mx.set((e.clientX - r.left) / r.width - 0.5)
-    my.set((e.clientY - r.top) / r.height - 0.5)
-  }
-  const onLeave = () => {
-    mx.set(0)
-    my.set(0)
-  }
-
   return (
     <section id="top" className="relative overflow-hidden pt-28 pb-20 sm:pt-36 sm:pb-28">
-      {/* Background: dot grid + soft brand glows */}
+      {/* Background: dot grid + one soft brand glow behind the window */}
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">
         <div className="dot-grid absolute inset-0 [mask-image:radial-gradient(ellipse_at_top,black_30%,transparent_75%)]" />
-        <div className="absolute -top-40 left-1/2 size-[44rem] -translate-x-1/2 rounded-full bg-primary/20 blur-3xl" />
-        <div className="absolute top-40 -right-40 size-[28rem] rounded-full bg-accent/15 blur-3xl" />
+        <div className="absolute -top-24 -right-40 h-[44rem] w-[64rem] rounded-full bg-primary/10 blur-3xl" />
       </div>
 
-      <Container className="relative grid items-center gap-14 lg:grid-cols-[1.05fr_1fr] lg:gap-10">
+      <Container className="relative grid items-center gap-14 xl:grid-cols-[0.68fr_1fr] xl:gap-10">
         <motion.div variants={stagger(0.1, 0.1)} initial="hidden" animate="visible">
           <motion.div variants={fadeUp}>
             <Badge>
@@ -92,7 +159,7 @@ export function Hero() {
           </motion.div>
           <motion.h1
             variants={fadeUp}
-            className="mt-6 text-4xl leading-[1.08] font-extrabold text-fg sm:text-5xl lg:text-6xl"
+            className="mt-6 text-4xl leading-[1.08] font-extrabold text-fg sm:text-5xl lg:text-6xl xl:text-5xl"
           >
             {t('hero.titleA')} <span className="text-gradient">{t('hero.titleB')}</span>
           </motion.h1>
@@ -122,30 +189,9 @@ export function Hero() {
           initial={{ opacity: 0, y: 40, scale: 0.97 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
           transition={{ duration: 0.9, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
-          onMouseMove={onMove}
-          onMouseLeave={onLeave}
-          className="relative [perspective:1200px]"
+          className="relative"
         >
-          <motion.div style={{ rotateX, rotateY }} className="relative">
-            {heroClip ? (
-              <BrowserFrame>
-                <video
-                  className="block aspect-video w-full object-cover"
-                  src={heroClip.src}
-                  poster={heroClip.poster}
-                  aria-label={t('hero.clipLabel')}
-                  autoPlay={!reduce}
-                  controls={!!reduce}
-                  muted
-                  loop
-                  playsInline
-                  preload="metadata"
-                />
-              </BrowserFrame>
-            ) : (
-              <SaleAndAlert />
-            )}
-          </motion.div>
+          {heroClip ? <HeroVideo clip={heroClip} still={!!reduce} /> : <SaleAndAlert />}
         </motion.div>
       </Container>
     </section>
