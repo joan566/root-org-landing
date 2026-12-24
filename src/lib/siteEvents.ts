@@ -21,14 +21,50 @@ export function isNewVisit(): boolean {
   return !document.referrer.startsWith(`${window.location.origin}/`)
 }
 
+const OWN_KEY = 'rootorg-own-visits'
+const OWN_PARAM = 'mis-visitas'
+
 /**
- * Adds one to the day's anonymous total. Nothing is stored in the browser and nothing identifies the
- * visitor. `keepalive` lets it finish when the click leaves the page, and without headers there is no
+ * The owner's link: `?mis-visitas=no` stops counting this browser and `=si` counts it again.
+ * Returns how it ended up, or null when the address asks for nothing. Safe to call twice.
+ */
+export function applyOwnVisitsLink(): 'ignored' | 'counted' | null {
+  const value = new URLSearchParams(window.location.search).get(OWN_PARAM)
+  if (value !== 'no' && value !== 'si') return null
+  try {
+    if (value === 'no') localStorage.setItem(OWN_KEY, '1')
+    else localStorage.removeItem(OWN_KEY)
+  } catch {
+    // Storage blocked: the visits keep counting.
+  }
+  return ignoresVisits() ? 'ignored' : 'counted'
+}
+
+/** Takes the owner's choice off the address, so it isn't shared by mistake. */
+export function cleanOwnVisitsLink() {
+  const url = new URL(window.location.href)
+  if (!url.searchParams.has(OWN_PARAM)) return
+  url.searchParams.delete(OWN_PARAM)
+  window.history.replaceState(window.history.state, '', url)
+}
+
+export function ignoresVisits(): boolean {
+  try {
+    return localStorage.getItem(OWN_KEY) === '1'
+  } catch {
+    return false
+  }
+}
+
+/**
+ * Adds one to the day's anonymous total. Nothing is stored in a visitor's browser (only the owner's, with
+ * their link) and nothing identifies them. `keepalive` lets it finish when the click leaves the page, and without headers there is no
  * CORS preflight. A failure never reaches the page.
  */
 export function sendSiteEvent(event: SiteEvent) {
   // A production build opened on this computer (vite preview) must not add to the real numbers.
   if (isLocal(window.location.hostname) && !isLocal(new URL(apiBase).hostname)) return
+  if (ignoresVisits()) return
   const query = new URLSearchParams({
     event,
     source: siteSource(window.location.search, document.referrer),

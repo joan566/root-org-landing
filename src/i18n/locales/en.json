@@ -651,5 +651,9 @@
         }
       ]
     }
+  },
+  "ownVisits": {
+    "ignored": "Done: visits from this browser are no longer counted.",
+    "counted": "Visits from this browser are counted."
   }
 }

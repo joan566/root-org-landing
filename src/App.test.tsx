@@ -95,6 +95,29 @@ describe('App', () => {
     expect(sent()).toEqual(['VISIT', 'REGISTER', 'WHATSAPP'])
   })
 
+  it("stops counting the owner's browser with their link, and counts it again", async () => {
+    const counted = () =>
+      vi.mocked(fetch).mock.calls.filter(([url]) => String(url).includes('site-events')).length
+
+    window.history.pushState({}, '', '/?de=qr&mis-visitas=no')
+    const first = render(<App />)
+    expect(screen.getByText(/ya no se cuentan/)).toBeInTheDocument()
+    expect(window.location.search).toBe('?de=qr')
+    first.unmount()
+
+    const next = render(<App />)
+    await userEvent.click(screen.getByRole('link', { name: /WhatsApp/ }))
+    expect(screen.queryByText(/ya no se cuentan/)).not.toBeInTheDocument()
+    expect(counted()).toBe(0)
+    next.unmount()
+
+    window.history.pushState({}, '', '/?mis-visitas=si')
+    render(<App />)
+    expect(screen.getByText(/navegador se cuentan/)).toBeInTheDocument()
+    expect(counted()).toBe(1)
+    window.history.pushState({}, '', '/')
+  })
+
   it('switches to English and syncs <html lang> and the title', async () => {
     render(<App />)
     await userEvent.click(screen.getAllByRole('button', { name: 'en' })[0])

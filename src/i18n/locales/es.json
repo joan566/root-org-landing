@@ -653,5 +653,9 @@
         }
       ]
     }
+  },
+  "ownVisits": {
+    "ignored": "Listo: las visitas desde este navegador ya no se cuentan.",
+    "counted": "Las visitas desde este navegador se cuentan."
   }
 }

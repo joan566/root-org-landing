@@ -1,6 +1,12 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { links, whatsappUrl } from '@/config/env'
-import { isNewVisit, sendSiteEvent, type SiteEvent } from '@/lib/siteEvents'
+import {
+  applyOwnVisitsLink,
+  cleanOwnVisitsLink,
+  isNewVisit,
+  sendSiteEvent,
+  type SiteEvent,
+} from '@/lib/siteEvents'
 
 const whatsappBase = whatsappUrl('').split('?')[0]
 
@@ -11,11 +17,16 @@ function clickEvent(target: EventTarget | null): SiteEvent | null {
   return href?.startsWith(whatsappBase) ? 'WHATSAPP' : null
 }
 
-/** Counts the visit, whether it reached the plans, and the clicks on register and WhatsApp: once each per load. */
+/**
+ * Counts the visit, whether it reached the plans, and the clicks on register and WhatsApp: once each
+ * per load. Returns what to tell the owner after opening the link that ignores their own visits.
+ */
 export function useSiteEvents() {
   const sent = useRef(new Set<SiteEvent>())
+  const [ownVisits] = useState(applyOwnVisitsLink)
 
   useEffect(() => {
+    cleanOwnVisitsLink()
     const once = (event: SiteEvent) => {
       if (sent.current.has(event)) return
       sent.current.add(event)
@@ -45,4 +56,6 @@ export function useSiteEvents() {
       plans?.disconnect()
     }
   }, [])
+
+  return ownVisits
 }

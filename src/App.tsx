@@ -34,7 +34,7 @@ export default function App() {
 function Home() {
   const { t } = useTranslation()
   const { shown, ...reviews } = useReviews()
-  useSiteEvents()
+  const ownVisits = useSiteEvents()
   return (
     // reducedMotion="user": framer skips transform animations when the OS asks for less motion.
     <MotionConfig reducedMotion="user">
@@ -60,6 +60,14 @@ function Home() {
       </main>
       <Footer />
       <WhatsAppButton />
+      {ownVisits && (
+        <p
+          role="status"
+          className="fixed inset-x-4 bottom-24 z-40 mx-auto max-w-sm rounded-xl border border-outline-variant bg-surface p-4 text-center text-sm font-semibold text-fg shadow-lift"
+        >
+          {t(`ownVisits.${ownVisits}`)}
+        </p>
+      )}
     </MotionConfig>
   )
 }
