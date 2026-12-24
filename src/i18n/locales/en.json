@@ -239,8 +239,11 @@
         "desc": "For operations with many branches, warehouses or users.",
         "cta": "Talk to us",
         "features": [
-          "Everything in Professional",
           "Unlimited users, branches and warehouses",
+          "Full inventory, with Excel import and reports in Excel and PDF",
+          "Sales and POS: customers, orders, payments and returns, scanning with your phone",
+          "Quotes",
+          "Custom roles and permissions",
           "Web store API with up to 3 stores"
         ]
       }

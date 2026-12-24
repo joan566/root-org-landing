@@ -239,8 +239,11 @@
         "desc": "Para operaciones con muchas sucursales, bodegas o usuarios.",
         "cta": "Hablar con nosotros",
         "features": [
-          "Todo lo de Profesional",
           "Usuarios, sucursales y bodegas ilimitados",
+          "Inventario completo, con carga desde Excel y reportes en Excel y PDF",
+          "Ventas y POS: clientes, pedidos, cobros y devoluciones, escaneando con el celular",
+          "Cotizaciones",
+          "Roles y permisos personalizados",
           "API de tienda web con hasta 3 tiendas"
         ]
       }

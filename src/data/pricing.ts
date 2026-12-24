@@ -15,13 +15,14 @@ export type Plan = {
 export const CURRENCY = 'COP'
 export const TRIAL_DAYS = 14
 
+/** In the order the cards are shown: from the highest price to the lowest. */
 export const plans: Plan[] = [
-  { key: 'basic', monthly: 49000, limits: { users: 3, branches: 1, warehouses: 1 } },
+  { key: 'enterprise', monthly: 199000, limits: { users: null, branches: null, warehouses: null } },
   {
     key: 'professional',
     monthly: 99000,
     limits: { users: 10, branches: 3, warehouses: 3 },
     highlighted: true,
   },
-  { key: 'enterprise', monthly: 199000, limits: { users: null, branches: null, warehouses: null } },
+  { key: 'basic', monthly: 49000, limits: { users: 3, branches: 1, warehouses: 1 } },
 ]
