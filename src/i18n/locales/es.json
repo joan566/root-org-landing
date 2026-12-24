@@ -529,7 +529,7 @@
     "privacy": {
       "metaTitle": "Política de tratamiento de datos personales — RootOrg Inventory",
       "title": "Política de tratamiento de datos personales",
-      "updated": "17 de diciembre de 2026",
+      "updated": "24 de diciembre de 2026",
       "intro": [
         "Esta política explica cómo RootOrg Inventory recolecta, usa, guarda y protege los datos personales, y cómo puedes ejercer tus derechos sobre ellos. Se expide en cumplimiento de la Ley 1581 de 2012 y del Decreto 1377 de 2013 (compilado en el Decreto 1074 de 2015)."
       ],
@@ -551,6 +551,7 @@
             "De los usuarios: nombre, correo, teléfono (opcional), contraseña (guardada cifrada, nunca en texto plano) y la organización y los permisos que tiene.",
             "Del negocio del cliente: nombre o razón social, NIT o documento, dirección, teléfono, correo y logo.",
             "De uso y seguridad: fecha y hora de los ingresos y de las operaciones, dirección IP y tipo de navegador o dispositivo, para seguridad y auditoría.",
+            "De los errores de la aplicación: qué falló y cuándo, las pantallas y acciones previas, el tipo de dispositivo, la versión de la aplicación y los números internos que identifican al usuario y su sede.",
             "De las personas que el cliente registra (sus clientes, compradores de la tienda web y proveedores): nombre, tipo y número de documento, correo, teléfono, dirección y ciudad. Estos datos los carga el cliente, que es su responsable; RootOrg los trata como encargado (ver sección 7).",
             "De quienes escriben una opinión en la página: nombre, calificación y comentario.",
             "De quienes nos contactan: los datos que incluyan en su mensaje."
@@ -562,6 +563,7 @@
           "items": [
             "Crear y administrar cuentas, verificar el correo y recuperar contraseñas.",
             "Prestar las funciones del servicio: inventario, ventas, cotizaciones, reportes, tienda web y notificaciones.",
+            "Detectar y corregir las fallas del servicio.",
             "Enviar correos necesarios para el servicio, como códigos de verificación, avisos de la cuenta, cotizaciones y avisos de pagos o vencimientos.",
             "Gestionar los planes, los cobros y la relación comercial con el cliente.",
             "Proteger el servicio: detectar accesos indebidos, prevenir fraudes y llevar registros de auditoría.",
@@ -612,10 +614,12 @@
             "Para prestar el servicio usamos proveedores que guardan o procesan datos por cuenta nuestra (encargados). Algunos están fuera de Colombia, principalmente en Estados Unidos:"
           ],
           "items": [
-            "Render: servidores y base de datos.",
-            "Netlify: publicación de la página, la aplicación web y las tiendas web.",
-            "Cloudflare: almacenamiento de las imágenes de los productos.",
-            "Resend: envío de correos."
+            "Render: servidores, base de datos y publicación de la página y de la aplicación web.",
+            "Supabase: almacenamiento de las imágenes de los productos, de copias de seguridad de la base de datos y de soportes contables.",
+            "Netlify: publicación de las tiendas web.",
+            "Resend: envío de correos.",
+            "Sentry: registro de los errores de la aplicación, para detectarlos y corregirlos.",
+            "Cloudflare: verificación contra pedidos automáticos, solo en las tiendas web que la activen."
           ],
           "after": "Estos proveedores solo acceden a los datos para prestarnos su servicio y tienen sus propias medidas de seguridad. Al aceptar esta política, autorizas la transmisión de tus datos a ellos para las finalidades descritas."
         },
@@ -651,7 +655,7 @@
         {
           "title": "13. Vigencia",
           "body": [
-            "Esta política rige desde el 17 de diciembre de 2026. Los datos se tratarán mientras sean necesarios para las finalidades aquí descritas."
+            "Esta política rige desde el 24 de diciembre de 2026 y reemplaza la del 17 de diciembre de 2026. Los datos se tratarán mientras sean necesarios para las finalidades aquí descritas."
           ]
         }
       ]

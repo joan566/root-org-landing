@@ -527,7 +527,7 @@
     "privacy": {
       "metaTitle": "Personal data processing policy — RootOrg Inventory",
       "title": "Personal data processing policy",
-      "updated": "December 17, 2026",
+      "updated": "December 24, 2026",
       "intro": [
         "This policy explains how RootOrg Inventory collects, uses, stores and protects personal data, and how you can exercise your rights over it. It is issued in compliance with Colombian Law 1581 of 2012 and Decree 1377 of 2013 (compiled in Decree 1074 of 2015)."
       ],
@@ -549,6 +549,7 @@
             "About users: name, email, phone (optional), password (stored hashed, never in plain text) and the organization and permissions they have.",
             "About the customer's business: name or company name, tax ID or document, address, phone, email and logo.",
             "Usage and security: date and time of sign-ins and operations, IP address and browser or device type, for security and auditing.",
+            "About application errors: what failed and when, the screens and actions that led to it, the device type, the application version and the internal numbers that identify the user and their branch.",
             "About the people the customer records (its customers, web store buyers and suppliers): name, document type and number, email, phone, address and city. The customer uploads this data and is its controller; RootOrg processes it as processor (see section 7).",
             "About people who write a review on the website: name, rating and comment.",
             "About people who contact us: the data they include in their message."
@@ -560,6 +561,7 @@
           "items": [
             "Create and manage accounts, verify email addresses and recover passwords.",
             "Provide the service's features: inventory, sales, quotes, reports, web store and notifications.",
+            "Detect and fix failures in the service.",
             "Send emails needed for the service, such as verification codes, account notices, quotes and payment or expiry notices.",
             "Manage plans, charges and the business relationship with the customer.",
             "Protect the service: detect unauthorized access, prevent fraud and keep audit logs.",
@@ -610,10 +612,12 @@
             "To provide the service we use providers that store or process data on our behalf (processors). Some are outside Colombia, mainly in the United States:"
           ],
           "items": [
-            "Render: servers and database.",
-            "Netlify: hosting of the website, the web app and the web stores.",
-            "Cloudflare: storage of product images.",
-            "Resend: email delivery."
+            "Render: servers, database and hosting of the website and the web app.",
+            "Supabase: storage of product images, database backups and accounting records.",
+            "Netlify: hosting of the web stores.",
+            "Resend: email delivery.",
+            "Sentry: logging of application errors, to detect and fix them.",
+            "Cloudflare: check against automated orders, only in the web stores that turn it on."
           ],
           "after": "These providers access the data only to provide their service to us and have their own security measures. By accepting this policy, you authorize the transmission of your data to them for the purposes described."
         },
@@ -649,7 +653,7 @@
         {
           "title": "13. Effective date",
           "body": [
-            "This policy is effective from December 17, 2026. Data will be processed for as long as needed for the purposes described here."
+            "This policy is effective from December 24, 2026 and replaces the one of December 17, 2026. Data will be processed for as long as needed for the purposes described here."
           ]
         }
       ]
