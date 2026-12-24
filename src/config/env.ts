@@ -16,3 +16,9 @@ export const links = {
   register: appUrl('/auth/register'),
   contact: `mailto:${import.meta.env.VITE_CONTACT_EMAIL ?? 'contacto@rootorg.app'}`,
 }
+
+const whatsappNumber = import.meta.env.VITE_WHATSAPP_NUMBER ?? '573015174759'
+
+/** Opens a WhatsApp chat with the contact number and `text` already written. */
+export const whatsappUrl = (text: string) =>
+  `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`

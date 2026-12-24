@@ -15,6 +15,7 @@ import { Pricing } from '@/sections/Pricing'
 import { Problem } from '@/sections/Problem'
 import { Stats } from '@/sections/Stats'
 import { Reviews } from '@/sections/Reviews'
+import { WhatsAppButton } from '@/components/ui/WhatsAppButton'
 import { legalDocFor } from '@/config/routes'
 import { LegalPage } from '@/pages/LegalPage'
 
@@ -54,6 +55,7 @@ export default function App() {
         <FinalCta />
       </main>
       <Footer />
+      <WhatsAppButton />
     </MotionConfig>
   )
 }

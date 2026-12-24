@@ -70,6 +70,14 @@ describe('App', () => {
     expect(links.register).toMatch(/\/#\/auth\/register$/)
   })
 
+  it('opens a WhatsApp chat with a message in the current language', () => {
+    render(<App />)
+    const href = screen.getByRole('link', { name: /WhatsApp/ }).getAttribute('href')!
+    const url = new URL(href)
+    expect(url.origin + url.pathname).toMatch(/^https:\/\/wa\.me\/\d{11,}$/)
+    expect(url.searchParams.get('text')).toBe(i18n.t('whatsapp.message'))
+  })
+
   it('switches module tabs', async () => {
     render(<App />)
     const tab = screen.getByRole('tab', { name: /Ventas y POS/ })

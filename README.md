@@ -24,6 +24,7 @@ npm run format         # prettier
 | `VITE_APP_URL` | URL base de la app Flutter web | `http://localhost:5000` |
 | `VITE_APP_HASH_ROUTING` | `true` → enlaces `/#/auth/...` (estrategia por defecto de Flutter web) | `true` |
 | `VITE_CONTACT_EMAIL` | Contacto del plan Empresarial y planes a medida | `contacto@rootorg.app` |
+| `VITE_WHATSAPP_NUMBER` | Número del botón de WhatsApp (indicativo y número, solo dígitos) | `573015174759` |
 | `VITE_API_URL` | URL de root-org-backend (sección de opiniones) | `http://localhost:8080` |
 
 `npm run build` usa `.env.production`: la app en `https://app.rootorg-inventory.com` y el backend en `https://api.rootorg-inventory.com`. El backend debe tener el dominio de la landing en `LANDING_ORIGINS` (CORS).

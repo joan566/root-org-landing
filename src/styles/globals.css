@@ -107,6 +107,8 @@
   --color-light-blue: #dcebf0;
   --color-orange: #d97736;
   --color-graphite: #252d34;
+  /* WhatsApp green, darkened so white text on it reads (5:1). */
+  --color-whatsapp: #0f8043;
 
   --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
   --font-display: 'Plus Jakarta Sans Variable', 'Inter Variable', ui-sans-serif, sans-serif;

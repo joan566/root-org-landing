@@ -22,6 +22,11 @@
     "signIn": "Iniciar sesión",
     "getStarted": "Probar gratis"
   },
+  "whatsapp": {
+    "label": "Escríbenos por WhatsApp (se abre en otra pestaña)",
+    "short": "Escríbenos",
+    "message": "Hola, vi la página de RootOrg y quiero saber si le sirve a mi negocio."
+  },
   "hero": {
     "eyebrow": "Inventario · Ventas y POS · Multi‑sede",
     "titleA": "Controla tu inventario y tus ventas",

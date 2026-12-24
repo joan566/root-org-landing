@@ -63,7 +63,7 @@ export function Footer() {
         ))}
       </Container>
       <div className="border-t border-outline-variant">
-        <Container className="py-6 text-center text-xs text-fg-muted sm:text-left">
+        <Container className="pt-6 pb-24 text-center text-xs text-fg-muted sm:pb-6 sm:text-left">
           © {YEAR} RootOrg. {t('footer.rights')}
         </Container>
       </div>

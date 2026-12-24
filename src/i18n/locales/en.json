@@ -22,6 +22,11 @@
     "signIn": "Sign in",
     "getStarted": "Try it free"
   },
+  "whatsapp": {
+    "label": "Message us on WhatsApp (opens in a new tab)",
+    "short": "Message us",
+    "message": "Hi, I saw the RootOrg page and would like to know if it fits my business."
+  },
   "hero": {
     "eyebrow": "Inventory · Sales & POS · Multi‑branch",
     "titleA": "Control your inventory and sales",
