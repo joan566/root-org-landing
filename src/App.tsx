@@ -15,6 +15,7 @@ import { Problem } from '@/sections/Problem'
 import { Reviews } from '@/sections/Reviews'
 import { WhatsAppButton } from '@/components/ui/WhatsAppButton'
 import { useReviews } from '@/hooks/useReviews'
+import { useSiteEvents } from '@/hooks/useSiteEvents'
 import { legalDocFor } from '@/config/routes'
 import { LegalPage } from '@/pages/LegalPage'
 
@@ -33,6 +34,7 @@ export default function App() {
 function Home() {
   const { t } = useTranslation()
   const { shown, ...reviews } = useReviews()
+  useSiteEvents()
   return (
     // reducedMotion="user": framer skips transform animations when the OS asks for less motion.
     <MotionConfig reducedMotion="user">

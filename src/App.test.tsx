@@ -73,6 +73,28 @@ describe('App', () => {
     expect(calc.getByText(/no alcanza para cubrir el plan/)).toBeInTheDocument()
   })
 
+  it('counts the visit and each button once, and nothing on the legal pages', async () => {
+    const sent = () =>
+      vi
+        .mocked(fetch)
+        .mock.calls.map(([url]) => new URL(String(url)))
+        .filter((url) => url.pathname === '/api/v1/public/site-events')
+        .map((url) => url.searchParams.get('event'))
+
+    window.history.pushState({}, '', '/privacidad')
+    render(<App />).unmount()
+    window.history.pushState({}, '', '/')
+    expect(sent()).toEqual([])
+
+    render(<App />)
+    expect(sent()).toEqual(['VISIT'])
+    const [register, another] = screen.getAllByRole('link', { name: /gratis/ })
+    await userEvent.click(register)
+    await userEvent.click(another)
+    await userEvent.click(screen.getByRole('link', { name: /WhatsApp/ }))
+    expect(sent()).toEqual(['VISIT', 'REGISTER', 'WHATSAPP'])
+  })
+
   it('switches to English and syncs <html lang> and the title', async () => {
     render(<App />)
     await userEvent.click(screen.getAllByRole('button', { name: 'en' })[0])

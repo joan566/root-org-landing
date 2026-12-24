@@ -25,7 +25,7 @@ npm run format         # prettier
 | `VITE_APP_HASH_ROUTING` | `true` → enlaces `/#/auth/...` (estrategia por defecto de Flutter web) | `true` |
 | `VITE_CONTACT_EMAIL` | Contacto del plan Empresarial y planes a medida | `contacto@rootorg.app` |
 | `VITE_WHATSAPP_NUMBER` | Número del botón de WhatsApp (indicativo y número, solo dígitos) | `573015174759` |
-| `VITE_API_URL` | URL de root-org-backend (sección de opiniones) | `http://localhost:8080` |
+| `VITE_API_URL` | URL de root-org-backend (opiniones y contador de visitas) | `http://localhost:8080` |
 
 `npm run build` usa `.env.production`: la app en `https://app.rootorg-inventory.com` y el backend en `https://api.rootorg-inventory.com`. El backend debe tener el dominio de la landing en `LANDING_ORIGINS` (CORS).
 
@@ -48,5 +48,6 @@ src/
 - **Textos**: `src/i18n/locales/{es,en}.json` (mantén ambas claves sincronizadas).
 - **Planes**: `src/data/pricing.ts` (límites y, cuando existan, precios; `monthly: null` oculta el precio) + `pricing.plans.*` en los JSON (textos). Espejo de `root-org-backend/docs/03-platform/03-requisitos/planes.md`.
 - **Opiniones**: no se escriben aquí. La sección `Reviews` lee `GET /api/v1/public/reviews` del backend; solo opina quien inicia sesión con una cuenta activa en una organización activa (`core/ProductReview`). Se publican todas, sin selección. Mientras no haya ninguna, la sección no se ve (`useReviews`); el enlace `/#reviews` la abre igual, para pedirle a un cliente la suya. El backend debe tener el origen del landing en `LANDING_ORIGINS` (CORS).
+- **Contador de visitas**: propio, sin cookies ni herramientas de terceros. `useSiteEvents` avisa al backend (`POST /api/v1/public/site-events`, `core/SiteVisits`) la visita, la llegada a los planes y los clics en "Probar gratis" y WhatsApp. Para saber el origen, compartir `https://rootorg-inventory.com/?de=instagram` en Instagram y `?de=qr` en los códigos QR. Recargar no cuenta y las páginas legales tampoco.
 - **Colores**: `src/styles/globals.css`. Son espejo de
   `root-org-frontend/lib/core/design_system/colors/app_palette.dart`; si cambian allí, cámbialos aquí.
