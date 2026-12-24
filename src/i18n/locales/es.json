@@ -28,17 +28,19 @@
     "message": "Hola, vi la página de RootOrg y quiero saber si le sirve a mi negocio."
   },
   "hero": {
-    "eyebrow": "Inventario · Ventas y POS · Multi‑sede",
-    "titleA": "Controla tu inventario y tus ventas",
-    "titleB": "en todas tus sedes, en tiempo real",
-    "subtitle": "RootOrg reúne stock, operaciones, conteos, punto de venta y reportes en una sola plataforma, con roles y permisos para cada equipo. Escanea los códigos con la cámara del celular, sin comprar equipos.",
+    "eyebrow": "Inventario y ventas para tu negocio",
+    "titleA": "Que no sea el cliente quien te avise",
+    "titleB": "que se acabó",
+    "subtitle": "RootOrg descuenta cada venta de tu inventario y te avisa cuando un producto llega al mínimo que definiste. Vendes escaneando con la cámara del celular y sabes qué queda en cada sede y bodega.",
     "primary": "Probar 14 días gratis",
     "secondary": "Ver cómo funciona",
     "chips": [
-      "14 días gratis con todo incluido",
-      "La cámara del celular como escáner",
-      "Desde el navegador, sin instalar nada"
+      "Sin tarjeta",
+      "Carga tus productos desde Excel",
+      "Sin instalar nada ni comprar lectores"
     ],
+    "alertText": "Broca 8 mm quedó con 4 unidades disponibles en Sede Centro (mínimo 5).",
+    "clipLabel": "Una venta en RootOrg y el aviso de stock bajo",
     "floatLowStock": "Stock bajo",
     "floatLowStockDetail": "Tornillo hex 1/4\" · Bodega Norte",
     "floatSale": "Venta confirmada",

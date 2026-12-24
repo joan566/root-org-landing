@@ -28,17 +28,19 @@
     "message": "Hi, I saw the RootOrg page and would like to know if it fits my business."
   },
   "hero": {
-    "eyebrow": "Inventory · Sales & POS · Multi‑branch",
-    "titleA": "Control your inventory and sales",
-    "titleB": "across every location, in real time",
-    "subtitle": "RootOrg brings stock, operations, counts, point of sale and reports into one platform, with roles and permissions for every team. Scan barcodes with your phone's camera, no equipment to buy.",
+    "eyebrow": "Inventory and sales for your business",
+    "titleA": "Don't let a customer be the one to tell you",
+    "titleB": "you've run out",
+    "subtitle": "RootOrg takes every sale off your inventory and alerts you when a product reaches the minimum you set. Sell by scanning with your phone's camera and know what's left in every store and warehouse.",
     "primary": "Try it free for 14 days",
     "secondary": "See how it works",
     "chips": [
-      "14 days free, everything included",
-      "Your phone's camera as a scanner",
-      "In the browser, nothing to install"
+      "No card required",
+      "Load your products from Excel",
+      "Nothing to install, no scanners to buy"
     ],
+    "alertText": "Drill bit 8 mm is down to 4 available units at Downtown store (minimum 5).",
+    "clipLabel": "A sale in RootOrg and the low stock alert",
     "floatLowStock": "Low stock",
     "floatLowStockDetail": "Hex bolt 1/4\" · North Warehouse",
     "floatSale": "Sale confirmed",

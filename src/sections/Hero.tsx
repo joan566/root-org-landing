@@ -1,14 +1,56 @@
 import { motion, useMotionValue, useReducedMotion, useSpring, useTransform } from 'framer-motion'
-import { ArrowRight, Check, CheckCircle2, PackageX, PlayCircle } from 'lucide-react'
+import { ArrowDown, ArrowRight, Check, CheckCircle2, PackageX } from 'lucide-react'
 import type { MouseEvent } from 'react'
 import { useTranslation } from 'react-i18next'
-import { DashboardMockup } from '@/components/mockups/DashboardMockup'
+import { BrowserFrame } from '@/components/mockups/DeviceFrame'
+import { PosMockup } from '@/components/mockups/PosMockup'
 import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
 import { Container } from '@/components/ui/Container'
 import { links } from '@/config/env'
+import { heroClip } from '@/data/clips'
 import { tList } from '@/lib/i18n'
-import { fadeUp, stagger } from '@/lib/motion'
+import { ease, fadeUp, stagger } from '@/lib/motion'
+
+/** The hero's story: a sale is charged and the low stock alert arrives. Stands in until there is a clip. */
+function SaleAndAlert() {
+  const { t } = useTranslation()
+  return (
+    <>
+      <PosMockup />
+      <motion.div
+        initial={{ opacity: 0, x: 20 }}
+        animate={{ opacity: 1, x: 0 }}
+        transition={{ delay: 1.1 }}
+        className="absolute -top-6 -right-3 hidden w-56 items-center gap-3 rounded-lg border border-outline-variant bg-surface p-3 shadow-lift sm:flex lg:-right-6"
+      >
+        <span className="grid size-9 shrink-0 place-items-center rounded-md bg-success/15 text-success">
+          <CheckCircle2 size={18} />
+        </span>
+        <span className="min-w-0">
+          <span className="block text-xs font-bold text-fg">{t('hero.floatSale')}</span>
+          <span className="block truncate text-[11px] text-fg-muted">
+            {t('hero.floatSaleDetail')}
+          </span>
+        </span>
+      </motion.div>
+      <motion.div
+        initial={{ opacity: 0, y: 24 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 1.8, duration: 0.6, ease }}
+        className="relative z-10 mx-3 -mt-2 flex items-start gap-3 rounded-lg border-2 border-accent bg-surface p-4 shadow-lift sm:mr-auto sm:-ml-4 sm:w-96 lg:-ml-8"
+      >
+        <span className="grid size-10 shrink-0 place-items-center rounded-md bg-accent-container text-on-accent-container">
+          <PackageX size={20} />
+        </span>
+        <span>
+          <span className="block text-sm font-bold text-fg">{t('hero.floatLowStock')}</span>
+          <span className="block text-sm text-fg-muted">{t('hero.alertText')}</span>
+        </span>
+      </motion.div>
+    </>
+  )
+}
 
 export function Hero() {
   const { t } = useTranslation()
@@ -30,14 +72,6 @@ export function Hero() {
     mx.set(0)
     my.set(0)
   }
-
-  const float = (delay: number) =>
-    reduce
-      ? {}
-      : {
-          animate: { y: [0, -10, 0] },
-          transition: { duration: 5, repeat: Infinity, ease: 'easeInOut' as const, delay },
-        }
 
   return (
     <section id="top" className="relative overflow-hidden pt-28 pb-20 sm:pt-36 sm:pb-28">
@@ -70,8 +104,8 @@ export function Hero() {
               {t('hero.primary')}
             </Button>
             <Button href="#how" variant="secondary" size="lg">
-              <PlayCircle size={18} className="text-primary" />
               {t('hero.secondary')}
+              <ArrowDown size={18} className="text-primary" />
             </Button>
           </motion.div>
           <motion.ul variants={fadeUp} className="mt-8 flex flex-wrap gap-x-5 gap-y-2">
@@ -93,51 +127,24 @@ export function Hero() {
           className="relative [perspective:1200px]"
         >
           <motion.div style={{ rotateX, rotateY }} className="relative">
-            <DashboardMockup />
-
-            <motion.div
-              {...float(0)}
-              className="absolute -bottom-6 -left-3 hidden w-60 rounded-lg border border-outline-variant bg-surface p-3 shadow-lift sm:block lg:-left-10"
-            >
-              <motion.div
-                initial={{ opacity: 0, x: -20 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: 1.5 }}
-                className="flex items-center gap-3"
-              >
-                <span className="grid size-9 shrink-0 place-items-center rounded-md bg-accent-container text-on-accent-container">
-                  <PackageX size={18} />
-                </span>
-                <span className="min-w-0">
-                  <span className="block text-xs font-bold text-fg">{t('hero.floatLowStock')}</span>
-                  <span className="block truncate text-[11px] text-fg-muted">
-                    {t('hero.floatLowStockDetail')}
-                  </span>
-                </span>
-              </motion.div>
-            </motion.div>
-
-            <motion.div
-              {...float(1.5)}
-              className="absolute -top-6 -right-3 hidden w-56 rounded-lg border border-outline-variant bg-surface p-3 shadow-lift sm:block lg:-right-8"
-            >
-              <motion.div
-                initial={{ opacity: 0, x: 20 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: 1.8 }}
-                className="flex items-center gap-3"
-              >
-                <span className="grid size-9 shrink-0 place-items-center rounded-md bg-success/15 text-success">
-                  <CheckCircle2 size={18} />
-                </span>
-                <span className="min-w-0">
-                  <span className="block text-xs font-bold text-fg">{t('hero.floatSale')}</span>
-                  <span className="block truncate text-[11px] text-fg-muted">
-                    {t('hero.floatSaleDetail')}
-                  </span>
-                </span>
-              </motion.div>
-            </motion.div>
+            {heroClip ? (
+              <BrowserFrame>
+                <video
+                  className="block aspect-video w-full object-cover"
+                  src={heroClip.src}
+                  poster={heroClip.poster}
+                  aria-label={t('hero.clipLabel')}
+                  autoPlay={!reduce}
+                  controls={!!reduce}
+                  muted
+                  loop
+                  playsInline
+                  preload="metadata"
+                />
+              </BrowserFrame>
+            ) : (
+              <SaleAndAlert />
+            )}
           </motion.div>
         </motion.div>
       </Container>

@@ -24,7 +24,9 @@ describe('App', () => {
 
   it('renders the Spanish copy and every anchored section', () => {
     render(<App />)
-    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Controla tu inventario')
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(
+      'Que no sea el cliente quien te avise que se acabó',
+    )
     for (const id of ['features', 'modules', 'how', 'pricing', 'reviews', 'faq']) {
       expect(document.getElementById(id)).toBeInTheDocument()
     }
@@ -43,7 +45,7 @@ describe('App', () => {
   it('switches to English and syncs <html lang> and the title', async () => {
     render(<App />)
     await userEvent.click(screen.getAllByRole('button', { name: 'en' })[0])
-    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Control your inventory')
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Don\'t let a customer')
     expect(document.documentElement.lang).toBe('en')
     expect(document.title).toContain('Inventory and sales')
   })
