@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "RootOrg — Inventario y ventas para todas tus sedes",
-    "description": "RootOrg centraliza el inventario y las ventas de tu negocio en todas tus sedes y bodegas: stock en tiempo real, POS que escanea con la cámara del celular, importación desde Excel y reportes. Desde el navegador, sin instalar nada."
+    "title": "RootOrg — Inventario y ventas para tu negocio",
+    "description": "Cada venta se descuenta de tu inventario y RootOrg te avisa cuando un producto se está acabando. Vende escaneando con la cámara del celular. Prueba 14 días gratis, sin tarjeta."
   },
   "a11y": {
     "skip": "Saltar al contenido",
@@ -13,8 +13,7 @@
     "home": "RootOrg, inicio"
   },
   "nav": {
-    "features": "Funciones",
-    "modules": "Módulos",
+    "features": "Qué hace",
     "how": "Cómo funciona",
     "pricing": "Planes",
     "reviews": "Opiniones",
@@ -67,7 +66,8 @@
     "posCustomer": "Cliente: Mostrador",
     "products": ["Taladro 650W", "Broca 8 mm", "Cinta métrica 5 m", "Guantes nitrilo"],
     "org": "Organización",
-    "roles": "Roles"
+    "roles": "Roles",
+    "alerts": "Avisos"
   },
   "logos": {
     "title": "Pensado para negocios que operan en más de un lugar",
@@ -81,121 +81,60 @@
     ]
   },
   "problem": {
-    "eyebrow": "El problema",
-    "title": "Las hojas de cálculo no escalan con tu operación",
-    "subtitle": "Cuando el negocio crece a varias sedes, los números dejan de cuadrar. RootOrg convierte cada movimiento en un registro trazable.",
-    "before": "Antes",
+    "eyebrow": "El día a día",
+    "title": "¿Te suena conocido?",
+    "subtitle": "Son cosas de todos los días que cuestan ventas y tiempo. Así cambian con RootOrg.",
+    "before": "Hoy",
     "after": "Con RootOrg",
     "items": [
       {
-        "pain": "Inventario en hojas de cálculo que nadie actualiza a tiempo.",
-        "fix": "Stock en tiempo real por producto y ubicación, actualizado con cada operación confirmada."
+        "pain": "Vendiste un producto y, al ir a buscarlo, ya no había.",
+        "fix": "Cada venta descuenta el inventario y te avisamos cuando queda poco."
       },
       {
-        "pain": "Existencias descuadradas entre bodegas y sedes.",
-        "fix": "Traslados, ajustes y conteos físicos que dejan rastro y corrigen diferencias."
+        "pain": "Falta mercancía y nadie sabe qué pasó con ella.",
+        "fix": "Cada entrada, salida y traslado queda registrado: qué fue, cuándo y en qué bodega."
       },
       {
-        "pain": "Tener que comprar lectores y equipos antes de poder vender con códigos.",
-        "fix": "El POS lee los códigos con la cámara del celular, o con un celular vinculado al computador del mostrador."
+        "pain": "Para saber qué hay en la otra sede, toca llamar.",
+        "fix": "Miras en el celular cuánto hay en cada sede y bodega, sin preguntarle a nadie."
       }
     ]
   },
   "features": {
-    "eyebrow": "Funciones",
-    "title": "Todo lo que tu inventario necesita, en un solo lugar",
-    "subtitle": "Módulos que trabajan juntos para que siempre sepas qué tienes, dónde está, quién lo movió y cuánto vendiste.",
-    "items": {
-      "stock": {
-        "title": "Stock en tiempo real",
-        "desc": "Existencias disponibles, reservadas y totales por producto, sede y bodega, con un stock mínimo por producto que avisa cuando algo se está acabando."
-      },
-      "operations": {
-        "title": "Operaciones trazables",
-        "desc": "Compras, ventas, devoluciones, traslados, ajustes y carga inicial con flujo borrador → confirmado → revertido."
-      },
-      "reservations": {
-        "title": "Reservas",
-        "desc": "Aparta unidades para un cliente o pedido sin perder de vista el stock disponible."
-      },
-      "counts": {
-        "title": "Conteos físicos",
-        "desc": "Planifica y registra conteos por ubicación; las diferencias generan ajustes automáticos."
-      },
-      "importing": {
-        "title": "Carga desde Excel",
-        "desc": "Sube categorías, productos, precios y stock en un solo libro. Si algo falla, no se carga nada y te decimos qué fila corregir."
-      },
-      "scanning": {
-        "title": "Escanea con tu celular",
-        "desc": "Con la cámara del celular, o con un celular vinculado al computador: el código llega a la venta o abre la ficha del producto."
-      },
-      "reports": {
-        "title": "Dashboard y reportes",
-        "desc": "Tendencias de stock, actividad diaria y resúmenes de ventas e inventario que puedes descargar en Excel o PDF."
-      },
-      "quotes": {
-        "title": "Cotizaciones en PDF",
-        "desc": "Crea la cotización, envíala por correo o compártela desde el celular, y cuando el cliente acepte conviértela en venta sin volver a digitar nada."
-      },
-      "alerts": {
-        "title": "Avisos que importan",
-        "desc": "Stock bajo, traslados recibidos, créditos y cotizaciones por vencer. Cada persona elige qué avisos recibir."
-      }
-    },
-    "opTypes": [
-      "Compra",
-      "Venta",
-      "Devolución de cliente",
-      "Devolución a proveedor",
-      "Traslado",
-      "Ajuste",
-      "Carga inicial"
-    ]
-  },
-  "modules": {
-    "eyebrow": "Módulos",
-    "title": "Una plataforma, toda tu operación",
-    "subtitle": "Empieza con inventario y activa los módulos que tu organización necesite.",
+    "eyebrow": "Qué hace",
+    "title": "De la bodega al mostrador, en un solo lugar",
+    "subtitle": "Con la misma cuenta en el computador, el celular y la tablet, desde el navegador.",
     "tabs": {
       "inventory": {
         "label": "Inventario",
-        "title": "Sabe exactamente qué tienes y dónde",
+        "title": "Sabes qué tienes y dónde está",
         "points": [
-          "Stock por producto, sede y bodega",
-          "Operaciones con movimientos de entrada y salida",
-          "Reservas y conteos físicos con ajustes automáticos",
-          "Carga inicial del catálogo, precios y stock desde Excel"
+          "Cuánto hay de cada producto, por sede y bodega",
+          "Tus productos, precios y cantidades entran desde un Excel",
+          "Traslados entre bodegas, compras y devoluciones con su historial",
+          "Conteos físicos que corrigen las diferencias",
+          "Unidades apartadas para un cliente, sin venderlas dos veces"
         ]
       },
       "sales": {
-        "label": "Ventas y POS",
-        "title": "Vende desde cualquier sede, sin comprar equipos",
+        "label": "Ventas",
+        "title": "Vendes rápido, sin comprar equipos",
         "points": [
-          "POS que escanea con la cámara del celular o con un celular vinculado al computador",
-          "Vende de varias bodegas: el sistema reparte la salida automáticamente",
-          "Cotizaciones, clientes, precios por producto y ventas a crédito",
-          "Registro de cobros, ventas a crédito y devoluciones"
-        ]
-      },
-      "organization": {
-        "label": "Organización",
-        "title": "Tu estructura, tal como es",
-        "points": [
-          "Unidades organizativas jerárquicas: empresa, sedes, áreas",
-          "Ubicaciones físicas por unidad (bodegas, estantes, vitrinas)",
-          "Roles personalizados con permisos granulares",
-          "Invitaciones a miembros y varias organizaciones por usuario"
+          "Escaneas con la cámara del celular, o con el celular vinculado al computador",
+          "Si un producto está en varias bodegas, la salida se reparte sola",
+          "Cotizaciones en PDF que envías por correo o compartes, y conviertes en venta",
+          "Ventas a crédito, cobros y devoluciones por cliente"
         ]
       },
       "notifications": {
-        "label": "Alertas y solicitudes",
-        "title": "Que nada se te pase",
+        "label": "Avisos y reportes",
+        "title": "Te enteras a tiempo",
         "points": [
-          "Stock bajo, traslados recibidos y pagos de ventas a crédito",
+          "Aviso cuando un producto llega al mínimo que definiste",
           "Recordatorios de créditos y cotizaciones por vencer",
           "Cada persona elige qué avisos recibir",
-          "Si alguien ya atendió una solicitud, deja de estar pendiente para los demás"
+          "Reportes de ventas e inventario para descargar en Excel o PDF"
         ]
       }
     }
@@ -219,22 +158,13 @@
     ]
   },
   "multiorg": {
-    "eyebrow": "Multi‑sede",
-    "title": "Diseñado para organizaciones con estructura",
-    "subtitle": "Modela tu empresa como un árbol de unidades. Cada persona ve y opera solo lo que su rol le permite, en las sedes que le corresponden.",
+    "eyebrow": "Tu equipo",
+    "title": "Cada persona ve solo lo que le toca",
+    "subtitle": "Tu vendedor vende, tu bodeguero mueve mercancía y tú ves todo. Organizas tus sedes y bodegas como son en la realidad.",
     "points": [
-      {
-        "title": "Jerarquía flexible",
-        "desc": "Empresa → sedes → áreas, con ubicaciones físicas en cada una."
-      },
-      {
-        "title": "Permisos granulares",
-        "desc": "Roles personalizados por organización, con permisos por acción."
-      },
-      {
-        "title": "Varias organizaciones",
-        "desc": "Un mismo usuario puede pertenecer a varias y cambiar entre ellas."
-      }
+      "Permisos distintos para cada cargo",
+      "Cada quien trabaja en las sedes que le asignas",
+      "Si tienes varios negocios, los manejas con la misma cuenta"
     ],
     "tree": {
       "root": "Ferretería Andina",
@@ -247,37 +177,6 @@
       "roleSeller": "Vendedor",
       "roleWarehouse": "Bodeguero"
     }
-  },
-  "platforms": {
-    "eyebrow": "En el navegador",
-    "title": "Donde esté tu equipo",
-    "subtitle": "RootOrg funciona en el navegador: la misma cuenta en el computador del mostrador, en el celular de tu vendedor y en la tablet. No hay que instalar nada.",
-    "items": ["Computador", "Celular", "Tablet"],
-    "cta": "Abrir la app web"
-  },
-  "stats": {
-    "items": [
-      {
-        "value": 100,
-        "suffix": " %",
-        "label": "en el navegador: no hay que instalar nada"
-      },
-      {
-        "value": 7,
-        "suffix": "",
-        "label": "tipos de operación de inventario"
-      },
-      {
-        "value": 2,
-        "suffix": "",
-        "label": "formas de escanear: cámara del celular o celular vinculado"
-      },
-      {
-        "value": 14,
-        "suffix": "",
-        "label": "días de prueba con todo incluido"
-      }
-    ]
   },
   "pricing": {
     "eyebrow": "Planes",
@@ -340,40 +239,44 @@
     }
   },
   "faq": {
-    "eyebrow": "FAQ",
+    "eyebrow": "Antes de empezar",
     "title": "Preguntas frecuentes",
     "items": [
       {
-        "q": "¿Necesito instalar algo?",
-        "a": "No. RootOrg funciona en el navegador del computador, del celular o de la tablet, con la misma cuenta."
-      },
-      {
         "q": "¿Cómo funciona la prueba gratis?",
-        "a": "Toda organización nueva tiene 14 días con todas las funciones, sin tarjeta. Si al terminar no eliges un plan, tu información queda intacta en solo lectura: no se borra nada."
+        "a": "Tienes 14 días con todas las funciones, sin dar una tarjeta. Si al terminar no eliges un plan, tu información queda intacta en solo lectura: no se borra nada."
       },
       {
-        "q": "¿Necesito un lector de códigos de barras?",
-        "a": "No. Escaneas con la cámara del celular, o vinculas tu celular al computador del mostrador para que lo que escanees aparezca en la venta."
+        "q": "¿Quién me ayuda a empezar?",
+        "a": "Escríbenos por WhatsApp con el botón de esta página y te guiamos para cargar tus productos y hacer la primera venta."
       },
       {
-        "q": "¿Puedo cargar mi catálogo desde Excel?",
-        "a": "Sí. Descargas la plantilla, la llenas con categorías, productos, precios y stock, y la subes. Se valida todo antes de guardar: si hay errores, no se carga nada y ves qué corregir."
+        "q": "¿Puedo cargar mis productos desde Excel?",
+        "a": "Sí. Descargas la plantilla, la llenas con productos, precios y cantidades, y la subes. Si algo tiene un error, no se carga nada y te decimos qué fila corregir."
       },
       {
-        "q": "¿Puedo manejar varias sedes y bodegas?",
-        "a": "Sí. Modelas tu organización como un árbol de sedes y áreas, cada una con sus bodegas. En el POS puedes vender de todas y el sistema reparte la salida entre bodegas."
+        "q": "¿Necesito instalar algo o comprar un lector?",
+        "a": "No. RootOrg funciona en el navegador, y los códigos se leen con la cámara del celular. También puedes vincular el celular al computador: lo que escaneas aparece en la venta."
       },
       {
-        "q": "¿Cómo controlo lo que ve cada persona?",
-        "a": "Con roles. Los planes Profesional y Empresarial permiten crear roles propios con permisos por acción."
+        "q": "¿Funciona sin internet?",
+        "a": "En el navegador necesitas conexión para vender y consultar. Los datos del celular son suficientes."
       },
       {
-        "q": "¿Qué pasa si me equivoco en una operación?",
-        "a": "Las operaciones empiezan como borrador y solo afectan el stock al confirmarse. Una operación confirmada se puede revertir dejando el registro completo."
+        "q": "¿Hace facturación electrónica?",
+        "a": "Todavía no. Genera comprobantes y cotizaciones, que no reemplazan la factura electrónica. Estamos trabajando para incluirla."
       },
       {
-        "q": "¿Las opiniones de esta página son reales?",
-        "a": "Sí. Solo puede opinar quien inicia sesión con una cuenta activa en una organización que usa RootOrg, y publicamos todas sin editarlas."
+        "q": "¿Cómo pago? ¿Hay permanencia?",
+        "a": "El plan se paga por adelantado, por transferencia. No hay permanencia: puedes dejar de usarlo cuando quieras. El período que ya pagaste no se reembolsa, salvo los casos que indican los términos."
+      },
+      {
+        "q": "¿Mi información es mía?",
+        "a": "Sí. Puedes exportarla cuando quieras. Si te vas, tienes 30 días para hacerlo y después la eliminamos."
+      },
+      {
+        "q": "¿Qué pasa si me equivoco al registrar algo?",
+        "a": "Lo reviertes: el inventario se corrige y queda el registro de lo que pasó. Las compras, traslados y ajustes empiezan como borrador y no mueven nada hasta que los confirmas."
       }
     ]
   },
@@ -389,8 +292,7 @@
     "resources": "Recursos",
     "legal": "Legal",
     "links": {
-      "features": "Funciones",
-      "modules": "Módulos",
+      "features": "Qué hace",
       "pricing": "Precios",
       "faq": "Preguntas frecuentes",
       "app": "Abrir la app",

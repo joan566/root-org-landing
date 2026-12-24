@@ -7,13 +7,10 @@ import { Footer } from '@/sections/Footer'
 import { Hero } from '@/sections/Hero'
 import { HowItWorks } from '@/sections/HowItWorks'
 import { LogosStrip } from '@/sections/LogosStrip'
-import { ModulesShowcase } from '@/sections/ModulesShowcase'
 import { MultiOrg } from '@/sections/MultiOrg'
 import { Navbar } from '@/sections/Navbar'
-import { Platforms } from '@/sections/Platforms'
 import { Pricing } from '@/sections/Pricing'
 import { Problem } from '@/sections/Problem'
-import { Stats } from '@/sections/Stats'
 import { Reviews } from '@/sections/Reviews'
 import { WhatsAppButton } from '@/components/ui/WhatsAppButton'
 import { useReviews } from '@/hooks/useReviews'
@@ -50,11 +47,8 @@ function Home() {
         <LogosStrip />
         <Problem />
         <Features />
-        <ModulesShowcase />
         <HowItWorks />
         <MultiOrg />
-        <Platforms />
-        <Stats />
         <Pricing />
         {shown && <Reviews {...reviews} />}
         <Faq />

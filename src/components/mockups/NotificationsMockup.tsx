@@ -21,7 +21,7 @@ export function NotificationsMockup() {
     },
     {
       icon: UserPlus,
-      title: t('modules.tabs.notifications.points.1'),
+      title: t('features.tabs.notifications.points.1'),
       detail: t('multiorg.tree.root'),
       tint: 'bg-primary-container text-on-primary-container',
       unread: false,
@@ -37,7 +37,7 @@ export function NotificationsMockup() {
               2
             </span>
           </span>
-          <span className="ml-1 font-display">{t('modules.tabs.notifications.label')}</span>
+          <span className="ml-1 font-display">{t('mockup.alerts')}</span>
         </div>
         <ul className="space-y-2">
           {items.map(({ icon: Icon, title, detail, tint, unread }) => (

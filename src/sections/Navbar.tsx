@@ -13,7 +13,7 @@ import { useScrollSpy } from '@/hooks/useScrollSpy'
 import { cn } from '@/lib/cn'
 import { ease } from '@/lib/motion'
 
-const NAV = ['features', 'modules', 'how', 'pricing', 'reviews', 'faq'] as const
+const NAV = ['features', 'how', 'pricing', 'reviews', 'faq'] as const
 
 /**
  * Fixed top bar. Transparent at the top of the page; once scrolled it turns solid with a soft shadow.

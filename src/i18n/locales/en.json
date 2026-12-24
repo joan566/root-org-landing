@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "RootOrg — Inventory and sales across every location",
-    "description": "RootOrg brings your inventory and sales together across every branch and warehouse: real-time stock, a POS that scans with your phone's camera, Excel import and reports. Right in the browser, nothing to install."
+    "title": "RootOrg — Inventory and sales for your business",
+    "description": "Every sale is taken off your inventory and RootOrg alerts you when a product is running out. Sell by scanning with your phone's camera. Free for 14 days, no card needed."
   },
   "a11y": {
     "skip": "Skip to content",
@@ -13,8 +13,7 @@
     "home": "RootOrg, home"
   },
   "nav": {
-    "features": "Features",
-    "modules": "Modules",
+    "features": "What it does",
     "how": "How it works",
     "pricing": "Plans",
     "reviews": "Reviews",
@@ -67,7 +66,8 @@
     "posCustomer": "Customer: Walk‑in",
     "products": ["Drill 650W", "Drill bit 8 mm", "Tape measure 5 m", "Nitrile gloves"],
     "org": "Organization",
-    "roles": "Roles"
+    "roles": "Roles",
+    "alerts": "Alerts"
   },
   "logos": {
     "title": "Built for businesses that operate in more than one place",
@@ -81,121 +81,60 @@
     ]
   },
   "problem": {
-    "eyebrow": "The problem",
-    "title": "Spreadsheets don't scale with your operation",
-    "subtitle": "Once the business grows to several locations, the numbers stop adding up. RootOrg turns every movement into a traceable record.",
-    "before": "Before",
+    "eyebrow": "Day to day",
+    "title": "Sound familiar?",
+    "subtitle": "Everyday things that cost you sales and time. Here is how they change with RootOrg.",
+    "before": "Today",
     "after": "With RootOrg",
     "items": [
       {
-        "pain": "Inventory in spreadsheets nobody updates on time.",
-        "fix": "Real‑time stock per product and location, updated with every confirmed operation."
+        "pain": "You sold a product and, when you went to get it, there was none left.",
+        "fix": "Every sale is taken off your inventory and we alert you when stock is low."
       },
       {
-        "pain": "Stock that doesn't match between warehouses and stores.",
-        "fix": "Transfers, adjustments and physical counts that leave a trail and fix differences."
+        "pain": "Stock is missing and nobody knows what happened to it.",
+        "fix": "Every entry, exit and transfer is recorded: what it was, when and in which warehouse."
       },
       {
-        "pain": "Having to buy scanners and equipment before you can sell with barcodes.",
-        "fix": "The POS reads barcodes with your phone's camera, or with a phone linked to the counter computer."
+        "pain": "To know what the other store has, you have to call.",
+        "fix": "Check on your phone how much there is in each store and warehouse, without asking anyone."
       }
     ]
   },
   "features": {
-    "eyebrow": "Features",
-    "title": "Everything your inventory needs, in one place",
-    "subtitle": "Modules that work together so you always know what you have, where it is, who moved it and how much you sold.",
-    "items": {
-      "stock": {
-        "title": "Real-time stock",
-        "desc": "Available, reserved and total stock per product, branch and warehouse, with a per-product minimum that warns you before something runs out."
-      },
-      "operations": {
-        "title": "Traceable operations",
-        "desc": "Purchases, sales, returns, transfers, adjustments and initial load with a draft → confirmed → reverted flow."
-      },
-      "reservations": {
-        "title": "Reservations",
-        "desc": "Set units aside for a customer or order without losing sight of available stock."
-      },
-      "counts": {
-        "title": "Physical counts",
-        "desc": "Plan and record counts per location; differences create adjustments automatically."
-      },
-      "importing": {
-        "title": "Load from Excel",
-        "desc": "Upload categories, products, prices and stock in a single workbook. If anything fails, nothing is loaded and you see which row to fix."
-      },
-      "scanning": {
-        "title": "Scan with your phone",
-        "desc": "With your phone's camera, or with a phone linked to the computer: the code goes into the sale or opens the product."
-      },
-      "reports": {
-        "title": "Dashboard and reports",
-        "desc": "Stock trends, daily activity and sales and inventory summaries you can download as Excel or PDF."
-      },
-      "quotes": {
-        "title": "Quotes as PDF",
-        "desc": "Create the quote, email it or share it from your phone, and when the customer accepts, turn it into a sale without typing anything again."
-      },
-      "alerts": {
-        "title": "Alerts that matter",
-        "desc": "Low stock, received transfers, credits and quotes about to expire. Everyone chooses which alerts they get."
-      }
-    },
-    "opTypes": [
-      "Purchase",
-      "Sale",
-      "Customer return",
-      "Supplier return",
-      "Transfer",
-      "Adjustment",
-      "Initial load"
-    ]
-  },
-  "modules": {
-    "eyebrow": "Modules",
-    "title": "One platform, your whole operation",
-    "subtitle": "Start with inventory and turn on the modules your organization needs.",
+    "eyebrow": "What it does",
+    "title": "From the warehouse to the counter, in one place",
+    "subtitle": "The same account on your computer, phone and tablet, right in the browser.",
     "tabs": {
       "inventory": {
         "label": "Inventory",
-        "title": "Know exactly what you have and where",
+        "title": "You know what you have and where it is",
         "points": [
-          "Stock per product, branch and warehouse",
-          "Operations with inbound and outbound movements",
-          "Reservations and physical counts with automatic adjustments",
-          "Initial load of catalog, prices and stock from Excel"
+          "How much there is of each product, by store and warehouse",
+          "Your products, prices and quantities come in from an Excel file",
+          "Transfers between warehouses, purchases and returns with their history",
+          "Physical counts that correct the differences",
+          "Units set aside for a customer, never sold twice"
         ]
       },
       "sales": {
-        "label": "Sales & POS",
-        "title": "Sell from any branch, no equipment to buy",
+        "label": "Sales",
+        "title": "Sell fast, with no equipment to buy",
         "points": [
-          "POS that scans with your phone's camera or a phone linked to the computer",
-          "Sell from several warehouses: stock is taken from them automatically",
-          "Quotes, customers, product prices and credit sales",
-          "Payment records, credit sales and returns"
-        ]
-      },
-      "organization": {
-        "label": "Organization",
-        "title": "Your structure, just as it is",
-        "points": [
-          "Hierarchical organization units: company, stores, departments",
-          "Physical locations per unit (warehouses, shelves, displays)",
-          "Custom roles with fine‑grained permissions",
-          "Member invitations and multiple organizations per user"
+          "Scan with your phone's camera, or with your phone linked to the computer",
+          "If a product is in several warehouses, stock is taken from them automatically",
+          "PDF quotes you email or share, then turn into a sale",
+          "Credit sales, payments and returns by customer"
         ]
       },
       "notifications": {
-        "label": "Alerts & requests",
-        "title": "Don't miss a thing",
+        "label": "Alerts and reports",
+        "title": "You find out in time",
         "points": [
-          "Low stock, received transfers and credit sale payments",
+          "An alert when a product reaches the minimum you set",
           "Reminders for credits and quotes about to expire",
           "Everyone chooses which alerts they get",
-          "Once someone handles a request, it stops being pending for the rest"
+          "Sales and inventory reports to download in Excel or PDF"
         ]
       }
     }
@@ -219,22 +158,13 @@
     ]
   },
   "multiorg": {
-    "eyebrow": "Multi‑location",
-    "title": "Built for organizations with structure",
-    "subtitle": "Model your company as a tree of units. Everyone sees and operates only what their role allows, in the locations they belong to.",
+    "eyebrow": "Your team",
+    "title": "Everyone sees only what they need",
+    "subtitle": "Your salesperson sells, your warehouse keeper moves stock and you see everything. Set up your stores and warehouses the way they really are.",
     "points": [
-      {
-        "title": "Flexible hierarchy",
-        "desc": "Company → stores → departments, with physical locations in each."
-      },
-      {
-        "title": "Fine‑grained permissions",
-        "desc": "Custom roles per organization, with per‑action permissions."
-      },
-      {
-        "title": "Multiple organizations",
-        "desc": "One user can belong to several and switch between them."
-      }
+      "Different permissions for each role",
+      "Everyone works in the stores you assign them",
+      "If you own several businesses, you run them with the same account"
     ],
     "tree": {
       "root": "Andes Hardware",
@@ -247,37 +177,6 @@
       "roleSeller": "Sales",
       "roleWarehouse": "Warehouse"
     }
-  },
-  "platforms": {
-    "eyebrow": "In the browser",
-    "title": "Wherever your team is",
-    "subtitle": "RootOrg runs in the browser: the same account on the counter computer, your salesperson's phone and the tablet. Nothing to install.",
-    "items": ["Computer", "Phone", "Tablet"],
-    "cta": "Open the web app"
-  },
-  "stats": {
-    "items": [
-      {
-        "value": 100,
-        "suffix": "%",
-        "label": "in the browser: nothing to install"
-      },
-      {
-        "value": 7,
-        "suffix": "",
-        "label": "inventory operation types"
-      },
-      {
-        "value": 2,
-        "suffix": "",
-        "label": "ways to scan: phone camera or linked phone"
-      },
-      {
-        "value": 14,
-        "suffix": "",
-        "label": "trial days with everything included"
-      }
-    ]
   },
   "pricing": {
     "eyebrow": "Plans",
@@ -340,40 +239,44 @@
     }
   },
   "faq": {
-    "eyebrow": "FAQ",
+    "eyebrow": "Before you start",
     "title": "Frequently asked questions",
     "items": [
       {
-        "q": "Do I need to install anything?",
-        "a": "No. RootOrg runs in the browser on your computer, phone or tablet, with the same account."
-      },
-      {
         "q": "How does the free trial work?",
-        "a": "Every new organization gets 14 days with all features, no card needed. If you don't pick a plan when it ends, your data stays intact in read-only mode: nothing is deleted."
+        "a": "You get 14 days with every feature, no card needed. If you don't pick a plan when it ends, your data stays intact in read-only mode: nothing is deleted."
       },
       {
-        "q": "Do I need a barcode scanner?",
-        "a": "No. You scan with your phone's camera, or link your phone to the counter computer so whatever you scan shows up in the sale."
+        "q": "Who helps me get started?",
+        "a": "Message us on WhatsApp with the button on this page and we will guide you through loading your products and making your first sale."
       },
       {
-        "q": "Can I load my catalog from Excel?",
-        "a": "Yes. Download the template, fill in categories, products, prices and stock, and upload it. Everything is validated before saving: if there are errors, nothing is loaded and you see what to fix."
+        "q": "Can I load my products from Excel?",
+        "a": "Yes. Download the template, fill in products, prices and quantities, and upload it. If something is wrong, nothing is loaded and we tell you which row to fix."
       },
       {
-        "q": "Can I manage several branches and warehouses?",
-        "a": "Yes. You model your organization as a tree of branches and areas, each with its own warehouses. At the POS you can sell from all of them and stock is taken from each automatically."
+        "q": "Do I need to install anything or buy a scanner?",
+        "a": "No. RootOrg runs in the browser, and codes are read with your phone's camera. You can also link your phone to the computer: whatever you scan shows up in the sale."
       },
       {
-        "q": "How do I control what each person sees?",
-        "a": "With roles. The Professional and Enterprise plans let you create your own roles with per-action permissions."
+        "q": "Does it work without internet?",
+        "a": "In the browser you need a connection to sell and look things up. Your phone's mobile data is enough."
       },
       {
-        "q": "What if I make a mistake in an operation?",
-        "a": "Operations start as drafts and only affect stock once confirmed. A confirmed operation can be reverted, keeping the full record."
+        "q": "Does it do electronic invoicing (Colombia)?",
+        "a": "Not yet. It creates receipts and quotes, which do not replace the electronic invoice. We are working on including it."
       },
       {
-        "q": "Are the reviews on this page real?",
-        "a": "Yes. Only people who sign in with an active account in an organization that uses RootOrg can review, and we publish all of them unedited."
+        "q": "How do I pay? Is there a commitment?",
+        "a": "Plans are paid in advance, by bank transfer. There is no commitment: you can stop using it whenever you want. The period you already paid for is not refunded, except in the cases listed in the terms."
+      },
+      {
+        "q": "Is my data mine?",
+        "a": "Yes. You can export it whenever you want. If you leave, you have 30 days to do so and then we delete it."
+      },
+      {
+        "q": "What if I make a mistake recording something?",
+        "a": "You revert it: the inventory is corrected and the record of what happened stays. Purchases, transfers and adjustments start as drafts and move nothing until you confirm them."
       }
     ]
   },
@@ -389,8 +292,7 @@
     "resources": "Resources",
     "legal": "Legal",
     "links": {
-      "features": "Features",
-      "modules": "Modules",
+      "features": "What it does",
       "pricing": "Pricing",
       "faq": "FAQ",
       "app": "Open the app",

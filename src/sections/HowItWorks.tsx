@@ -20,7 +20,7 @@ export function HowItWorks() {
   const progress = useSpring(scrollYProgress, { stiffness: 100, damping: 25 })
 
   return (
-    <Section id="how" labelledBy="how-title" className="bg-surface/50">
+    <Section id="how" labelledBy="how-title">
       <SectionHeading id="how-title" eyebrow={t('how.eyebrow')} title={t('how.title')} />
       <div ref={ref} className="relative mt-16">
         {/* Horizontal connector (lg) */}

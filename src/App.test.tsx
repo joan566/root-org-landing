@@ -28,7 +28,7 @@ describe('App', () => {
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(
       'Que no sea el cliente quien te avise que se acabó',
     )
-    for (const id of ['features', 'modules', 'how', 'pricing', 'faq']) {
+    for (const id of ['features', 'how', 'pricing', 'faq']) {
       expect(document.getElementById(id)).toBeInTheDocument()
     }
   })
@@ -98,12 +98,12 @@ describe('App', () => {
 
   it('switches module tabs', async () => {
     render(<App />)
-    const tab = screen.getByRole('tab', { name: /Ventas y POS/ })
+    const tab = screen.getByRole('tab', { name: 'Ventas' })
     await userEvent.click(tab)
     expect(tab).toHaveAttribute('aria-selected', 'true')
     expect(
       await screen.findByText(
-        'Vende de varias bodegas: el sistema reparte la salida automáticamente',
+        'Si un producto está en varias bodegas, la salida se reparte sola',
         {},
         { timeout: 2000 },
       ),

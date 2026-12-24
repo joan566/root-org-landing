@@ -15,7 +15,6 @@ export function Footer() {
       title: t('footer.product'),
       items: [
         { label: l('features'), href: '/#features' },
-        { label: l('modules'), href: '/#modules' },
         { label: l('pricing'), href: '/#pricing' },
       ],
     },

@@ -38,7 +38,7 @@ src/
   components/ui      Button, Badge, Section, SectionHeading, Accordion, ThemeToggle, LanguageSwitcher, BrandLogo
   components/motion  Reveal / Stagger (aparición al hacer scroll), CountUp
   components/mockups UI de la app recreada en HTML/SVG (dashboard, POS, móvil, árbol organizacional)
-  data/              features.ts, pricing.ts (precios y límites)
+  data/              clips.ts (video de la portada), pricing.ts (precios y límites)
   i18n/locales       es.json / en.json — TODO el texto visible
   styles/globals.css tokens de color (claro/oscuro) copiados del design system Flutter
 ```
