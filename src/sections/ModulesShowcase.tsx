@@ -48,7 +48,7 @@ export function ModulesShowcase() {
       <div
         role="tablist"
         aria-label={t('modules.eyebrow')}
-        className="mx-auto mt-12 flex max-w-full gap-1 overflow-x-auto rounded-xl border border-outline-variant bg-surface p-1.5 shadow-card sm:w-fit [&::-webkit-scrollbar]:hidden"
+        className="mx-auto mt-12 grid grid-cols-2 gap-1 rounded-xl border border-outline-variant bg-surface p-1.5 shadow-card md:flex md:w-fit"
       >
         {TABS.map(({ key, icon: Icon }, i) => {
           const selected = key === active
@@ -66,7 +66,7 @@ export function ModulesShowcase() {
               onClick={() => setActive(key)}
               onKeyDown={(e) => onKeyDown(e, i)}
               className={cn(
-                'relative flex shrink-0 items-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors',
+                'relative flex items-center gap-2 rounded-lg px-3 py-2.5 text-left text-sm font-semibold transition-colors md:shrink-0 md:px-4',
                 selected ? 'text-on-primary' : 'text-fg-muted hover:text-fg',
               )}
             >
@@ -77,7 +77,7 @@ export function ModulesShowcase() {
                   transition={{ type: 'spring', stiffness: 400, damping: 32 }}
                 />
               )}
-              <Icon size={16} className="relative" />
+              <Icon size={16} className="relative shrink-0" />
               <span className="relative">{t(`modules.tabs.${key}.label`)}</span>
             </button>
           )

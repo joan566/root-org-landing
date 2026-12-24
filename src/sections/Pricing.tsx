@@ -40,7 +40,7 @@ export function Pricing() {
         </Button>
       </div>
 
-      <Stagger className="mt-14 grid items-stretch gap-6 lg:grid-cols-3" gap={0.12}>
+      <Stagger className="mt-14 grid grid-cols-1 items-stretch gap-6 lg:grid-cols-3" gap={0.12}>
         {plans.map((plan) => {
           const features = tList(t, `pricing.plans.${plan.key}.features`)
           return (
@@ -48,7 +48,7 @@ export function Pricing() {
               key={plan.key}
               variants={fadeUp}
               className={cn(
-                'relative flex flex-col rounded-2xl border bg-surface p-7 sm:p-8',
+                'relative flex flex-col rounded-2xl border bg-surface p-5 sm:p-8',
                 plan.highlighted
                   ? 'border-2 border-accent shadow-lift lg:-my-4 lg:py-12'
                   : 'border-outline-variant shadow-card',
@@ -66,7 +66,7 @@ export function Pricing() {
 
               {plan.monthly !== null && (
                 <p className="mt-6 flex items-end gap-1">
-                  <span className="font-display text-5xl font-extrabold text-fg">
+                  <span className="font-display text-4xl font-extrabold text-fg sm:text-5xl lg:text-4xl xl:text-5xl">
                     {fmt.format(plan.monthly)}
                   </span>
                   <span className="mb-1.5 text-fg-muted">{t('pricing.perMonth')}</span>

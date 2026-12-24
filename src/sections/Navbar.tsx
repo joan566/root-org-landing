@@ -38,7 +38,7 @@ export function Navbar() {
         toggleRef.current?.focus()
       }
     }
-    const mq = window.matchMedia('(min-width: 1024px)')
+    const mq = window.matchMedia('(min-width: 1280px)')
     const onResize = () => mq.matches && setOpen(false)
     window.addEventListener('keydown', onKey)
     mq.addEventListener('change', onResize)
@@ -61,12 +61,12 @@ export function Navbar() {
             : 'border-b border-transparent',
       )}
     >
-      <Container className="flex h-[4.5rem] items-center justify-between gap-6">
+      <Container className="flex h-[4.5rem] items-center justify-between gap-2 sm:gap-6">
         <a href="#top" aria-label={t('a11y.home')} className="shrink-0 rounded-md">
           <BrandLogo />
         </a>
 
-        <nav className="hidden lg:block" aria-label="Main">
+        <nav className="hidden xl:block" aria-label="Main">
           <ul className="flex items-center gap-1">
             {NAV.map((id) => {
               const isActive = active === id
@@ -95,19 +95,21 @@ export function Navbar() {
           </ul>
         </nav>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center sm:gap-2">
+          {/* max-*:hidden and not "hidden sm:inline-flex": Button already sets inline-flex, which wins over
+              a plain "hidden" in the stylesheet and pushed the menu button off the screen on phones. */}
           <LanguageSwitcher className="hidden sm:flex" />
           <ThemeToggle />
-          <Button href={links.signIn} variant="ghost" size="sm" className="hidden md:inline-flex">
+          <Button href={links.signIn} variant="ghost" size="sm" className="max-md:hidden">
             {t('nav.signIn')}
           </Button>
-          <Button href={links.register} size="sm" className="hidden sm:inline-flex">
+          <Button href={links.register} size="sm" className="max-sm:hidden">
             {t('nav.getStarted')}
           </Button>
           <button
             ref={toggleRef}
             type="button"
-            className="grid size-11 place-items-center rounded-md text-fg hover:bg-surface-2 lg:hidden"
+            className="grid size-11 place-items-center rounded-md text-fg hover:bg-surface-2 xl:hidden"
             aria-label={open ? t('a11y.closeMenu') : t('a11y.openMenu')}
             aria-expanded={open}
             aria-controls="mobile-menu"
@@ -127,7 +129,7 @@ export function Navbar() {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               onClick={() => setOpen(false)}
-              className="fixed inset-0 top-[4.5rem] -z-10 bg-deep-blue/40 backdrop-blur-sm lg:hidden"
+              className="fixed inset-0 top-[4.5rem] -z-10 bg-deep-blue/40 backdrop-blur-sm xl:hidden"
               aria-hidden="true"
             />
             <motion.nav
@@ -138,7 +140,7 @@ export function Navbar() {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -8 }}
               transition={{ duration: 0.25, ease }}
-              className="max-h-[calc(100dvh-4.5rem)] overflow-y-auto border-t border-outline-variant bg-bg lg:hidden"
+              className="max-h-[calc(100dvh-4.5rem)] overflow-y-auto border-t border-outline-variant bg-bg xl:hidden"
             >
               <Container className="pt-3 pb-6">
                 <ul className="divide-y divide-outline-variant">
