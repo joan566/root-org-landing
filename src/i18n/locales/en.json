@@ -176,6 +176,20 @@
       "roleWarehouse": "Warehouse"
     }
   },
+  "calculator": {
+    "eyebrow": "Do the math",
+    "title": "What does running out of stock cost you?",
+    "subtitle": "This is an example. Move the controls to match your business.",
+    "sales": "Sales you lose each week because it was out of stock",
+    "profit": "What you earn on one of those sales",
+    "profitHint": "The profit, not the price: what is left after paying for the product.",
+    "loss": "You miss out on about this much a month",
+    "price": "The {{plan}} plan costs {{price}} a month, plus taxes.",
+    "paysOff_one": "Win back 1 of those sales a month and you cover that price.",
+    "paysOff_other": "Win back {{count}} of those sales a month and you cover that price.",
+    "notEnough": "With these numbers, avoiding those losses is not enough to cover the plan. Try it for free and see how much time it saves you.",
+    "note": "This uses only your numbers and is not a promise of results. RootOrg alerts you before you run out; reordering in time is up to you."
+  },
   "pricing": {
     "eyebrow": "Plans",
     "title": "Plans that grow with you",

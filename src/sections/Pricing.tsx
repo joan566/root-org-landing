@@ -6,7 +6,8 @@ import { Button } from '@/components/ui/Button'
 import { Section } from '@/components/ui/Section'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { links } from '@/config/env'
-import { CURRENCY, plans, TRIAL_DAYS } from '@/data/pricing'
+import { plans, TRIAL_DAYS } from '@/data/pricing'
+import { useMoney } from '@/hooks/useMoney'
 import { cn } from '@/lib/cn'
 import { tList } from '@/lib/i18n'
 import { fadeUp } from '@/lib/motion'
@@ -14,12 +15,8 @@ import { fadeUp } from '@/lib/motion'
 const LIMITS = ['users', 'branches', 'warehouses'] as const
 
 export function Pricing() {
-  const { t, i18n } = useTranslation()
-  const fmt = new Intl.NumberFormat(i18n.resolvedLanguage === 'en' ? 'en-US' : 'es-CO', {
-    style: 'currency',
-    currency: CURRENCY,
-    maximumFractionDigits: 0,
-  })
+  const { t } = useTranslation()
+  const money = useMoney()
 
   return (
     <Section id="pricing" labelledBy="pricing-title">
@@ -67,7 +64,7 @@ export function Pricing() {
               {plan.monthly !== null && (
                 <p className="mt-6 flex items-end gap-1">
                   <span className="font-display text-4xl font-extrabold text-fg sm:text-5xl lg:text-4xl xl:text-5xl">
-                    {fmt.format(plan.monthly)}
+                    {money(plan.monthly)}
                   </span>
                   <span className="mb-1.5 text-fg-muted">{t('pricing.perMonth')}</span>
                 </p>

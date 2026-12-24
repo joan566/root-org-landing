@@ -176,6 +176,20 @@
       "roleWarehouse": "Bodeguero"
     }
   },
+  "calculator": {
+    "eyebrow": "Haz la cuenta",
+    "title": "¿Cuánto te cuesta quedarte sin producto?",
+    "subtitle": "Este es un ejemplo. Mueve los controles con los números de tu negocio.",
+    "sales": "Ventas que pierdes a la semana porque no había",
+    "profit": "Lo que ganas en una de esas ventas",
+    "profitHint": "La ganancia, no el precio: lo que te queda después de pagar el producto.",
+    "loss": "Dejas de ganar al mes, más o menos",
+    "price": "El plan {{plan}} cuesta {{price}} al mes, más impuestos.",
+    "paysOff_one": "Con recuperar 1 de esas ventas al mes, cubres ese precio.",
+    "paysOff_other": "Con recuperar {{count}} de esas ventas al mes, cubres ese precio.",
+    "notEnough": "Con estas cifras, evitar esas pérdidas no alcanza para cubrir el plan. Pruébalo gratis y mira cuánto tiempo te ahorra.",
+    "note": "La cuenta usa solo tus números: no es una promesa de resultados. RootOrg te avisa antes de que se acabe; volver a pedir a tiempo depende de ti."
+  },
   "pricing": {
     "eyebrow": "Planes",
     "title": "Planes que crecen contigo",

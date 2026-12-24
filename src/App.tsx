@@ -9,6 +9,7 @@ import { HowItWorks } from '@/sections/HowItWorks'
 import { LogosStrip } from '@/sections/LogosStrip'
 import { MultiOrg } from '@/sections/MultiOrg'
 import { Navbar } from '@/sections/Navbar'
+import { LossCalculator } from '@/sections/LossCalculator'
 import { Pricing } from '@/sections/Pricing'
 import { Problem } from '@/sections/Problem'
 import { Reviews } from '@/sections/Reviews'
@@ -49,6 +50,7 @@ function Home() {
         <Features />
         <HowItWorks />
         <MultiOrg />
+        <LossCalculator />
         <Pricing />
         {shown && <Reviews {...reviews} />}
         <Faq />

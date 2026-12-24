@@ -1,4 +1,4 @@
-import { act, render, screen, waitFor, within } from '@testing-library/react'
+import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 import i18n from '@/i18n'
@@ -53,15 +53,30 @@ describe('App', () => {
     const pricing = within(document.getElementById('pricing')!)
     // es-CO formats COP as "$ 49.000" with a non-breaking space.
     for (const price of ['49.000', '99.000', '199.000']) {
-      expect(pricing.getByText((text) => text.replace(/\s/g, '') === `$${price}`)).toBeInTheDocument()
+      expect(
+        pricing.getByText((text) => text.replace(/\s/g, '') === `$${price}`),
+      ).toBeInTheDocument()
     }
     expect(pricing.getByText(/más los impuestos que apliquen/)).toBeInTheDocument()
+  })
+
+  it('works out the monthly loss and is honest when the plan does not pay for itself', () => {
+    render(<App />)
+    const calc = within(document.getElementById('calculator')!)
+    const amount = (n: string) => calc.getByText((text) => text.replace(/\s/g, '') === `$${n}`)
+    // 2 a week × 52/12 × $15.000 = $130.000; $99.000 / $15.000 → 7 sales.
+    expect(amount('130.000')).toBeInTheDocument()
+    expect(calc.getByText(/Con recuperar 7 de esas ventas/)).toBeInTheDocument()
+
+    fireEvent.change(calc.getByLabelText(/Lo que ganas/), { target: { value: '2000' } })
+    expect(amount('17.000')).toBeInTheDocument()
+    expect(calc.getByText(/no alcanza para cubrir el plan/)).toBeInTheDocument()
   })
 
   it('switches to English and syncs <html lang> and the title', async () => {
     render(<App />)
     await userEvent.click(screen.getAllByRole('button', { name: 'en' })[0])
-    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Don\'t let a customer')
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent("Don't let a customer")
     expect(document.documentElement.lang).toBe('en')
     expect(document.title).toContain('Inventory and sales')
   })
