@@ -48,7 +48,7 @@ describe('App', () => {
     expect(header.getByRole('link', { name: 'Opiniones' })).toBeInTheDocument()
   })
 
-  it('shows the monthly price of each plan, before taxes', () => {
+  it('shows the final monthly price of each plan', () => {
     render(<App />)
     const pricing = within(document.getElementById('pricing')!)
     // es-CO formats COP as "$ 49.000" with a non-breaking space.
@@ -57,7 +57,7 @@ describe('App', () => {
         pricing.getByText((text) => text.replace(/\s/g, '') === `$${price}`),
       ).toBeInTheDocument()
     }
-    expect(pricing.getByText(/más los impuestos que apliquen/)).toBeInTheDocument()
+    expect(pricing.getByText(/Sin cobros adicionales de impuestos/)).toBeInTheDocument()
   })
 
   it('works out the monthly loss and is honest when the plan does not pay for itself', () => {

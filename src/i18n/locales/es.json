@@ -184,7 +184,7 @@
     "profit": "Lo que ganas en una de esas ventas",
     "profitHint": "La ganancia, no el precio: lo que te queda después de pagar el producto.",
     "loss": "Dejas de ganar al mes, más o menos",
-    "price": "El plan {{plan}} cuesta {{price}} al mes, más impuestos.",
+    "price": "El plan {{plan}} cuesta {{price}} al mes, precio final.",
     "paysOff_one": "Con recuperar 1 de esas ventas al mes, cubres ese precio.",
     "paysOff_other": "Con recuperar {{count}} de esas ventas al mes, cubres ese precio.",
     "notEnough": "Con estas cifras, evitar esas pérdidas no alcanza para cubrir el plan. Pruébalo gratis y mira cuánto tiempo te ahorra.",
@@ -199,7 +199,7 @@
     "trialCta": "Empezar la prueba",
     "popular": "Recomendado",
     "perMonth": "/mes",
-    "taxNote": "Precios en pesos colombianos, más los impuestos que apliquen.",
+    "taxNote": "Precios finales en pesos colombianos. Sin cobros adicionales de impuestos.",
     "unlimited": "Ilimitado",
     "limits": {
       "users": "Usuarios",

@@ -184,7 +184,7 @@
     "profit": "What you earn on one of those sales",
     "profitHint": "The profit, not the price: what is left after paying for the product.",
     "loss": "You miss out on about this much a month",
-    "price": "The {{plan}} plan costs {{price}} a month, plus taxes.",
+    "price": "The {{plan}} plan costs {{price}} a month, final price.",
     "paysOff_one": "Win back 1 of those sales a month and you cover that price.",
     "paysOff_other": "Win back {{count}} of those sales a month and you cover that price.",
     "notEnough": "With these numbers, avoiding those losses is not enough to cover the plan. Try it for free and see how much time it saves you.",
@@ -199,7 +199,7 @@
     "trialCta": "Start the trial",
     "popular": "Recommended",
     "perMonth": "/mo",
-    "taxNote": "Prices in Colombian pesos, plus applicable taxes.",
+    "taxNote": "Final prices in Colombian pesos. No additional taxes charged.",
     "unlimited": "Unlimited",
     "limits": {
       "users": "Users",

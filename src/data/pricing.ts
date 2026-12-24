@@ -1,7 +1,7 @@
 /**
  * Standard plans, mirroring root-org-backend/docs/03-platform/03-requisitos/planes.md.
  * Copy lives in i18n (pricing.plans.*). Limits: `null` = unlimited.
- * `monthly` is the list price per month in COP, before taxes (v1 prices, 2026-12-18); `null` hides the price.
+ * `monthly` is the list price per month in COP, final: no taxes are added (v1 prices, 2026-12-18); `null` hides the price.
  */
 export type PlanKey = 'basic' | 'professional' | 'enterprise'
 
