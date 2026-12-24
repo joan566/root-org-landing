@@ -1,34 +1,22 @@
 import { AnimatePresence, motion } from 'framer-motion'
 import { BadgeCheck, MessageSquarePlus, RefreshCw, ShieldCheck } from 'lucide-react'
-import { useCallback, useEffect, useState } from 'react'
+import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Stagger } from '@/components/motion/Reveal'
 import { ReviewDialog } from '@/components/reviews/ReviewDialog'
 import { Stars } from '@/components/reviews/Stars'
 import { Section } from '@/components/ui/Section'
 import { SectionHeading } from '@/components/ui/SectionHeading'
+import type { useReviews } from '@/hooks/useReviews'
 import { fadeUp } from '@/lib/motion'
-import { reviewsApi, type PublicReviews } from '@/lib/reviewsApi'
-
-type State = { status: 'loading' } | { status: 'error' } | { status: 'ready'; data: PublicReviews }
 
 /**
  * Real reviews only: every review comes from the backend and was written by a verified customer
  * (signed in, active member of an active organization). Nothing here is curated or hard-coded.
  */
-export function Reviews() {
+export function Reviews({ state, load, retry }: Omit<ReturnType<typeof useReviews>, 'shown'>) {
   const { t, i18n } = useTranslation()
-  const [state, setState] = useState<State>({ status: 'loading' })
   const [writing, setWriting] = useState(false)
-
-  const load = useCallback(() => {
-    reviewsApi
-      .list()
-      .then((data) => setState({ status: 'ready', data }))
-      .catch(() => setState({ status: 'error' }))
-  }, [])
-
-  useEffect(load, [load])
 
   const date = new Intl.DateTimeFormat(i18n.resolvedLanguage === 'en' ? 'en-US' : 'es-CO', {
     month: 'long',
@@ -113,10 +101,7 @@ export function Reviews() {
               <p className="text-fg-muted">{t('reviews.error')}</p>
               <button
                 type="button"
-                onClick={() => {
-                  setState({ status: 'loading' })
-                  load()
-                }}
+                onClick={retry}
                 className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline"
               >
                 <RefreshCw size={15} /> {t('reviews.retry')}

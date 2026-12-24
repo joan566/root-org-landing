@@ -2,7 +2,13 @@ import { act, render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import i18n from '@/i18n'
+import { useReviews } from '@/hooks/useReviews'
 import { Reviews } from './Reviews'
+
+function Section() {
+  const { state, load, retry } = useReviews()
+  return <Reviews state={state} load={load} retry={retry} />
+}
 
 const json = (body: unknown, status = 200) =>
   new Response(body === undefined ? null : JSON.stringify(body), { status })
@@ -61,7 +67,7 @@ describe('Reviews', () => {
 
   it('shows every published review, including bad ones, with the real average', async () => {
     routes.push(on('GET', '/public/reviews', () => json(published)))
-    render(<Reviews />)
+    render(<Section />)
     expect(await screen.findByText('Le falta el reporte que necesito.')).toBeInTheDocument()
     expect(screen.getByText('Los traslados por fin cuadran.')).toBeInTheDocument()
     expect(screen.getByText('3,5')).toBeInTheDocument()
@@ -75,12 +81,12 @@ describe('Reviews', () => {
         json({ total: 0, average: null, distribution: {}, items: [] }),
       ),
     )
-    render(<Reviews />)
+    render(<Section />)
     expect(await screen.findByText('Aún no hay opiniones')).toBeInTheDocument()
   })
 
   it('says so when the backend is unreachable', async () => {
-    render(<Reviews />)
+    render(<Section />)
     expect(await screen.findByText(/No pudimos cargar las opiniones/)).toBeInTheDocument()
   })
 
@@ -106,7 +112,7 @@ describe('Reviews', () => {
       on('POST', '/auth/logout', () => json({})),
     )
     const user = userEvent.setup()
-    render(<Reviews />)
+    render(<Section />)
     await user.click(await screen.findByRole('button', { name: /Dar mi opinión/ }))
 
     const dialog = screen.getByRole('dialog')
@@ -150,7 +156,7 @@ describe('Reviews', () => {
       on('POST', '/auth/logout', () => json({})),
     )
     const user = userEvent.setup()
-    render(<Reviews />)
+    render(<Section />)
     await user.click(await screen.findByRole('button', { name: /Dar mi opinión/ }))
     const dialog = screen.getByRole('dialog')
     await user.type(within(dialog).getByLabelText('Correo'), 'x@y.co')
@@ -165,7 +171,7 @@ describe('Reviews', () => {
       on('POST', '/auth/login', () => json({ message: 'x' }, 401)),
     )
     const user = userEvent.setup()
-    render(<Reviews />)
+    render(<Section />)
     await user.click(await screen.findByRole('button', { name: /Dar mi opinión/ }))
     const dialog = screen.getByRole('dialog')
     await user.type(within(dialog).getByLabelText('Correo'), 'x@y.co')
@@ -185,7 +191,7 @@ describe('Reviews', () => {
       on('POST', '/auth/login', () => json({ error, message: 'x' }, status)),
     )
     const user = userEvent.setup()
-    render(<Reviews />)
+    render(<Section />)
     await user.click(await screen.findByRole('button', { name: /Dar mi opinión/ }))
     const dialog = screen.getByRole('dialog')
     await user.type(within(dialog).getByLabelText('Correo'), 'x@y.co')

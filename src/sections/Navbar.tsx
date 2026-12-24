@@ -14,18 +14,19 @@ import { cn } from '@/lib/cn'
 import { ease } from '@/lib/motion'
 
 const NAV = ['features', 'modules', 'how', 'pricing', 'reviews', 'faq'] as const
-/** The hero ('top') is observed too, so nothing is marked while it is on screen. */
-const SPY_IDS = ['top', ...NAV]
 
 /**
  * Fixed top bar. Transparent at the top of the page; once scrolled it turns solid with a soft shadow.
  * On small screens the menu opens as a panel under the bar that closes with Escape (focus goes back
  * to the toggle), when a section is chosen, when tapping outside or when the screen becomes desktop.
+ * `reviews`: whether that section is on the page.
  */
-export function Navbar() {
+export function Navbar({ reviews }: { reviews: boolean }) {
   const { t } = useTranslation()
   const scrolled = useScrolled(24)
-  const active = useScrollSpy(SPY_IDS)
+  const nav = NAV.filter((id) => id !== 'reviews' || reviews)
+  // The hero ('top') is observed too, so nothing is marked while it is on screen.
+  const active = useScrollSpy(['top', ...nav])
   const [open, setOpen] = useState(false)
   const toggleRef = useRef<HTMLButtonElement>(null)
   const solid = scrolled || open
@@ -68,7 +69,7 @@ export function Navbar() {
 
         <nav className="hidden xl:block" aria-label="Main">
           <ul className="flex items-center gap-1">
-            {NAV.map((id) => {
+            {nav.map((id) => {
               const isActive = active === id
               return (
                 <li key={id}>
@@ -144,7 +145,7 @@ export function Navbar() {
             >
               <Container className="pt-3 pb-6">
                 <ul className="divide-y divide-outline-variant">
-                  {NAV.map((id) => (
+                  {nav.map((id) => (
                     <li key={id}>
                       <a
                         href={`#${id}`}

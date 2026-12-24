@@ -16,11 +16,11 @@ import { Problem } from '@/sections/Problem'
 import { Stats } from '@/sections/Stats'
 import { Reviews } from '@/sections/Reviews'
 import { WhatsAppButton } from '@/components/ui/WhatsAppButton'
+import { useReviews } from '@/hooks/useReviews'
 import { legalDocFor } from '@/config/routes'
 import { LegalPage } from '@/pages/LegalPage'
 
 export default function App() {
-  const { t } = useTranslation()
   const legalDoc = legalDocFor(window.location.pathname)
   if (legalDoc) {
     return (
@@ -29,6 +29,12 @@ export default function App() {
       </MotionConfig>
     )
   }
+  return <Home />
+}
+
+function Home() {
+  const { t } = useTranslation()
+  const { shown, ...reviews } = useReviews()
   return (
     // reducedMotion="user": framer skips transform animations when the OS asks for less motion.
     <MotionConfig reducedMotion="user">
@@ -38,7 +44,7 @@ export default function App() {
       >
         {t('a11y.skip')}
       </a>
-      <Navbar />
+      <Navbar reviews={shown} />
       <main id="main">
         <Hero />
         <LogosStrip />
@@ -50,7 +56,7 @@ export default function App() {
         <Platforms />
         <Stats />
         <Pricing />
-        <Reviews />
+        {shown && <Reviews {...reviews} />}
         <Faq />
         <FinalCta />
       </main>

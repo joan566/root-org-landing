@@ -71,7 +71,14 @@
   },
   "logos": {
     "title": "Pensado para negocios que operan en más de un lugar",
-    "items": ["Ferreterías", "Distribuidoras", "Tiendas y almacenes", "Repuestos", "Papelerías", "Bodegas"]
+    "items": [
+      "Ferreterías",
+      "Distribuidoras",
+      "Tiendas y almacenes",
+      "Repuestos",
+      "Papelerías",
+      "Bodegas"
+    ]
   },
   "problem": {
     "eyebrow": "El problema",
@@ -390,7 +397,7 @@
       "contact": "Contacto",
       "privacy": "Privacidad",
       "terms": "Términos",
-      "reviews": "Opiniones"
+      "reviews": "Dar mi opinión"
     },
     "rights": "Todos los derechos reservados."
   },

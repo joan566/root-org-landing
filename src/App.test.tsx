@@ -1,4 +1,4 @@
-import { act, render, screen, within } from '@testing-library/react'
+import { act, render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 import i18n from '@/i18n'
@@ -8,6 +8,7 @@ import App from './App'
 describe('App', () => {
   beforeEach(async () => {
     localStorage.clear()
+    window.location.hash = ''
     document.documentElement.dataset.theme = 'light'
     await act(() => i18n.changeLanguage('es'))
     // The reviews section calls the backend; an empty list keeps these tests offline.
@@ -27,9 +28,24 @@ describe('App', () => {
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(
       'Que no sea el cliente quien te avise que se acabó',
     )
-    for (const id of ['features', 'modules', 'how', 'pricing', 'reviews', 'faq']) {
+    for (const id of ['features', 'modules', 'how', 'pricing', 'faq']) {
       expect(document.getElementById(id)).toBeInTheDocument()
     }
+  })
+
+  it('hides the reviews section until there is one, unless its link is opened', async () => {
+    render(<App />)
+    await waitFor(() => expect(fetch).toHaveBeenCalled())
+    const header = within(screen.getByRole('banner'))
+    expect(document.getElementById('reviews')).not.toBeInTheDocument()
+    expect(header.queryByRole('link', { name: 'Opiniones' })).not.toBeInTheDocument()
+
+    await userEvent.click(screen.getByRole('link', { name: 'Dar mi opinión' }))
+    act(() => {
+      window.location.hash = '#reviews'
+    })
+    expect(await screen.findByText('Aún no hay opiniones')).toBeInTheDocument()
+    expect(header.getByRole('link', { name: 'Opiniones' })).toBeInTheDocument()
   })
 
   it('shows the monthly price of each plan, before taxes', () => {
