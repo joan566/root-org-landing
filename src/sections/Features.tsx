@@ -1,28 +1,35 @@
 import { AnimatePresence, motion } from 'framer-motion'
-import { Bell, Boxes, CheckCircle2, ShoppingCart, type LucideIcon } from 'lucide-react'
-import { useRef, useState, type KeyboardEvent, type ReactNode } from 'react'
+import {
+  Bell,
+  Boxes,
+  CheckCircle2,
+  FileSpreadsheet,
+  ShoppingCart,
+  type LucideIcon,
+} from 'lucide-react'
+import { useRef, useState, type KeyboardEvent } from 'react'
 import { useTranslation } from 'react-i18next'
-import { DashboardMockup } from '@/components/mockups/DashboardMockup'
-import { NotificationsMockup } from '@/components/mockups/NotificationsMockup'
-import { PosMockup } from '@/components/mockups/PosMockup'
+import { AppScreenShot, ClipPlayer } from '@/components/ui/ClipPlayer'
 import { Section } from '@/components/ui/Section'
 import { SectionHeading } from '@/components/ui/SectionHeading'
+import { alertsShot, featureClips } from '@/data/clips'
 import { cn } from '@/lib/cn'
 import { tList } from '@/lib/i18n'
 
-type TabKey = 'inventory' | 'sales' | 'notifications'
+type TabKey = 'importing' | 'inventory' | 'sales' | 'notifications'
 
-const TABS: { key: TabKey; icon: LucideIcon; visual: () => ReactNode }[] = [
-  { key: 'inventory', icon: Boxes, visual: () => <DashboardMockup compact /> },
-  { key: 'sales', icon: ShoppingCart, visual: () => <PosMockup /> },
-  { key: 'notifications', icon: Bell, visual: () => <NotificationsMockup /> },
+const TABS: { key: TabKey; icon: LucideIcon }[] = [
+  { key: 'importing', icon: FileSpreadsheet },
+  { key: 'inventory', icon: Boxes },
+  { key: 'sales', icon: ShoppingCart },
+  { key: 'notifications', icon: Bell },
 ]
 
 export function Features() {
   const { t } = useTranslation()
-  const [active, setActive] = useState<TabKey>('inventory')
+  const [active, setActive] = useState<TabKey>('importing')
   const tabRefs = useRef<Array<HTMLButtonElement | null>>([])
-  const current = TABS.find((x) => x.key === active)!
+  const title = t(`features.tabs.${active}.title`)
 
   // WAI-ARIA tabs: arrow keys move between tabs.
   const onKeyDown = (e: KeyboardEvent, i: number) => {
@@ -46,7 +53,7 @@ export function Features() {
       <div
         role="tablist"
         aria-label={t('features.eyebrow')}
-        className="mx-auto mt-12 grid grid-cols-3 gap-1 rounded-xl border border-outline-variant bg-surface p-1.5 shadow-card md:flex md:w-fit"
+        className="mx-auto mt-12 grid grid-cols-2 gap-1 rounded-xl border border-outline-variant bg-surface p-1.5 shadow-card md:flex md:w-fit"
       >
         {TABS.map(({ key, icon: Icon }, i) => {
           const selected = key === active
@@ -75,7 +82,7 @@ export function Features() {
                   transition={{ type: 'spring', stiffness: 400, damping: 32 }}
                 />
               )}
-              <Icon size={16} className="relative shrink-0 max-sm:hidden" />
+              <Icon size={16} className="relative shrink-0" />
               <span className="relative">{t(`features.tabs.${key}.label`)}</span>
             </button>
           )
@@ -93,12 +100,10 @@ export function Features() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
-            className="grid items-center gap-10 lg:grid-cols-[1fr_1.3fr] lg:gap-16"
+            className="grid items-center gap-10 xl:grid-cols-[0.68fr_1fr] xl:gap-12"
           >
             <div className="min-w-0">
-              <h3 className="text-2xl font-bold text-fg sm:text-3xl">
-                {t(`features.tabs.${active}.title`)}
-              </h3>
+              <h3 className="text-2xl font-bold text-fg sm:text-3xl">{title}</h3>
               <ul className="mt-6 space-y-4">
                 {tList(t, `features.tabs.${active}.points`).map((p, i) => (
                   <motion.li
@@ -114,7 +119,17 @@ export function Features() {
                 ))}
               </ul>
             </div>
-            <div className="min-w-0">{current.visual()}</div>
+            <div className="min-w-0">
+              {active === 'notifications' ? (
+                <AppScreenShot shot={alertsShot} label={title} />
+              ) : (
+                <ClipPlayer
+                  clip={featureClips[active]}
+                  steps={tList(t, `features.tabs.${active}.steps`)}
+                  label={title}
+                />
+              )}
+            </div>
           </motion.div>
         </AnimatePresence>
       </div>

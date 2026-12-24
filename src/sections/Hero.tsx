@@ -1,17 +1,13 @@
-import { motion, useReducedMotion } from 'framer-motion'
+import { motion } from 'framer-motion'
 import { ArrowDown, ArrowRight, Check, CheckCircle2, PackageX } from 'lucide-react'
-import { useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { BrowserFrame } from '@/components/mockups/DeviceFrame'
 import { PosMockup } from '@/components/mockups/PosMockup'
 import { Badge } from '@/components/ui/Badge'
 import { Button } from '@/components/ui/Button'
+import { ClipPlayer } from '@/components/ui/ClipPlayer'
 import { Container } from '@/components/ui/Container'
 import { links } from '@/config/env'
 import { heroClip } from '@/data/clips'
-import { useIsDark } from '@/hooks/useIsDark'
-import { useMediaQuery } from '@/hooks/useMediaQuery'
-import { cn } from '@/lib/cn'
 import { tList } from '@/lib/i18n'
 import { ease, fadeUp, stagger } from '@/lib/motion'
 
@@ -55,90 +51,8 @@ function SaleAndAlert() {
   )
 }
 
-/**
- * Only the clip for this screen and theme is downloaded. The steps under it say what is happening, fill as it plays
- * and jump to their moment. With reduced motion (`still`) it waits for the visitor to play it.
- */
-function HeroVideo({ clip, still }: { clip: NonNullable<typeof heroClip>; still: boolean }) {
-  const { t } = useTranslation()
-  const phone = useMediaQuery('(max-width: 639px)')
-  const { light, dark, steps, length } = phone ? clip.tall : clip.wide
-  const { src, poster } = useIsDark() ? dark : light
-  const ref = useRef<HTMLVideoElement>(null)
-  const [time, setTime] = useState(0)
-
-  const video = (
-    <video
-      key={src}
-      ref={ref}
-      className={cn('block w-full object-cover', phone ? 'aspect-[390/600]' : 'aspect-video')}
-      src={src}
-      poster={poster}
-      aria-label={t('hero.clipLabel')}
-      autoPlay={!still}
-      controls={still}
-      muted
-      loop
-      playsInline
-      preload="metadata"
-      // Changing the theme swaps the file: carry on from the same moment.
-      onLoadedMetadata={(e) => {
-        if (!time) return
-        e.currentTarget.currentTime = time
-        if (!still) e.currentTarget.play().catch(() => {})
-      }}
-      onTimeUpdate={(e) => setTime(e.currentTarget.currentTime)}
-    />
-  )
-  const jump = (to: number) => {
-    if (ref.current) ref.current.currentTime = to
-    setTime(to)
-  }
-
-  return (
-    <div className="mx-auto max-w-sm sm:max-w-none">
-      {phone ? (
-        <div className="overflow-hidden rounded-xl border border-outline-variant shadow-lift">
-          {video}
-        </div>
-      ) : (
-        <BrowserFrame>{video}</BrowserFrame>
-      )}
-      <ol className="mt-6 grid grid-cols-3 gap-3 sm:gap-5">
-        {tList(t, 'hero.steps').map((label, i) => {
-          const start = steps[i]
-          const end = steps[i + 1] ?? length
-          const filled = Math.min(1, Math.max(0, (time - start) / (end - start)))
-          const active = time >= start && time < end
-          return (
-            <li key={label}>
-              <button
-                type="button"
-                onClick={() => jump(start)}
-                className={cn(
-                  'w-full text-left text-xs font-semibold transition-colors sm:text-sm',
-                  active ? 'text-fg' : 'text-fg-muted hover:text-fg',
-                )}
-              >
-                <span className="mb-2.5 block h-1 overflow-hidden rounded-full bg-outline/40">
-                  <span
-                    className="block h-full origin-left rounded-full bg-primary transition-transform duration-300 ease-linear"
-                    style={{ transform: `scaleX(${filled})` }}
-                  />
-                </span>
-                {label}
-              </button>
-            </li>
-          )
-        })}
-      </ol>
-    </div>
-  )
-}
-
 export function Hero() {
   const { t } = useTranslation()
-  const reduce = useReducedMotion()
   const chips = tList(t, 'hero.chips')
 
   return (
@@ -191,7 +105,16 @@ export function Hero() {
           transition={{ duration: 0.9, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
           className="relative"
         >
-          {heroClip ? <HeroVideo clip={heroClip} still={!!reduce} /> : <SaleAndAlert />}
+          {heroClip ? (
+            <ClipPlayer
+              clip={heroClip}
+              steps={tList(t, 'hero.steps')}
+              label={t('hero.clipLabel')}
+              eager
+            />
+          ) : (
+            <SaleAndAlert />
+          )}
         </motion.div>
       </Container>
     </section>

@@ -47,18 +47,6 @@
     "floatSaleDetail": "Sede Centro · hace 2 min"
   },
   "mockup": {
-    "dashboard": "Panel de inventario",
-    "period": "Últimos 30 días",
-    "kpiStock": "Unidades en stock",
-    "kpiReserved": "Reservadas",
-    "kpiOps": "Operaciones",
-    "kpiLow": "Bajo mínimo",
-    "chartTitle": "Stock por ubicación",
-    "activity": "Actividad reciente",
-    "act1": "Traslado · Bodega Norte → Sede Centro",
-    "act2": "Compra confirmada · 240 und.",
-    "act3": "Conteo físico cerrado · Sede Sur",
-    "locations": ["Bodega Norte", "Sede Centro", "Sede Sur", "Bodega Sur"],
     "pos": "Punto de venta",
     "posSearch": "Buscar producto o código…",
     "posTotal": "Total",
@@ -66,8 +54,7 @@
     "posCustomer": "Cliente: Mostrador",
     "products": ["Taladro 650W", "Broca 8 mm", "Cinta métrica 5 m", "Guantes nitrilo"],
     "org": "Organización",
-    "roles": "Roles",
-    "alerts": "Avisos"
+    "roles": "Roles"
   },
   "logos": {
     "title": "Pensado para negocios que operan en más de un lugar",
@@ -106,16 +93,26 @@
     "title": "De la bodega al mostrador, en un solo lugar",
     "subtitle": "Con la misma cuenta en el computador, el celular y la tablet, desde el navegador.",
     "tabs": {
+      "importing": {
+        "label": "Desde Excel",
+        "title": "Empiezas con lo que ya tienes en Excel",
+        "steps": ["Llenas la plantilla", "Revisas antes de guardar", "Tus productos ya están"],
+        "points": [
+          "Productos, precios y cantidades por bodega en un solo archivo",
+          "Ves cuántos se crean antes de guardar",
+          "Si una fila tiene un error, te decimos cuál y no se carga nada"
+        ]
+      },
       "inventory": {
         "label": "Inventario",
         "title": "Sabes qué tienes y dónde está",
         "points": [
           "Cuánto hay de cada producto, por sede y bodega",
-          "Tus productos, precios y cantidades entran desde un Excel",
           "Traslados entre bodegas, compras y devoluciones con su historial",
           "Conteos físicos que corrigen las diferencias",
           "Unidades apartadas para un cliente, sin venderlas dos veces"
-        ]
+        ],
+        "steps": ["Eliges las bodegas", "Dices qué y cuánto", "Las dos quedan al día"]
       },
       "sales": {
         "label": "Ventas",
@@ -123,9 +120,10 @@
         "points": [
           "Escaneas con la cámara del celular, o con el celular vinculado al computador",
           "Si un producto está en varias bodegas, la salida se reparte sola",
-          "Cotizaciones en PDF que envías por correo o compartes, y conviertes en venta",
+          "Cotizaciones en PDF que compartes por WhatsApp o envías por correo, y conviertes en pedido",
           "Ventas a crédito, cobros y devoluciones por cliente"
-        ]
+        ],
+        "steps": ["Eliges el cliente", "Agregas los productos", "Entregas el PDF"]
       },
       "notifications": {
         "label": "Avisos y reportes",

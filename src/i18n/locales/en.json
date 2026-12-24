@@ -47,18 +47,6 @@
     "floatSaleDetail": "Downtown store · 2 min ago"
   },
   "mockup": {
-    "dashboard": "Inventory dashboard",
-    "period": "Last 30 days",
-    "kpiStock": "Units in stock",
-    "kpiReserved": "Reserved",
-    "kpiOps": "Operations",
-    "kpiLow": "Below minimum",
-    "chartTitle": "Stock by location",
-    "activity": "Recent activity",
-    "act1": "Transfer · North Warehouse → Downtown",
-    "act2": "Purchase confirmed · 240 units",
-    "act3": "Physical count closed · South store",
-    "locations": ["North Warehouse", "Downtown", "South store", "South Warehouse"],
     "pos": "Point of sale",
     "posSearch": "Search product or code…",
     "posTotal": "Total",
@@ -66,8 +54,7 @@
     "posCustomer": "Customer: Walk‑in",
     "products": ["Drill 650W", "Drill bit 8 mm", "Tape measure 5 m", "Nitrile gloves"],
     "org": "Organization",
-    "roles": "Roles",
-    "alerts": "Alerts"
+    "roles": "Roles"
   },
   "logos": {
     "title": "Built for businesses that operate in more than one place",
@@ -106,16 +93,26 @@
     "title": "From the warehouse to the counter, in one place",
     "subtitle": "The same account on your computer, phone and tablet, right in the browser.",
     "tabs": {
+      "importing": {
+        "label": "From Excel",
+        "title": "Start with what you already have in Excel",
+        "steps": ["Fill in the template", "Review before saving", "Your products are in"],
+        "points": [
+          "Products, prices and quantities by warehouse in a single file",
+          "See how many will be created before saving",
+          "If a row has an error, we tell you which one and nothing is loaded"
+        ]
+      },
       "inventory": {
         "label": "Inventory",
         "title": "You know what you have and where it is",
         "points": [
           "How much there is of each product, by store and warehouse",
-          "Your products, prices and quantities come in from an Excel file",
           "Transfers between warehouses, purchases and returns with their history",
           "Physical counts that correct the differences",
           "Units set aside for a customer, never sold twice"
-        ]
+        ],
+        "steps": ["Choose the warehouses", "Say what and how much", "Both are up to date"]
       },
       "sales": {
         "label": "Sales",
@@ -123,9 +120,10 @@
         "points": [
           "Scan with your phone's camera, or with your phone linked to the computer",
           "If a product is in several warehouses, stock is taken from them automatically",
-          "PDF quotes you email or share, then turn into a sale",
+          "PDF quotes you share on WhatsApp or email, then turn into an order",
           "Credit sales, payments and returns by customer"
-        ]
+        ],
+        "steps": ["Choose the customer", "Add the products", "Hand over the PDF"]
       },
       "notifications": {
         "label": "Alerts and reports",

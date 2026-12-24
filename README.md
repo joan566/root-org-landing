@@ -38,13 +38,13 @@ src/
   components/ui      Button, Badge, Section, SectionHeading, Accordion, ThemeToggle, LanguageSwitcher, BrandLogo
   components/motion  Reveal / Stagger (aparición al hacer scroll), CountUp
   components/mockups UI de la app recreada en HTML/SVG (dashboard, POS, móvil, árbol organizacional)
-  data/              clips.ts (video de la portada), pricing.ts (precios y límites)
+  data/              clips.ts (videos de la app), pricing.ts (precios y límites)
   i18n/locales       es.json / en.json — TODO el texto visible
   styles/globals.css tokens de color (claro/oscuro) copiados del design system Flutter
 ```
 
 ## Editar contenido
-- **Video de la portada**: deja en `public/clips/` los dos clips con su imagen (`wide` para computador, `tall` vertical para celular), cada uno en tema claro y oscuro con los mismos tiempos, y ponlos en `heroClip` (`src/data/clips.ts`) con el segundo en que empieza cada paso (`hero.steps`); con `null` se ve la maqueta de la venta y el aviso.
+- **Videos de la app**: están en `public/clips/` y se declaran en `src/data/clips.ts`: el de la portada (`heroClip`, letreros en `hero.steps`; con `null` se ve la maqueta) y los de cada pestaña de "Qué hace" (`featureClips`, letreros en `features.tabs.*.steps`). Cada uno tiene cuatro archivos con los mismos tiempos (`nombre`, `nombre-celular` y los dos con `-oscura`), en `.mp4` y con su primer cuadro en `.jpg`.
 - **Textos**: `src/i18n/locales/{es,en}.json` (mantén ambas claves sincronizadas).
 - **Planes**: `src/data/pricing.ts` (límites y, cuando existan, precios; `monthly: null` oculta el precio) + `pricing.plans.*` en los JSON (textos). Espejo de `root-org-backend/docs/03-platform/03-requisitos/planes.md`.
 - **Opiniones**: no se escriben aquí. La sección `Reviews` lee `GET /api/v1/public/reviews` del backend; solo opina quien inicia sesión con una cuenta activa en una organización activa (`core/ProductReview`). Se publican todas, sin selección. Mientras no haya ninguna, la sección no se ve (`useReviews`); el enlace `/#reviews` la abre igual, para pedirle a un cliente la suya. El backend debe tener el origen del landing en `LANDING_ORIGINS` (CORS).
