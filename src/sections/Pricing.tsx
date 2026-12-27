@@ -6,7 +6,7 @@ import { Button } from '@/components/ui/Button'
 import { Section } from '@/components/ui/Section'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { links } from '@/config/env'
-import { plans, TRIAL_DAYS } from '@/data/pricing'
+import { annualPrice, annualSavings, plans, TRIAL_DAYS } from '@/data/pricing'
 import { useMoney } from '@/hooks/useMoney'
 import { cn } from '@/lib/cn'
 import { tList } from '@/lib/i18n'
@@ -14,9 +14,23 @@ import { fadeUp } from '@/lib/motion'
 
 const LIMITS = ['users', 'branches', 'warehouses'] as const
 
+function FeatureList({ items, className }: { items: string[]; className?: string }) {
+  return (
+    <ul className={cn('space-y-3', className)}>
+      {items.map((item) => (
+        <li key={item} className="flex gap-2.5 text-fg">
+          <Check size={18} className="shrink-0 text-primary" />
+          {item}
+        </li>
+      ))}
+    </ul>
+  )
+}
+
 export function Pricing() {
   const { t } = useTranslation()
   const money = useMoney()
+  const common = tList(t, 'pricing.common.items')
 
   return (
     <Section id="pricing" labelledBy="pricing-title">
@@ -62,12 +76,20 @@ export function Pricing() {
               </p>
 
               {plan.monthly !== null && (
-                <p className="mt-6 flex items-end gap-1">
-                  <span className="font-display text-4xl font-extrabold text-fg sm:text-5xl lg:text-4xl xl:text-5xl">
-                    {money(plan.monthly)}
-                  </span>
-                  <span className="mb-1.5 text-fg-muted">{t('pricing.perMonth')}</span>
-                </p>
+                <>
+                  <p className="mt-6 flex items-end gap-1">
+                    <span className="font-display text-4xl font-extrabold text-fg sm:text-5xl lg:text-4xl xl:text-5xl">
+                      {money(plan.monthly)}
+                    </span>
+                    <span className="mb-1.5 text-fg-muted">{t('pricing.perMonth')}</span>
+                  </p>
+                  <p className="mt-2 text-sm text-fg">
+                    {t('pricing.annual', { price: money(annualPrice(plan.monthly)) })}
+                  </p>
+                  <p className="text-sm font-semibold text-primary">
+                    {t('pricing.annualSavings', { amount: money(annualSavings(plan.monthly)) })}
+                  </p>
+                </>
               )}
 
               <dl className="mt-6 grid grid-cols-3 gap-2 rounded-xl bg-surface-2 p-3 text-center">
@@ -81,14 +103,11 @@ export function Pricing() {
                 ))}
               </dl>
 
-              <ul className="mt-6 flex-1 space-y-3 text-sm">
-                {features.map((f) => (
-                  <li key={f} className="flex gap-2.5 text-fg">
-                    <Check size={18} className="shrink-0 text-primary" />
-                    {f}
-                  </li>
-                ))}
-              </ul>
+              <div className="mt-6 flex-1 text-sm">
+                {features.length > 0 && <FeatureList items={features} className="mb-6" />}
+                <p className="mb-3 font-semibold text-fg">{t('pricing.common.title')}</p>
+                <FeatureList items={common} />
+              </div>
 
               <Button
                 href={plan.key === 'enterprise' ? links.contact : links.register}

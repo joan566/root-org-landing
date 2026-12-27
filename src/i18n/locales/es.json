@@ -199,6 +199,8 @@
     "trialCta": "Empezar la prueba",
     "popular": "Recomendado",
     "perMonth": "/mes",
+    "annual": "o {{price}} al año",
+    "annualSavings": "Pagas 10 meses y te ahorras {{amount}}",
     "taxNote": "Precios finales en pesos colombianos. Sin cobros adicionales de impuestos.",
     "unlimited": "Ilimitado",
     "limits": {
@@ -206,32 +208,33 @@
       "branches": "Sucursales",
       "warehouses": "Bodegas"
     },
+    "common": {
+      "title": "Todos los planes incluyen:",
+      "items": [
+        "Ventas: clientes, créditos, cobros y devoluciones",
+        "Inventario: compras, traslados, conteos, variantes y paquetes",
+        "Códigos: escáner con el celular, códigos automáticos y stickers en PDF",
+        "Ayuda: asistente por texto y por voz (la voz, en la app para Android), avisos de poco inventario, carga desde Excel y reportes en Excel y PDF"
+      ]
+    },
     "custom": "¿Necesitas otra combinación de módulos o límites?",
     "customCta": "Armemos un plan a tu medida",
     "plans": {
       "basic": {
         "name": "Básico",
-        "desc": "Para negocios que solo necesitan controlar su inventario.",
+        "desc": "Para tiendas que quieren vender y tener su inventario en orden.",
         "cta": "Probar gratis",
-        "features": [
-          "Inventario completo: stock, operaciones, reservas y conteos",
-          "Carga del catálogo desde Excel",
-          "Busca productos escaneando su código",
-          "Reportes de inventario en Excel y PDF",
-          "Roles predefinidos"
-        ]
+        "features": []
       },
       "professional": {
         "name": "Profesional",
-        "desc": "Para negocios que venden todos los días.",
+        "desc": "Para negocios con equipo o con varias sedes.",
         "cta": "Probar gratis",
         "features": [
-          "Todo lo de Básico",
-          "Ventas y POS: clientes, precios, pedidos, registro de cobros y devoluciones",
-          "Escanea con la cámara del celular o vincula tu celular al computador del mostrador",
-          "Cotizaciones",
-          "Roles y permisos personalizados",
-          "API de tienda web: publica tus productos con fotos en tu propia página y recibe los pedidos como ventas"
+          "600 facturas electrónicas al mes (próximamente)",
+          "Cotizaciones en PDF",
+          "Permisos a la medida para cada cargo",
+          "API de tienda web: publica tus productos con fotos en tu propia página y recibe los pedidos como ventas (1 tienda)"
         ]
       },
       "enterprise": {
@@ -239,12 +242,11 @@
         "desc": "Para operaciones con muchas sucursales, bodegas o usuarios.",
         "cta": "Hablar con nosotros",
         "features": [
-          "Usuarios, sucursales y bodegas ilimitados",
-          "Inventario completo, con carga desde Excel y reportes en Excel y PDF",
-          "Ventas y POS: clientes, pedidos, cobros y devoluciones, escaneando con el celular",
-          "Cotizaciones",
-          "Roles y permisos personalizados",
-          "API de tienda web con hasta 3 tiendas"
+          "2.000 facturas electrónicas al mes (próximamente)",
+          "Todo lo de Profesional, sin límite de usuarios, sucursales ni bodegas",
+          "Ventas sin internet desde la app instalada",
+          "API de tienda web con hasta 3 tiendas",
+          "Te acompañamos en la carga inicial de tus productos"
         ]
       }
     },
@@ -275,7 +277,7 @@
       },
       {
         "q": "¿Funciona sin internet?",
-        "a": "En el navegador necesitas conexión para vender y consultar. Los datos del celular son suficientes."
+        "a": "En el navegador necesitas conexión para vender y consultar; los datos del celular son suficientes. Con el plan Empresarial puedes vender sin internet desde la app instalada."
       },
       {
         "q": "¿Hace facturación electrónica?",
@@ -283,7 +285,7 @@
       },
       {
         "q": "¿Cómo pago? ¿Hay permanencia?",
-        "a": "El plan se paga por adelantado, por transferencia. No hay permanencia: puedes dejar de usarlo cuando quieras. El período que ya pagaste no se reembolsa, salvo los casos que indican los términos."
+        "a": "El plan se paga por adelantado, por transferencia, cada mes o por un año. Si pagas el año, cuesta lo mismo que 10 meses. No hay permanencia: puedes dejar de usarlo cuando quieras. El período que ya pagaste no se reembolsa, salvo los casos que indican los términos."
       },
       {
         "q": "¿Mi información es mía?",

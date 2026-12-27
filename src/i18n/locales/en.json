@@ -199,6 +199,8 @@
     "trialCta": "Start the trial",
     "popular": "Recommended",
     "perMonth": "/mo",
+    "annual": "or {{price}} a year",
+    "annualSavings": "Pay for 10 months and save {{amount}}",
     "taxNote": "Final prices in Colombian pesos. No additional taxes charged.",
     "unlimited": "Unlimited",
     "limits": {
@@ -206,32 +208,33 @@
       "branches": "Branches",
       "warehouses": "Warehouses"
     },
+    "common": {
+      "title": "Every plan includes:",
+      "items": [
+        "Sales: customers, credit, payments and returns",
+        "Inventory: purchases, transfers, counts, variants and packs",
+        "Codes: scan with your phone, automatic codes and PDF stickers",
+        "Help: text and voice assistant (voice in the Android app), low-stock alerts, Excel import and reports in Excel and PDF"
+      ]
+    },
     "custom": "Need a different mix of modules or limits?",
     "customCta": "Let's build a plan for you",
     "plans": {
       "basic": {
         "name": "Basic",
-        "desc": "For businesses that only need to control their inventory.",
+        "desc": "For shops that want to sell and keep their inventory in order.",
         "cta": "Try it free",
-        "features": [
-          "Full inventory: stock, operations, reservations and counts",
-          "Catalog load from Excel",
-          "Find products by scanning their code",
-          "Inventory reports in Excel and PDF",
-          "Predefined roles"
-        ]
+        "features": []
       },
       "professional": {
         "name": "Professional",
-        "desc": "For businesses that sell every day.",
+        "desc": "For businesses with a team or several branches.",
         "cta": "Try it free",
         "features": [
-          "Everything in Basic",
-          "Sales and POS: customers, prices, orders, payment records and returns",
-          "Scan with your phone's camera or link your phone to the counter computer",
-          "Quotes",
-          "Custom roles and permissions",
-          "Web store API: publish your products with photos on your own site and receive orders as sales"
+          "600 electronic invoices a month (coming soon)",
+          "PDF quotes",
+          "Custom permissions for each role",
+          "Web store API: publish your products with photos on your own site and receive orders as sales (1 store)"
         ]
       },
       "enterprise": {
@@ -239,12 +242,11 @@
         "desc": "For operations with many branches, warehouses or users.",
         "cta": "Talk to us",
         "features": [
-          "Unlimited users, branches and warehouses",
-          "Full inventory, with Excel import and reports in Excel and PDF",
-          "Sales and POS: customers, orders, payments and returns, scanning with your phone",
-          "Quotes",
-          "Custom roles and permissions",
-          "Web store API with up to 3 stores"
+          "2,000 electronic invoices a month (coming soon)",
+          "Everything in Professional, with unlimited users, branches and warehouses",
+          "Offline sales from the installed app",
+          "Web store API with up to 3 stores",
+          "We help you load your products for the first time"
         ]
       }
     },
@@ -275,7 +277,7 @@
       },
       {
         "q": "Does it work without internet?",
-        "a": "In the browser you need a connection to sell and look things up. Your phone's mobile data is enough."
+        "a": "In the browser you need a connection to sell and look things up; your phone's mobile data is enough. With the Enterprise plan you can sell offline from the installed app."
       },
       {
         "q": "Does it do electronic invoicing (Colombia)?",
@@ -283,7 +285,7 @@
       },
       {
         "q": "How do I pay? Is there a commitment?",
-        "a": "Plans are paid in advance, by bank transfer. There is no commitment: you can stop using it whenever you want. The period you already paid for is not refunded, except in the cases listed in the terms."
+        "a": "Plans are paid in advance, by bank transfer, monthly or yearly. Paying for the year costs the same as 10 months. There is no commitment: you can stop using it whenever you want. The period you already paid for is not refunded, except in the cases listed in the terms."
       },
       {
         "q": "Is my data mine?",

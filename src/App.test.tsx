@@ -48,15 +48,23 @@ describe('App', () => {
     expect(header.getByRole('link', { name: 'Opiniones' })).toBeInTheDocument()
   })
 
-  it('shows the final monthly price of each plan', () => {
+  it('shows the monthly and yearly price of each plan, and what all of them include', () => {
     render(<App />)
     const pricing = within(document.getElementById('pricing')!)
     // es-CO formats COP as "$ 49.000" with a non-breaking space.
-    for (const price of ['49.000', '99.000', '199.000']) {
+    for (const price of ['49.000', '119.000', '249.000']) {
       expect(
         pricing.getByText((text) => text.replace(/\s/g, '') === `$${price}`),
       ).toBeInTheDocument()
     }
+    for (const price of ['490.000', '1.190.000', '2.490.000']) {
+      expect(
+        pricing.getByText((text) => text.replace(/\s/g, '') === `o$${price}alaño`),
+      ).toBeInTheDocument()
+    }
+    expect(pricing.getAllByText(/asistente por texto y por voz/)).toHaveLength(3)
+    expect(pricing.getByText(/^600 facturas electrónicas al mes/)).toBeInTheDocument()
+    expect(pricing.getByText(/^2\.000 facturas electrónicas al mes/)).toBeInTheDocument()
     expect(pricing.getByText(/Sin cobros adicionales de impuestos/)).toBeInTheDocument()
   })
 
@@ -64,9 +72,9 @@ describe('App', () => {
     render(<App />)
     const calc = within(document.getElementById('calculator')!)
     const amount = (n: string) => calc.getByText((text) => text.replace(/\s/g, '') === `$${n}`)
-    // 2 a week × 52/12 × $15.000 = $130.000; $99.000 / $15.000 → 7 sales.
+    // 2 a week × 52/12 × $15.000 = $130.000; $119.000 / $15.000 → 8 sales.
     expect(amount('130.000')).toBeInTheDocument()
-    expect(calc.getByText(/Con recuperar 7 de esas ventas/)).toBeInTheDocument()
+    expect(calc.getByText(/Con recuperar 8 de esas ventas/)).toBeInTheDocument()
 
     fireEvent.change(calc.getByLabelText(/Lo que ganas/), { target: { value: '2000' } })
     expect(amount('17.000')).toBeInTheDocument()
