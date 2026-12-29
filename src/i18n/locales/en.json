@@ -529,7 +529,7 @@
     "privacy": {
       "metaTitle": "Personal data processing policy — RootOrg Inventory",
       "title": "Personal data processing policy",
-      "updated": "December 26, 2026",
+      "updated": "December 28, 2026",
       "intro": [
         "This policy explains how RootOrg Inventory collects, uses, stores and protects personal data, and how you can exercise your rights over it. It is issued in compliance with Colombian Law 1581 of 2012 and Decree 1377 of 2013 (compiled in Decree 1074 of 2015)."
       ],
@@ -553,6 +553,7 @@
             "Usage and security: date and time of sign-ins and operations, IP address and browser or device type, for security and auditing.",
             "About application errors: what failed and when, the screens and actions that led to it, the device type, the application version and the internal numbers that identify the user and their branch.",
             "About the people the customer records (its customers, web store buyers and suppliers): name, document type and number, email, phone, address and city. The customer uploads this data and is its controller; RootOrg processes it as processor (see section 7).",
+            "About the assistant: what you type or dictate is processed to answer you. If you teach it what a phrase means, it remembers it for your organization, along with who taught it. Phrases it does not understand or that you correct are stored to improve it, without your user or your organization, and with the numbers, products and customers it recognizes replaced by labels. We also count how many times each thing is asked for, only as totals, without the phrase, the person or the organization.",
             "About people who write a review on the website: name, rating and comment.",
             "About people who contact us: the data they include in their message."
           ]
@@ -563,6 +564,7 @@
           "items": [
             "Create and manage accounts, verify email addresses and recover passwords.",
             "Provide the service's features: inventory, sales, quotes, reports, web store and notifications.",
+            "Answer and do what you ask the assistant, and improve how it understands.",
             "Detect and fix failures in the service.",
             "Send emails needed for the service, such as verification codes, account notices, quotes and payment or expiry notices.",
             "Manage plans, charges and the business relationship with the customer.",
@@ -578,7 +580,8 @@
           "title": "4. Authorization",
           "body": [
             "When you create an account, you tick a box authorizing the processing of your data under this policy. We keep the date, time and version of the policy you accepted as proof of the authorization.",
-            "We do not request sensitive data or data about minors. If the customer uploads such data to the service, it does so under its own responsibility and with the authorization the law requires."
+            "We do not request sensitive data or data about minors. If the customer uploads such data to the service, it does so under its own responsibility and with the authorization the law requires.",
+            "The assistant also takes voice, only in the Android app and only if you allow the microphone. The phone's dictation, usually Google's, turns your voice into text, and the audio may go through Google under its own privacy policy. RootOrg does not receive or store the audio, only the text. You can use the assistant by typing, without granting that permission."
           ]
         },
         {
@@ -637,7 +640,8 @@
         {
           "title": "10. Retention",
           "body": [
-            "We keep data while the account is active and for as long as needed for the purposes of this policy. When the service ends, the customer has 30 days to export its information, after which it is deleted. Audit logs and anything the law requires to be kept are retained for the legal periods."
+            "We keep data while the account is active and for as long as needed for the purposes of this policy. When the service ends, the customer has 30 days to export its information, after which it is deleted. Audit logs and anything the law requires to be kept are retained for the legal periods.",
+            "Phrases the assistant did not understand and that have not been reviewed are deleted after 90 days without being repeated. What you teach it is kept while the organization exists."
           ]
         },
         {
@@ -655,7 +659,7 @@
         {
           "title": "13. Effective date",
           "body": [
-            "This policy is effective from December 24, 2026 and replaces the one of December 17, 2026. Data will be processed for as long as needed for the purposes described here."
+            "This policy is effective from December 28, 2026 and replaces the one of December 26, 2026. Data will be processed for as long as needed for the purposes described here."
           ]
         }
       ]

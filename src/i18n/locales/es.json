@@ -531,7 +531,7 @@
     "privacy": {
       "metaTitle": "Política de tratamiento de datos personales — RootOrg Inventory",
       "title": "Política de tratamiento de datos personales",
-      "updated": "26 de diciembre de 2026",
+      "updated": "28 de diciembre de 2026",
       "intro": [
         "Esta política explica cómo RootOrg Inventory recolecta, usa, guarda y protege los datos personales, y cómo puedes ejercer tus derechos sobre ellos. Se expide en cumplimiento de la Ley 1581 de 2012 y del Decreto 1377 de 2013 (compilado en el Decreto 1074 de 2015)."
       ],
@@ -555,6 +555,7 @@
             "De uso y seguridad: fecha y hora de los ingresos y de las operaciones, dirección IP y tipo de navegador o dispositivo, para seguridad y auditoría.",
             "De los errores de la aplicación: qué falló y cuándo, las pantallas y acciones previas, el tipo de dispositivo, la versión de la aplicación y los números internos que identifican al usuario y su sede.",
             "De las personas que el cliente registra (sus clientes, compradores de la tienda web y proveedores): nombre, tipo y número de documento, correo, teléfono, dirección y ciudad. Estos datos los carga el cliente, que es su responsable; RootOrg los trata como encargado (ver sección 7).",
+            "Del asistente: lo que escribes o dictas se procesa para responderte. Si le enseñas qué quiere decir una frase, la recuerda para tu organización, con quién la enseñó. Las frases que no entiende o que le corriges se guardan para mejorarlo, sin tu usuario ni tu organización, y cambiando por etiquetas los números, productos y clientes que reconoce. También contamos cuántas veces se le pide cada cosa, solo en totales, sin la frase, la persona ni la organización.",
             "De quienes escriben una opinión en la página: nombre, calificación y comentario.",
             "De quienes nos contactan: los datos que incluyan en su mensaje."
           ]
@@ -565,6 +566,7 @@
           "items": [
             "Crear y administrar cuentas, verificar el correo y recuperar contraseñas.",
             "Prestar las funciones del servicio: inventario, ventas, cotizaciones, reportes, tienda web y notificaciones.",
+            "Responder y hacer lo que le pides al asistente, y mejorar cómo entiende.",
             "Detectar y corregir las fallas del servicio.",
             "Enviar correos necesarios para el servicio, como códigos de verificación, avisos de la cuenta, cotizaciones y avisos de pagos o vencimientos.",
             "Gestionar los planes, los cobros y la relación comercial con el cliente.",
@@ -580,7 +582,8 @@
           "title": "4. Autorización",
           "body": [
             "Al crear una cuenta, marcas una casilla con la que autorizas el tratamiento de tus datos según esta política. Guardamos la fecha, la hora y la versión de la política que aceptaste, como prueba de la autorización.",
-            "No solicitamos datos sensibles ni datos de menores de edad. Si el cliente los carga en el servicio, lo hace bajo su responsabilidad y con la autorización que exige la ley."
+            "No solicitamos datos sensibles ni datos de menores de edad. Si el cliente los carga en el servicio, lo hace bajo su responsabilidad y con la autorización que exige la ley.",
+            "El asistente también recibe voz, solo en la aplicación para Android y solo si das permiso al micrófono. El dictado del teléfono, normalmente el de Google, convierte tu voz en texto, y el audio puede pasar por Google según su propia política de privacidad. RootOrg no recibe ni guarda el audio, solo el texto. Puedes usar el asistente escribiendo, sin dar ese permiso."
           ]
         },
         {
@@ -639,7 +642,8 @@
         {
           "title": "10. Conservación",
           "body": [
-            "Guardamos los datos mientras la cuenta esté activa y durante el tiempo necesario para las finalidades de esta política. Al terminar el servicio, el cliente tiene 30 días para exportar su información y después se elimina. Los registros de auditoría y lo que la ley obligue a conservar se guardan durante los plazos legales."
+            "Guardamos los datos mientras la cuenta esté activa y durante el tiempo necesario para las finalidades de esta política. Al terminar el servicio, el cliente tiene 30 días para exportar su información y después se elimina. Los registros de auditoría y lo que la ley obligue a conservar se guardan durante los plazos legales.",
+            "Las frases que el asistente no entendió y no se han revisado se borran si pasan 90 días sin repetirse. Lo que le enseñas se conserva mientras exista la organización."
           ]
         },
         {
@@ -657,7 +661,7 @@
         {
           "title": "13. Vigencia",
           "body": [
-            "Esta política rige desde el 24 de diciembre de 2026 y reemplaza la del 17 de diciembre de 2026. Los datos se tratarán mientras sean necesarios para las finalidades aquí descritas."
+            "Esta política rige desde el 28 de diciembre de 2026 y reemplaza la del 26 de diciembre de 2026. Los datos se tratarán mientras sean necesarios para las finalidades aquí descritas."
           ]
         }
       ]
